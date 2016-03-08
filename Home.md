@@ -20,6 +20,10 @@ They come with a web-based IDE that allows you to easily try Soletta, the [Solet
  * IRC: #soletta (freenode)
  * Mail lists: http://lists.solettaproject.org
 
+# Starting
+
+See [[How-to-start]]
+
 # Contributing
 
 See [[Contributing]]
