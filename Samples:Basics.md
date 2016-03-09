@@ -1,13 +1,5 @@
 ### [src/samples/flow/basics/](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/)
 
-###[fibonacci.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/fibonacci.fbp)
-
-*Diagram*:
-
-![fibonacci.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/basics/fibonacci.svg "fibonacci")
-
-*Expected behavior/results*: Outputs the fibonacci sequence until an integer overflow occurs. Also, can be interrupted using CTRL+C. See comments in fbp file fore more details.
-
 ###[simple.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/simple.fbp)
 
 *Diagram*:
