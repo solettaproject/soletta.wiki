@@ -117,7 +117,7 @@ used. With this family of nodes, one will be able to set all aspects
 from a request, and get/split all properties of a response such as,
 timeout, method, query parameters, content type, user/password,
 cookies, and so on. This family of low level HTTP requests is made up
-by the following nodes: (..list...) Here's an example of their usage
+by the following nodes:
 
 - ``http-client/request``<a name="http_client_request"></a>
 - ``http-client/get-url``<a name="http_client_get_url"></a>
@@ -128,6 +128,7 @@ by the following nodes: (..list...) Here's an example of their usage
 - ``http-client/get-cookies``<a name="http_client_get_cookies"></a>
 
 
+Here's an example of their usage:
 ```
 HttpHead(http-client/request:url="https://github.com/solettaproject/soletta", method="HEAD") ERROR -> IN Error(console)
 
