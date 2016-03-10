@@ -2,12 +2,14 @@
 1- Access and select the image for Intel Galileo Gen2: https://github.com/solettaproject/meta-soletta/releases/latest
 
 ###### Image installation
- - If pendrive use /dev/sdb*
- - If sdcard use /dev/mmcblk0*
+ - If pendrive use /dev/sdb
+ - If sdcard use /dev/mmcblk0
 
 0- Extract the tar file
 
 1- xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
+
+This may take several minutes
 
 ###### Booting Image
 1- Put the mico sd-card/pendrive in Galileo
