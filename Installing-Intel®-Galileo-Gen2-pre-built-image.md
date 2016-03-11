@@ -1,5 +1,5 @@
 ###### Downloading
-1- Access and select the image for Intel Galileo Gen2: https://github.com/solettaproject/meta-soletta/releases/latest
+1- Access and select the image for Intel® Galileo Gen2: https://github.com/solettaproject/meta-soletta/releases/latest
 
 ###### Image installation
  - If pendrive use /dev/sdb
@@ -12,7 +12,7 @@
 This may take several minutes
 
 ###### Booting Image
-1- Put the mico sd-card/pendrive in Galileo
+1- Put the mico sd-card/pendrive in Intel® Galileo Gen2
 
 2- Folow this tutorial to configure your FTDI cable: https://software.intel.com/en-us/get-started-galileo-linux-step2#gen2
 
