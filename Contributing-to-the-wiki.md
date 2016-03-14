@@ -1,8 +1,7 @@
-We appreciate that you'd like to contribute to our wiki!
-To keep things as organized and as accessible as possible we created a couple of rules that will help everyone to create, organize and acquire information.
+We appreciate that you'd like to contribute to our wiki! To keep things as organized and as accessible as possible we created a couple of rules that will help everyone to create, organize and acquire information.
 
 # Language
-We like to keep a simple and friendly tone on our wiki, always taking care with word casing for names (Dennis Richie), acronyms (JSON). Code mentions are surrounded with the \<code\> tag (<code>libsoletta</code>) and code snippets should be surrounded by three backslashes and the language the snippet is written in, such as "\`\`\`C": 
+We like to keep a simple and friendly tone on our wiki, always taking care with word casing for names (Dennis Richie) and acronyms (JSON). Code mentions are surrounded with the \<code\> tag (<code>libsoletta</code>) and code snippets should be surrounded by three backslashes and the language the snippet is written in, such as "\`\`\`C": 
 ```C
 int void main(void) {
     return 0;
