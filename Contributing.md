@@ -1,3 +1,5 @@
+If you're going to contribute code just keep reading but if you're going to contribute to our wiki please take a look at our [Contributing to the wiki](https://github.com/solettaproject/soletta/wiki/Contributing-to-the-wiki) page.
+
 ## Before you contribute
 
 We don't ask any kind of copyright assignment, you own the copyright of your changes. However we need to ensure you're the author of your changes and please do so by following http://developercertificate.org/
