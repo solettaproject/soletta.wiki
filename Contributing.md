@@ -39,7 +39,7 @@ To make contributions to Soletta you should:
 
   If you're in case 2, just wait until a commiter integrates your patch.
   If you're in case 1 and will merge a PR, you **may never, ever, hit
-  Github's merge button** to achieve that. Instead, rebase the PR onto
+  GitHub's merge button** to achieve that. Instead, rebase the PR onto
   current master branch, then push the changes directly to the master
   branch (via command line). The master branch is so that it only
   accepts fast-forwards, so it will complain if you did not rebase the
@@ -53,7 +53,7 @@ To make contributions to Soletta you should:
     ```
   9. Close the PR after it was integrated and pushed, commenting it
 was done in the PR's web page. Alternatively you may use "Closes
-gh-<number-of-PR>" in the top commit's message, so that Github will
+gh-<number-of-PR>" in the top commit's message, so that GitHub will
 automatically close the PR when it lands upstream.
 
 ## Commits
@@ -123,13 +123,13 @@ Get those changes in a commit and submit them.
 <a name="code_style"></a>
 ## Coding Style
 
-We follow a style defined in a [uncrustify](http://uncrustify.sourceforge.net/) [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to Linux's style, but using 4 spaces and no tabs**. One should **check the style of commits or staging area changes** by using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[GIT Hooks|Contributing#git-hooks]] below.
+We follow a style defined in a [uncrustify](http://uncrustify.sourceforge.net/) [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to Linux's style, but using 4 spaces and no tabs**. One should **check the style of commits or staging area changes** by using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[Git Hooks|Contributing#git-hooks]] below.
 
 ## License
 
 Files should contain a license header, specifying who owns the copyright. Since Soletta is to be used in small operating systems (besides Linux) and these often are compiled as a single statically linked binary we require the **BSD-3 clause** [license](https://github.com/solettaproject/soletta/blob/master/COPYING).
 
-Whenever adding new files, ensure the license is included at the top of the file. One can **check the licensing status of new files from commits** using our [tools/check-license.sh](https://github.com/solettaproject/soletta/blob/master/tools/check-license.sh). See [[GIT Hooks|Contributing#git-hooks]] below.
+Whenever adding new files, ensure the license is included at the top of the file. One can **check the licensing status of new files from commits** using our [tools/check-license.sh](https://github.com/solettaproject/soletta/blob/master/tools/check-license.sh). See [[Git Hooks|Contributing#git-hooks]] below.
 
 Exceptions are always painful to manage, but if there is an exception to your contribution please let us know and we can discuss about it. Eventually we can accept it in the main repository or create another repository with modules using different licenses. In those cases we need to add entry-points so they are used (many are already supported, such as the flow and linux-micro modules).
 
@@ -156,9 +156,9 @@ By taking these steps, you're most likely to get the
 approval or your pull request. Without the bot being green, it's
 impossible anyone will accept your patch.
 
-## GIT Hooks
+## Git Hooks
 
-We recommend contributors set a pre-commit GIT hook to check before sending patches:
+We recommend contributors set a pre-commit Git hook to check before sending patches:
 
 ```sh
 #!/bin/sh
