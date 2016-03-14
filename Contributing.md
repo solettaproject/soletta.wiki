@@ -72,7 +72,7 @@ The following template should be used
 
     more details paragraph 2
 
-    Signed-off-by: Random J Developer <random@developer.example.org>
+    Signed-off-by: Random Developer Full Name <random@developer.example.org>
 
 Example:
 
