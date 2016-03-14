@@ -2,10 +2,20 @@
 
 We don't ask any kind of copyright assignment, you own the copyright of your changes. However we need to ensure you're the author of your changes and please do so by following http://developercertificate.org/
 
-When submitting code to this project, please indicate that you certify you are able to contribute the code by adding a signed-off-by line at the end of your commit message (using your real name) such as:
+To submit code you must sign your commits, certifying that you are able to contribute the code, using your real name.
+
+When commiting you can use the <code>-s</code> flag to automatically append the "sign-off-by" line on your commit message:
+
 ```
-Signed-off-by: Random J Developer <random@developer.example.org>
+git commit -s
 ```
+
+Alternatively you can add the following at the bottom of your commit message:
+
+```
+Signed-off-by: Random Developer Full Name <random@developer.example.org>
+```
+
 
 ## Contributions flow
 
