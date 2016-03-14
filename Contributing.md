@@ -169,4 +169,4 @@ exit 0
 
 Save this as `.git/hooks/pre-commit` and remember to make it executable (`chmod +x .git/hooks/pre-commit`).
 
-Notice that check-style.py requires uncrustify 0.60, check [this page for more info](https://github.com/solettaproject/soletta/wiki/uncrustify) on how to install this specific version.
+Notice that check-style.py requires uncrustify 0.60 or newer, check [this page for more info](https://github.com/solettaproject/soletta/wiki/uncrustify) on how to install this specific version.
