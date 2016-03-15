@@ -27,6 +27,7 @@ Please use the [proposal template](#idea-template-title) when submitting. We sug
     * [Implement Python metatype for Soletta](#implement-python-metatype-for-soletta)
     * [Implement Go bindings for Soletta](#implement-go-bindings-for-soletta)
     * [Implement Go metatype for Soletta](#implement-go-metatype-for-soletta)
+    * [Implement Lua metatype for Soletta](#implement-lua-metatype-for-soletta)
   * Nodes
     * [Write a suite of missing communication nodes](#write-a-suite-of-missing-communication-nodes)
   * Others
@@ -176,6 +177,20 @@ Requirements:
 * Previously knowledge about Go is highly recommended. Don't need to be an expert, but should be comfortable with Go programming idioms. Also would be nice a general knowledge about mainloop.
 
 Long description (optional)
+
+## Implement Lua metatype for Soletta
+
+**Mentors: Ederson de Souza**
+
+**Difficulty: Medium**
+
+Allows Soletta node type development using [Lua](http://www.lua.org/). Soletta already supports the development of metatypes using javascript.
+
+Requirements:
+
+* Previously knowledge about Lua is highly recommended. Don't need to be an expert, but should be comfortable with Lua programming idioms.
+* General knowledge about mainloop;
+* C programming language.
 
 ## Port to ESP8266
 
