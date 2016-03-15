@@ -10,7 +10,7 @@ In order to discover the underlying board, Soletta searches for the board name i
 
 ## Board Detection File
 
-Board detection files are 'json' files that are in compliance with [this json schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/board-detect.schema) and allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of 'boards', on which each element is a 'board definition' (or 'board entry'). Soletta traverses the list until a successful validation occurs, so the order on which the boards are listed is important and can be used in your favor (or not ;) ).
+Board detection files are JSON files that are in compliance with [this json schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/board-detect.schema) and allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of 'boards', on which each element is a 'board definition' (or 'board entry'). Soletta traverses the list until a successful validation occurs and the order of the boards listed matters so pay close attention to use this fact in your favor.
 
 ## Board Definition
 
