@@ -26,9 +26,6 @@ To access the configuration menu:
 Go to **Core library** --> **Target platform**  
 If **linux-micro** is selected, select **systemd** instead.
 
-### Optional: Remove unnecessary *Pin Multiplexers*
- * Go to **Core Library** --> **Hardware Options** --> **Pin Multiplexer** and leave only your board selected.
-
 Save the changes and exit the configuration menu.
 
 ## Building
