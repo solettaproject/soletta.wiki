@@ -53,8 +53,7 @@ To access the configuration menu:
 Because of the environment changes made by SDK, this may fail. If so, open a new terminal and make just this
 step on it.
 
-Go to **Core library** --> **Target platform**  
-If **linux-micro** is selected, select **dummy** instead.
+Go to **Core library** --> **Target platform**: Ensure that **linux-micro** is selected.
 
 Save the changes and exit the configuration menu.
 
