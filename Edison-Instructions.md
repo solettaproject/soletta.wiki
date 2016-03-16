@@ -23,8 +23,7 @@ To access the configuration menu:
 ```
 [host]$ make menuconfig
 ```
-Go to **Core library** --> **Target platform**: 
-Ensure that **systemd** is selected.
+Go to **Core library** --> **Target platform**: Ensure that **systemd** is selected.
 
 Save the changes and exit the configuration menu.
 
