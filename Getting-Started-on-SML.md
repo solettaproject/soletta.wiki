@@ -2,47 +2,14 @@
 
 If you're new to Soletta Machine Learning (SML), here are a few steps to create a simple software using its [C API](http://solettaproject.github.io/docs/sml-api/). 
 
-See [[Soletta Machine Learning]] for a introduction to the project and learn a bit about machine learning.
+See [[Soletta Machine Learning]] for a introduction to the project and learn a bit about machine learning.  
+If need to install Soletta Machine Learning please head to [Soletta Machine Learning Quickstart](https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning-Quickstart).  
 
 For instructions on how to use machine learning on flows written with Soletta, see [[How to add machine learning to flows]]
 
- * [Building](#building)
  * [Modeling the solution](modeling-the-solution)
  * [Coding](#coding)
  * [Code samples](#code-samples)
-
-# Building
-
-Start by cloning Soletta Machine Learning [git](https://git-scm.com/) repository:
-
-    $ git clone git@github.com:solettaproject/soletta-machine-learning.git
-
-Install the dependencies: fuzzylite-5.0, fann-2.2.0 and soletta
-
-fuzzylite is fuzzy logic control library written in C++:
- * Web site: http://www.fuzzylite.com/
- * github: https://github.com/fuzzylite/fuzzylite.git
- * you may find packages for your distro as well
-
-FANN is a neural network library.
- * Web site: http://leenissen.dk/fann/wp/
- * github: https://github.com/libfann/fann
- * some distros like Fedora, has Fann in its rpm repository.
-
-Soletta is a framework for making IoT devices. Some Soletta's data types are used by SML. Also SML provides a module for Soletta that depends on it.
- * Web site: http://solettaproject.org/
- * github: https://github.com/solettaproject/soletta
-
-[CMake](http://www.cmake.org/) building system is used to build SML, so it's required to install it.
-
-After dependencies are properly installed, it's time to build SML:
-
-    $ cd soletta-machine-learning/
-    $ mkdir build/
-    $ cd build/
-    $ cmake ..
-    $ make
-    $ make install
 
 # Modeling the solution
 
