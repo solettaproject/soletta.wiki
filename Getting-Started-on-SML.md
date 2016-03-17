@@ -9,7 +9,6 @@ For instructions on how to use machine learning on flows written with Soletta, s
  * [Building](#building)
  * [Modeling the solution](modeling-the-solution)
  * [Coding](#coding)
- * [Fine tunning](#fine-tuning)
  * [Code samples](#code-samples)
 
 # Building
@@ -424,19 +423,6 @@ In a real product it could be used to turn lights off, send user a message or an
 At the first times you try to retrieve SML may return _NaN_ as result while it doesn't have enough information about current scenario. In this example, you may see a message indicating such situation in the beginning of the simulation:
 
     Sorry, can't predict light state.
-
-# Fine tuning
-
-SML supports a lot of customization, even some options specific for each engine.
-
-To learn more about it, check the project's [online API](http://solettaproject.github.io/docs/sml/)
-
-If you prefer, it's possible to build it online
-
-    $ cd machine-learning/build/ 
-    $ make doc
-
-It depends on [Doxygen](http://www.stack.nl/~dimitri/doxygen/)
 
 # Code samples
 
