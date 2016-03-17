@@ -23,7 +23,6 @@ Install the dependencies: fuzzylite-5.0, fann-2.2.0 and soletta
 fuzzylite is fuzzy logic control library written in C++:
  * Web site: http://www.fuzzylite.com/
  * github: https://github.com/fuzzylite/fuzzylite.git
- * you may need to tweak fuzzylite.pc.in a bit (change Cflags: -I${includedir}/fl for Cflags: -I${includedir})
  * you may find packages for your distro as well
 
 FANN is a neural network library.
