@@ -3,9 +3,7 @@
 This guide contains information and steps to use and create applications
 using the Soletta framework.
 
-Before starting, see the build requirements:
-
-  [[Build-requirements]]
+Before starting, see the [[Build-requirements]].
 
 It is necessary to keep in mind that some requirements are optional and
 it is possible to build Soletta without them, but some features will not be
