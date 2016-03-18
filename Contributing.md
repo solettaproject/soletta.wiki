@@ -1,12 +1,12 @@
-If you're going to contribute code just keep reading but if you're going to contribute to our wiki please take a look at our [Contributing to the wiki](https://github.com/solettaproject/soletta/wiki/Contributing-to-the-wiki) page.
+If you're going to contribute with code just keep reading this but if you're going to contribute to our wiki please take a look at our [Contributing to the wiki](https://github.com/solettaproject/soletta/wiki/Contributing-to-the-wiki) page.
 
 ## Before you contribute
 
-We don't ask any kind of copyright assignment, you own the copyright of your changes. However we need to ensure you're the author of your changes and please do so by following http://developercertificate.org/
+We don't ask for any kind of copyright assignment, you are owner o  the copyright of your changes. However we need to ensure you're the author of your changes so please do the following http://developercertificate.org/
 
-To submit code you must sign your commits, certifying that you are able to contribute the code, using your real name.
+To submit a code you must sign your commits, certifying that you are able to contribute with the code, using your real name.
 
-When commiting you can use the <code>-s</code> flag to automatically append the "sign-off-by" line on your commit message:
+When commiting you can use the <code>-s</code> flag to automatically append the "sign-off-by" line in your commit message:
 
 ```
 git commit -s
@@ -24,9 +24,9 @@ Signed-off-by: Random Developer Full Name <random@developer.example.org>
 To make contributions to Soletta you should:
   1. Fork the repository.
   2. Make [commits](#commits) in series as short as possible - avoid adding a lot of unrelated patches in the same pull request.
-  3. Make a pull request for the selected branch. The pull request's subject should be short and descriptive, issues linked to it should be in its request message, not in the commit messages.
-  4. Wait a few days for reviews - if after a couple days you don't see any comments, please poke us by email / IRC. It shouldn't happen.
-  5. You need at least one of the core developers to agree that your code is good to be merged (+1), but depending on the pull request's complexity, wait for more than one acknowledgment.
+  3. Make a pull request for the selected branch. The pull request subject should be short and descriptive, issues linked to it should be in its request message, not in the commit messages.
+  4. Wait a few days for reviews - if after a couple of days you don't see any comments, what is no expected to happen, please poke us by email / IRC.
+  5. You need at least one of the core developers to agree that your code is good to be merged (+1), but depending on the pull request complexity, wait for more than one acknowledgment.
   6. If no changes to your proposed code are required, the pull request will be rebased on top of the master branch, pushed and closed by one of the core developers.
   7. If changes are required:
 * Make a new pull request with an updated version on its subject, e.g "Add GPIO support for RIOT [v2]"
@@ -40,13 +40,13 @@ To make contributions to Soletta you should:
     2. the author does not have Soletta commit rights
 
   If you're in case 2, just wait until a commiter integrates your patch.
-  If you're in case 1 and will merge a PR, you **may never, ever, hit
+  If you're in case 1 and will merge a PR, you **you must never, ever, hit
   GitHub's merge button** to achieve that. Instead, rebase the PR onto
   current master branch, then push the changes directly to the master
   branch (via command line). The master branch is so that it only
-  accepts fast-forwards, so it will complain if you did not rebase the
+  accepts fast-forwards, so it complains if you did not rebase the
   PR before. The commands for commiter to integrate a PR will then be as
-  follows:
+  following:
     ```
     git checkout reviewed_branch
     git fetch origin
@@ -55,17 +55,17 @@ To make contributions to Soletta you should:
     ```
   9. Close the PR after it was integrated and pushed, commenting it
 was done in the PR's web page. Alternatively you may use "Closes
-gh-<number-of-PR>" in the top commit's message, so that GitHub will
+gh-<number-of-PR>" on the top commit message, so that GitHub will
 automatically close the PR when it lands upstream.
 
 ## Commits
 
-Commits should be split by fix or featured added. Following that rule, try to keep commit series as granular as possible, so if some of them are wrong they can be dropped and the others will be applied. Also it makes it easier to find eventual regressions later.
+Commits should be split by fixed or featured added. Following that rule, try to keep commit series as granular as possible, so if some of them are wrong they can be dropped and others will be applied. Also, it makes it easier to find eventual regressions later.
 Code review is much easier in this case as well.
 
 Avoid coding styles changes in the same commits of real changes. Also only send coding style change commits if it seems really necessary -- we control code style quality by [helper tools](#code_style).
 
-Please invest some time on writing useful commit messages.
+Please invest some time writing useful commit messages.
 The following template should be used
 
     component: short description
@@ -98,17 +98,16 @@ For memory issues, a valgrind log could be pasted as well.
 <a name="submodules"></a>
 ## Updates on submodules
 
-Soletta's submodules, whenever need to be moved forward (or changed
+Soletta submodules, whenever they need to be moved forward (or changed
 anyhow) from the point they were at a given time, have to have that
 signaled to downstream users by means of a special flow. Moving them
-forward can be achieved with following command, for example:
+forward can be achieved with the following command, for example:
 
 ```
 git submodule update --remote
 ```
 
-After the desired changes in the submodule in question, `git diff`
-should be showing you something like:
+After the desired changes, `git diff` should show you something like this:
 
 ```
 diff --git a/src/thirdparty/tinycbor b/src/thirdparty/tinycbor
@@ -125,7 +124,7 @@ Get those changes in a commit and submit them.
 <a name="code_style"></a>
 ## Coding Style
 
-We follow a style defined in a [uncrustify](http://uncrustify.sourceforge.net/) [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but the summary is **similar to Linux's style, but using 4 spaces and no tabs**. One should **check the style of commits or staging area changes** by using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[Git Hooks|Contributing#git-hooks]] below.
+We follow a style defined in a [uncrustify](http://uncrustify.sourceforge.net/) [schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/uncrustify.schema). It's all specified in there, but in summary it is **similar to Linux's style, but using 4 spaces and no tabs**. One should **check the style of commits or staging area changes** by using our [tools/check-style.py](https://github.com/solettaproject/soletta/blob/master/tools/check-style.py). See [[Git Hooks|Contributing#git-hooks]] below.
 
 ## License
 
@@ -139,7 +138,7 @@ Significant changes should also list their author in [AUTHORS](https://github.co
 
 ## Test and Validate
 
-Before sending patches please run our tests (if you add any sample Soletta application in the patches, the last rule will exercise that):
+Before sending patches please run our tests (if you add any sample Soletta application into the patches, the last rule will exercise that):
 ```
     make check
     make check-fbp
@@ -147,7 +146,7 @@ Before sending patches please run our tests (if you add any sample Soletta appli
     make samples
 ```
 
-If you did changes in C, please check your memory usage with Valgrind (to catch memory errors such as leaks and invalid access) and the overall coverage of your tests:
+If you did changes in C, please check your memory usage with Valgrind (to catch memory errors such as leaks and invalid memory access) and the overall coverage of your tests:
 ```
     make check-fbp-valgrind
     make coverage
@@ -155,8 +154,8 @@ If you did changes in C, please check your memory usage with Valgrind (to catch 
 
 By taking these steps, you're most likely to get the
 [CI tool's](https://github.com/solettaproject/soletta/wiki/CI-and-QA)
-approval or your pull request. Without the bot being green, it's
-impossible anyone will accept your patch.
+approval on your pull request. Without the bot being green, it's
+impossible for anyone to accept your patch.
 
 ## Git Hooks
 
