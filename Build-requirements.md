@@ -5,8 +5,8 @@ chrpath    |         | yes      | If building without chrpath the user is suppos
 gcc        |>= 4.7   | no       |
 python     |>= 3.4   | no       |
 python3-jsonschema | | no        |
-libncurses5-dev | | yes | Required for 'make menuconfig'
-libncursesw5-dev | | yes | Required for 'make menuconfig'
+libncurses5-dev | | no | Required for building
+libncursesw5-dev | | no | Required for building
 graphviz | | yes | Required for 'make doc'
 imagemagick | | yes | Required for 'make doc'
 bzip2 | | yes | Required for 'make doc'
