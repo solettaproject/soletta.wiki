@@ -205,6 +205,27 @@ Requirements:
 * Language: Good knowledge of C.
 * Cross compilation experience not required but desirable.
 
+## Support the development of custom nodetypes
+
+**Mentors: Bruno Bottazzini**
+
+**Difficulty: Hard**
+
+Today Soletta Dev-App allows to use the default Soletta nodetypes[1]. Although this list of Nodetypes is extensive, the Soletta developer may want to add new features that it is not covered. 
+
+The Soletta Dev-App's editor should allow the creation of a custom node-type project in which the custom nodetype may be written in C or Javascript. We recommend to choose what language to give support first.
+
+Beyond of allowing the creation of the project, the editor should manage syntax errors and run the properly commands to append this new nodetype to the Soletta framework. Treating all the exceptions that these may cause.
+
+In the end the user will be able to use the new custom node inside of a FBP program.
+
+[1] - http://solettaproject.github.io/docs/nodetypes/
+
+Requirements:
+
+* Language: Knowledge in Javascript and/or C. 
+  Experience with NodeJS, AngularJS is required
+
 ## Implement auto-complete in Soletta Dev-App
 
 **Mentors: Bruno Bottazzini**
