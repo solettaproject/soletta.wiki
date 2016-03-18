@@ -1,12 +1,21 @@
 # Overview
 
-Soletta Project is a framework for making IoT devices. With Soletta Project's libraries, developers can easily write software for devices that control actuators/sensors and communicate using standard technologies. It enables adding smartness even on the smallest edge devices.
+Soletta Project is a framework for making IoT devices. With Soletta
+Project's libraries, developers can easily write software for devices
+that control actuators/sensors and communicate using standard
+technologies. It enables adding smartness even on the smallest edge
+devices.
 
-Portable and scalable, it abstracts details of hardware and OS, enabling developers to reuse their code and knowledge on different targets.
+Portable and scalable, it abstracts details of hardware and OS,
+enabling developers to reuse their code and knowledge on different
+targets.
 
-More details about it can be found on [README](https://github.com/solettaproject/soletta/blob/master/README.md)
+More details about it can be found on
+[README](https://github.com/solettaproject/soletta/blob/master/README.md)
 
 # Try it now!
+
+In order to get you started with Soletta, check the [[How to start]] section.
 
 If you happen to have a supported board supported by our Yocto [meta-soletta](https://github.com/solettaproject/meta-soletta) (Intel MinnowBoard MAX or Intel Edison, we need help to support more boards such as BeagleBone and Raspberry Pi), then check our pre-built images:
  * https://github.com/solettaproject/meta-soletta/releases
