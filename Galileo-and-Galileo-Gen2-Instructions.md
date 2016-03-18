@@ -1,11 +1,14 @@
+# Introduction
+
+This page is intended to provide instructions about how to build and run Soletta on the **Intel Galileo** and **Intel Galileo Gen2** boards.
+
 # Pre-requisites
  * Yocto SDK for Galileo installed in the host computer, There are two SDK options:
    * **Galileo Official SDK**:
-     * Allows you to use (and test) soletta without the need of a custom Galileo image SD card
+     * Allows you to use (and test) Soletta without the need of a custom Galileo image SD card
      * Instructions on how to create Galileo SDK can be found [here]
        (http://download.intel.com/support/processors/quark/sb/quark_bsp_buildandswuserguide_329687_006.pdf)
-     * You will also need Python 3 installed in the host computer (and some additional Python packages)
-       <TODO add list of additional packages here>
+     * The SDK must fulfill all [build requirements](https://github.com/solettaproject/soletta/wiki/Build-requirements)
    * **Soletta Custom Image** (see [meta-soletta](https://github.com/solettaproject/meta-soletta)):
      * The advantage is that Soletta will be already installed in the image accompanying the SDK.
        So this instructions are only needed if you want to override the installation
