@@ -20,6 +20,7 @@ Please use the [proposal template](#idea-template-title) when submitting. We sug
     * [Port Soletta to Brillo](#port-soletta-to-brillo)
   * Editor
     * [Implement auto-complete in Soletta Dev-App](#implement-auto-complete-in-soletta-dev-app)
+    * [Support the development of custom nodetypes] (#support-the-development-of-custom-nodetypes-in-soletta-development-application)
   * Tools
     * [sol-fbp-runner: Implement remote inspection](#sol-fbp-runner-implement-remote-inspection)
   * Bindings
