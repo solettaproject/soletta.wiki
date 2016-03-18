@@ -137,7 +137,7 @@ Long description (optional)
 
 ## Implement Python metatype for Soletta
 
-**Mentors: Flavio Ceolin**
+**Mentors: Flavio Ceolin, Ricardo Gonzaga**
 
 **Difficulty: Medium**
 
@@ -166,7 +166,7 @@ Long description (optional)
 
 ## Implement Go metatype for Soletta
 
-**Mentors: Flavio Ceolin**
+**Mentors: Flavio Ceolin, Ricardo Gonzaga**
 
 **Difficulty: Medium**
 
@@ -180,7 +180,7 @@ Long description (optional)
 
 ## Implement Lua metatype for Soletta
 
-**Mentors: Ederson de Souza**
+**Mentors: Ederson de Souza, Ricardo Gonzaga**
 
 **Difficulty: Medium**
 
