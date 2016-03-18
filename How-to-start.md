@@ -1,17 +1,17 @@
 ## Quick start
 
 This guide contains information and steps to use and create applications
-using Soletta framework.
+using the Soletta framework.
 
 Before starting, see the build requirements:
 
   [[Build-requirements]]
 
-It is necessary keep in mind that some requirements are optional and
-it is possible to build without them, but some features will not be
+It is necessary to keep in mind that some requirements are optional and
+it is possible to build Soletta without them, but some features will not be
 available. For instance, it is possible build Soletta without [libcurl]
 (http://https://curl.haxx.se/) but HTTP client features will be disabled,
-it means node types and C api.
+(both node types and C API).
 
 ### Building
 
@@ -23,10 +23,10 @@ make alldefconfig
 make -j
 ```
 
-All the build options are available through the menuconfig (`make menuconfig`).
-To see the other options and targets `make help`.
+All the build options are available through the menuconfig rule (`make menuconfig`).
+To see the other options and targets, issue `make help`.
 
-If one wants test the samples:
+If one wants to test the samples:
 
 ```
 make samples
@@ -36,10 +36,10 @@ make samples
 
 The default install prefix is `/usr/` so one must have write permission to
 that directory to be able to run `make install`. There are two different ways to
-change the install directory, giving the `DESTDIR` variable (`make install
-DESTDIR=/path/to/`) or through the menuconfig.
+change the install directory: setting the `DESTDIR` environment variable (`make install
+DESTDIR=/path/to/`) or through the ``menuconfig`` rule.
 
-If the install directory is not the default one, likely it will be necessary
+If the install directory is not the default one, likely it will be necessary to
 set some environment variables properly:
 
 ```
@@ -59,14 +59,14 @@ Network -> Enable DTLS (Datagram Transport Layer Security) support
 
 ### Playing with Soletta
 
-There are two paths to create an application using Soletta, using *C* API or
+There are two paths to create an application using Soletta, using its *C* API or
 writing a flow based programming file. The samples directory contains small
-applications for both cases. Please take a look in the `src/samples` folder.
+applications for both cases. Please take a look at the `src/samples` folder.
 
 Other resources are available in the wiki:
 
-* [[Logic-constructs-on-Soletta-flows]] - Introduction to flow base programming on Soletta
-* [[HTTP-on-Soletta-flows]] - Describe the available node types to deal with HTTP
+* [[Logic-constructs-on-Soletta-flows]] - Text to avoid pitfalls while doing flow base programming on Soletta
+* [[HTTP-on-Soletta-flows]] - Describes the available node types to deal with HTTP
 * [[JSON-on-Soletta-flows]] - How to use JSON on flows
 * [[Strings-on-Soletta-flows]] - Information about the general usage of strings over flows
 
