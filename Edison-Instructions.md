@@ -1,7 +1,10 @@
+# Introduction
+
+This page is intended to provide instructions about how to build and run Soletta on a **Intel Edison** board.
+
 # Pre-requisites
  * Yocto SDK for Edison installed in the host computer. Download [here](https://software.intel.com/en-us/iot/hardware/edison/downloads) in 'SDK - Cross Compile Tools'
- * You will also need Python 3 (>=3.4) installed in the host computer (and some additional Python packages)
-   * python3-jsonschema
+ * Make sure that the [build requirements](https://github.com/solettaproject/soletta/wiki/Build-requirements) are fulfilled
  * Know how to send files to your Edison board
  * Know how to connect to [Edison's linux terminal](https://software.intel.com/en-us/connecting-to-intel-edison-board-using-ethernet-over-usb)
 
