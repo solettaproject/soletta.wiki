@@ -4,7 +4,7 @@ SML is an open source machine learning library for development of IoT devices. I
 
 Initially supporting neural networks and fuzzy logic learning, using well established open source libraries it could be easily extended to support others.
 
-See [[Getting Started on SML]] for a tutorial.
+See [[Soletta Machine Learning: Light Sensor Tutorial]] for a complete tutorial.
 
 See [[Running SML in Galileo or Edison]] for more information about SML support in Galileo and Edison boards.
 
