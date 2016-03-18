@@ -205,7 +205,7 @@ Requirements:
 * Language: Good knowledge of C.
 * Cross compilation experience not required but desirable.
 
-## Support the development of custom nodetypes
+## Support the development of custom nodetypes in Soletta Development Application
 
 **Mentors: Bruno Bottazzini**
 
