@@ -16,6 +16,18 @@ Let's consider a very simple scenario, a product composed by a presence sensor, 
 If he/she forgets lights on and leaves, machine learning should suggest to turn lights off.
 
 # Modeling the solution
+In Machine Learning, We try to learn patterns from data.
+
+
+In this Problem we'll be focusing on a Sub-branch of Machine Learning Called Supervised Learning.
+
+
+In Supervised Learning,
+We give inputs and outputs to a machine over time and the machine learns pattern from those inputs and outputs.
+Machine Learning model is created from those patterns and machine tries to predict output(based on that model) when some new input is entered by them user.
+
+
+
 
 Before start coding, it's a good idea to think about the problem and try to answer a few questions:
  * What is it trying to learn?
@@ -24,7 +36,7 @@ Before start coding, it's a good idea to think about the problem and try to answ
  * (For fuzzy only) How can these variables change? Take on consideration the type of variables, ranges, how should they be separated on terms.
 
 # Coding
-**_In Coding Part_**,
+**_In This Part_**,
 * First we'll be choosing an appropriate engine for our machine learning problem.
 * Then,we'll create input and output variables for our experiment.
 * After that ,we'll register a callback which will be called every time new inputs are read and changes the        corresponding output values.
