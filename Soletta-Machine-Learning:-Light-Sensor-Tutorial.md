@@ -36,7 +36,7 @@ Before start coding, it's a good idea to think about the problem and try to answ
  * (For fuzzy only) How can these variables change? Take on consideration the type of variables, ranges, how should they be separated on terms.
 
 # Coding
-**_In This Part_**,
+**Problem Solving Process**
 * First we'll be choosing an appropriate engine for our machine learning problem.
 * Then,we'll create input and output variables for our experiment.
 * After that ,we'll register a callback which will be called every time new inputs are read and changes the        corresponding output values.
