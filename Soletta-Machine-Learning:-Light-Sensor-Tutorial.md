@@ -24,6 +24,14 @@ Before start coding, it's a good idea to think about the problem and try to answ
  * (For fuzzy only) How can these variables change? Take on consideration the type of variables, ranges, how should they be separated on terms.
 
 # Coding
+In Coding Part,
+First we'll be choosing an engine for our machine learning problem
+Then,we'll create input and output variables for our experiment.
+Then,we'll register a callback which will be called every time new inputs are read and changes the corresponding output values.
+For Prediction Phase 
+We have to register a change callback which will be called every time SML predicts a value.
+Now Everything is Set-up,we just have trigger the processing of SML via call_process().
+
 
 The SML main flow consist in the following steps:
 
