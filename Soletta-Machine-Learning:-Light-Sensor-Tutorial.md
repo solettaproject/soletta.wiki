@@ -13,7 +13,7 @@ For instructions on how to use machine learning on flows written with Soletta, s
 
 # Description of the Problem
 Let's consider a very simple scenario, a product composed by a presence sensor, a switch and a light bulb. So when the user gets in the her room presence sensor reads "on", the user press the switch turning the light on. When the user is leaving the room she disable the switch, turning the lights out, and the presence sensor reads "off".
-If she forgets lights on and leaves, machine learning should suggest to turn lights off.
+If he/she forgets lights on and leaves, machine learning should suggest to turn lights off.
 
 # Modeling the solution
 
