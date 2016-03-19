@@ -55,7 +55,7 @@ The SML main flow consist in the following steps:
 
 ## Choose an engine
 
-Let's use fuzzy engine for demonstration purposes, but both engines should be do fine for such scenario.
+Let's use fuzzy engine for demonstration purposes, but both engines should do just fine for such scenario.
 
 Start creating a file hello_world.c including general purpose header sml.h and sml_fuzzy specific for
 the chosen engine. sml_ann.h would be included if neural network would be used.
