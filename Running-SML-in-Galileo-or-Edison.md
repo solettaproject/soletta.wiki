@@ -1,4 +1,3 @@
-# Building SML to Galileo or Edison boards
 ## Building Soletta
 The first step is to build Soletta to the target platform.
 
