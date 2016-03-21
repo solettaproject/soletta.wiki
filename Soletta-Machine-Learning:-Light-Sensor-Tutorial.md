@@ -411,12 +411,10 @@ At the first times you try to retrieve SML may return _NaN_ as result while it d
 
     Sorry, can't predict light state.
 
-# Code samples
+# More samples
 
 There is a directory inside soletta-machine-learning repository with a few code samples:
 
     $ cd machine-learning/examples/
 
-List:
- * [Air conditioner](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_air_conditioner.c)
- * [Foosball score](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/foosball_example.c)
+You can find a list of samples with explanations of what they are about on [[Soletta Machine Learning Samples]].
