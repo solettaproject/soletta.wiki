@@ -24,4 +24,7 @@ We have a
 [repository](https://github.com/solettaproject/soletta-riot-samples)
 dedicated to samples as well. There, the samples have infrastructure
 to get built to at least two different platforms: Zephyr OS and RIOT
-OS.
+OS.  
+  
+We also have a page dedicated to Soletta Machine Learning samples, which are not part of the Soletta installation. You must install SML to get and to run them.  
+The list of samples can be found on the [[Soletta Machine Learning Samples]] page.
