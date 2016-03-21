@@ -7,8 +7,8 @@ Before starting, see the [[Build-requirements]].
 
 It is necessary to keep in mind that some requirements are optional and
 it is possible to build Soletta without them, but some features will not be
-available. For instance, it is possible build Soletta without [libcurl]
-(http://https://curl.haxx.se/) but HTTP client features will be disabled,
+available. For instance, it is possible to build Soletta without [libcurl]
+(http://https://curl.haxx.se/) but HTTP client features will be disabled
 (both node types and C API).
 
 ### Building
@@ -22,7 +22,7 @@ make -j
 ```
 
 All the build options are available through the menuconfig rule (`make menuconfig`).
-To see the other options and targets, issue `make help`.
+To see other options and targets, issue `make help`.
 
 If one wants to test the samples:
 
@@ -37,7 +37,7 @@ that directory to be able to run `make install`. There are two different ways to
 change the install directory: setting the `DESTDIR` environment variable (`make install
 DESTDIR=/path/to/`) or through the ``menuconfig`` rule.
 
-If the install directory is not the default one, likely it will be necessary to
+If the install directory is not the default one, it will probably be necessary to
 set some environment variables properly:
 
 ```
