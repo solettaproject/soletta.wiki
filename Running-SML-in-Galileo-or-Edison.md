@@ -113,6 +113,7 @@ Extract the tarballs:
     [target] $ tar xvf fuzzylite.tar
     [target] $ tar xvf sml.tar
 
-And that's it. To test SML copy any fbp sample from {SML repository path}/soletta_module/samples to target board and run it using sol-fbp-runner. For example:
+And that's it. To test SML copy any fbp sample from {SML repository path}/soletta_module/samples to target board and run it using <code>sol-fbp-runner</code>. For example:
+
     [target] $ cd soletta-machine-learning/soletta_module/samples/foosball/
     [target] $ SOL_FLOW_MODULE_RESOLVER_CONFFILE=edison_fuzzy.json sol-fbp-runner foosball_limited.fbp
