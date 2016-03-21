@@ -1,6 +1,6 @@
  * [[Home]]
  * [[Documentation]]
- * [[How-to-report-an-issue]]
+ * [[How to Report an Issue|How-to-report-an-issue]]
  * [[Contributing]]
  * [[Porting]]
  * [[Samples]]
