@@ -271,7 +271,7 @@ It will be done in a simple loop, making 150 _sml_process()_ calls, but more ela
 After all these steps, code should look like this:
 
 ```C
-   #include <math.h>
+#include <math.h>
 #include <sml.h>
 #include <sml_fuzzy.h>
 #include <stdio.h>
