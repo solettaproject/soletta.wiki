@@ -28,7 +28,7 @@ on how to design them (besides
   ``sol_http_encode_params()``
  * When a parameter or return value is of a scalar type and is not
    merely a numerical status value, but a meaningful piece of
-   information, use the specific type for the size of the all the
+   information, use the specific type for the size of all the
    range you expect in there (e.g. ``int32_t
    sol_pwm_get_duty_cycle(const struct sol_pwm *pwm)``, where the duty
    cycle returned is explicitly set to be of ``int32_t``—not just
@@ -70,11 +70,25 @@ struct. The ``SOL_NO_API_VERSION`` thing is there for Soletta static
 builds, that should ignore versioning (and not even compile the
 support).
 
+Don't forget, at the public functions receiving those handles, to
+check for their API, as in:
+
+```
+#ifndef SOL_NO_API_VERSION
+    if (SOL_UNLIKELY(config->api_version != SOL_NAMESPACE_API_VERSION)) {
+        SOL_WRN("Namespace handle version mismatch: found '%u', "
+            "expected '%u'",
+            sol_namespace->api_version, SOL_NAMESPACE_API_VERSION);
+        return NULL;
+    }
+#endif
+```
+
 ### C++
 
 Soletta is a C API, but it's meant to be used by C++ code with no
 issues. Thus, when declaring macros that may have issues on C++, please
-take care of making it C++-compatible, as in
+take care of making them C++-compatible, as in
 
 ```
 #ifdef __cplusplus
