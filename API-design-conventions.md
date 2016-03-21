@@ -101,3 +101,8 @@ take care of making them C++-compatible, as in
     sizeof(*(_val)), SOL_BUFFER_FLAGS_MEMORY_NOT_OWNED | SOL_BUFFER_FLAGS_NO_NUL_BYTE);
 #endif /* __cplusplus */
 ```
+
+Finally, when adding macros as new API, don't forget to add usage of
+them to the ``headers.cc.in`` file, so that our ``make check-pp``
+build rule exercises those macros under a C++ compilation and assures
+we're fine.
