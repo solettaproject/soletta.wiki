@@ -384,6 +384,8 @@ main(int argc, char *argv[])
     return 0;
 }
 ```
+
+Alternatively you can simply get the [Light Sensor sample source code](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_doc.c).
     
 ## Output
 
