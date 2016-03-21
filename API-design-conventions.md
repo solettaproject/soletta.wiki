@@ -12,6 +12,9 @@ on how to design them (besides
    module's name is the next namespacing token in a function name
    (e.g. ``sol_util_timespec_add()`` is one of the functions of the
    Soletta utilities set).
+ * When defining an API symbol, separate all individual words with
+   "``_``", as in ``sol_vector_get_no_check()`` (never
+   ``sol_vector_get_nocheck()`` or similar).
  * When the function acts on a given module's handle, its name must
    compose the function's final namespace as well (e.g.
    ``sol_coap_packet_ref()``, where we're under the CoAP module and,
@@ -25,7 +28,19 @@ on how to design them (besides
  * Public macros should be namespaced as well, as in
    ``SOL_COAP_CODE_EMPTY``.
  * When naming functions with verb and object, respect this order, as in
-  ``sol_http_encode_params()``
+   ``sol_http_encode_params()``.
+ * Try to follow the common verbs we already use for common handle
+   operations, like ``add``/``del`` for creation and deletion,
+   ``ref``/``unref`` for reference count management, ``get``/``set``
+   for getter/setters. We also use ``take`` at situations where you
+   pass ownership of some handle to the function (e.g.
+   ``sol_flow_send_string_take_packet()``) and ``steal`` when you do
+   the contrary (e.g. ``sol_buffer_steal()``).
+ * When doing getters for boolean attributes, try to follow the
+   pattern ``sol_namspace_is_attribute()``, as in
+   ``sol_flow_packet_is_composed_type()``.
+ * Try not to make awkward abbreviations when creating an API (e.g.
+   ``SOL_COAP_RSPCODE_OK`` should be ``SOL_COAP_RESPONSE_CODE_OK``).
  * When a parameter or return value is of a scalar type and is not
    merely a numerical status value, but a meaningful piece of
    information, use the specific type for the size of all the
@@ -83,6 +98,15 @@ check for their API, as in:
     }
 #endif
 ```
+
+At code using your added Soletta API, don't forget to issue
+
+```
+SOL_SET_API_VERSION(sol_namespace.api_version = SOL_NAMESPACE_API_VERSION; )
+```
+
+as well. If ``SOL_NO_API_VERSION`` is set, you must still issue the
+line above as good practice, since it will be a no-op.
 
 ### C++
 
