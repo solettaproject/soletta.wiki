@@ -6,7 +6,7 @@ Currently we have the following samples:
 ### Light Sensor  
 This sample is an introduction to SML.  
 It simulates a scenario with a presence sensor and a light bulb controlled by the user that eventually forgets to turn lights off.  
-You can read a full tutorial that goes through this sample on [[Soletta Machine Learning: Light Sensor Tutorial]]  
+You can read a full tutorial that goes through this sample on [[Soletta Machine Learning: Light Sensor Tutorial]].  
 [Light Sensor source code](https://github.com/solettaproject/soletta-machine-learning/blob/master/examples/example_doc.c)
 
 ### Air Conditioner  
