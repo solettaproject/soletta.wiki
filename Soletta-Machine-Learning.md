@@ -8,6 +8,8 @@ See [[Soletta Machine Learning: Light Sensor Tutorial]] for a complete tutorial.
 
 See [[Running SML in Galileo or Edison]] for more information about SML support in Galileo and Edison boards.
 
+Its code is hosted at [solettaproject/soletta-machine-learning](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
+
 # Introduction to Machine Learning
 Machine learning is a subfield of Artificial Inteligence that aims in creating computer software that take actions without being strictly programmed to do them. To achieve this, the software needs to be trained using example data, so predictions can be made and decisions can be taken.
 
@@ -91,7 +93,3 @@ More information about each term in the [online API](http://solettaproject.githu
 * Higher memory consumption
 * Tends to forget non recurring events
 * only it provides prediction when the state is similar to state already previously read. This is only a problem when there is a need for prediction in all iterations.
-
-# Code
-
-Code is hosted at [GitHub](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
