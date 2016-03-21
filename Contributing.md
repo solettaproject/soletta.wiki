@@ -121,6 +121,11 @@ index f0791a2..b80318a 160000
 
 Get those changes in a commit and submit them.
 
+<a name="api_conventions"></a>
+## API Conventions
+
+When adding new API to Soletta, please follow our [[API design conventions]].
+
 <a name="code_style"></a>
 ## Coding Style
 
