@@ -21,7 +21,7 @@ The samples are divided in categories, as follows:
 * [[Samples:Unix Socket]]
 
 We have a
-[repository](https://github.com/solettaproject/soletta-riot-samples)
+[repository](https://github.com/solettaproject/soletta-small-oses-samples)
 dedicated to samples as well. There, the samples have infrastructure
 to get built to at least two different platforms: Zephyr OS and RIOT
 OS.  
