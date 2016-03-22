@@ -9,9 +9,9 @@ resulting folder ``build/stage/samples``).
 The samples are divided in categories, as follows:
 
 * [[Samples:Basics]]
+* [[Samples:Intermediate]]
 * [[Samples:C API]]
 * [[Samples:Calamari Lure]] (MinnowBoard MAX)
-* [[Samples:Foosball]]
 * [[Samples:Grove Kit]]
 * [[Samples:GTK gallery]]
 * [[Samples:I/O]]
