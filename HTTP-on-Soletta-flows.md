@@ -195,8 +195,8 @@ keyboard(keyboard/boolean:binary_code=97,toggle=true) OUT -> ENABLED static(http
 
 ## OAUTH
 
-The OAUTH node simplifies the oauth's authentication process. It makes easy
-one get the access tokens from web services that uses this kind of
+The OAUTH node simplifies the oauth authentication process. It makes easy
+for one to get the access tokens from web services that uses this kind of
 authentication.
 
 - ``oauth/v1``<a name="oauth_v1"></a>
@@ -208,13 +208,13 @@ oauth(oauth/v1:request_token_url="https://api.twitter.com/oauth/request_token",c
 oauth TOKEN -> IN console(console)
 ```
 
-just replacing the ``consumer_key`` and ``consumer_key_secret`` with
-the properly twitter's application values. In the example above, one
+just replacing ``consumer_key`` and ``consumer_key_secret`` with
+the proper twitter application values. In the example above, one
 should access the link
 ``http://the_host_ip_here:8080/twitter/oauth_start`` to start the
-authentication's process. Then one will be redirect to
-twitter(http://twitter.com) to authorize the application and in the end
-of the process the tokens will be sent on the ``TOKEN`` port.
+authentication process. Then one will be redirected to
+twitter(http://twitter.com) to authorize the application and at the end
+of the process the tokens will be sent to the ``TOKEN`` port.
 
 The authentication will always start at ``http://<the_host_ip_here>:8080/<namespace>/oauth_start``,
 where ``<namespace>`` is given in the ``namespace`` option.
