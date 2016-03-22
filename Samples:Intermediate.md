@@ -1,8 +1,6 @@
-###[src/samples/flow/foosball/](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/foosball)
+###[foosball.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/foosball/foosball.fbp)
 
-**Depends on GTK+ 3**
-
-###[foosball.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/foosball.fbp)
+**Depends on GTK+ 3**  
 
 *Diagrams*:
 
