@@ -2,7 +2,7 @@ These nodes implement the client and server side of the protocols HTTP
 and HTTPS.  It allows one to make any kind of request, i. e. set
 custom headers, data, method and so on. Also, it's possible to serve
 the basic types such as booleans, strings, integers and floats. Also
-there is node to deal with OAUTH authentication process.
+there is node to deal with OAuth authentication process.
 
 Soletta has plenty of utility nodes dealing with HTTP in both sides,
 client and server:
@@ -30,7 +30,7 @@ client and server:
   * [``http-server/float``](#http_server_float)
   * [``http-server/static``](#http_server_static)
 
-* [OAUTH](http://solettaproject.github.io/docs/nodetypes/#category_43)
+* [OAuth](http://solettaproject.github.io/docs/nodetypes/#category_43)
   * [``oauth/v1``](#oauth_v1)
 
 ## HTTP Client
@@ -193,9 +193,9 @@ port.
 keyboard(keyboard/boolean:binary_code=97,toggle=true) OUT -> ENABLED static(http-server/static:path="/tmp/www/",namespace="/static",start=false)
 ```
 
-## OAUTH
+## OAuth
 
-The OAUTH node simplifies the oauth authentication process. It makes easy
+The OAuth node simplifies the oauth authentication process. It makes easy
 for one to get the access tokens from web services that uses this kind of
 authentication.
 
