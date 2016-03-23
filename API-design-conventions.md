@@ -15,6 +15,8 @@ on how to design them (besides
  * When defining an API symbol, separate all individual words with
    "``_``", as in ``sol_vector_get_no_check()`` (never
    ``sol_vector_get_nocheck()`` or similar).
+ * Soletta handle names *never* get ``handle`` as part of their names,
+   as it's redundant.
  * When the function acts on a given module's handle, its name must
    compose the function's final namespace as well (e.g.
    ``sol_coap_packet_ref()``, where we're under the CoAP module and,
