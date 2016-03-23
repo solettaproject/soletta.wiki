@@ -27,7 +27,7 @@ Feature | Dependency | version | optional | comment
 -----------|-----------|---------|----------|---------
 oic-server | tinycbor | >= 0.2 | yes |  `git submodule init && git submodule update` to fetch the code
 MQTT | mosquitto | | yes |
-LWM2M | built-in | | yes | requires a libc with `long long` type support in IO functions like `printf/scanf` (in Newlib it would be the `--enable-newlib-io-long-long` option turned on) to function properly
+LWM2M | built-in |>= 1.4 | yes | requires a libc with `long long` type support in IO functions like `printf/scanf` (in Newlib it would be the `--enable-newlib-io-long-long` option turned on) to function properly
 
 ### Strings
 Dependency | version | optional | comment
