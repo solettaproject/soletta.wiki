@@ -6,7 +6,7 @@ with the code given by ``sol-fbp-generator`` run on the ``.fbp``.
 
 Those tests are made possible by the use of a special family of nodes
 — the
-[*test*](http://solettaproject.github.io/docs/nodetypes/#category_30)
+[*test*](http://solettaproject.github.io/docs/nodetypes/#category_test)
 ones. The main nodes are presented there as the *generators* and
 *validators*. The former ease the task of generating sequential
 packages to feed other nodes input ports (thus testing whatever
