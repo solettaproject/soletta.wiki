@@ -66,6 +66,8 @@ gen(test/boolean-generator:sequence="TT")
 gen OUT -> TICK temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
 ```
 
+**Note:** Some sensors may not properly answer two consecutive read requests. So, code samples above may **not** work properly on all sensors. For those sensors, add a waiting time between two requests, as it'll be detailed on next sections.
+
 For more information on test nodes, refer to [[Testing with Soletta flows]].
 
 Say, now, we have more complicated loop schemes, as in:
