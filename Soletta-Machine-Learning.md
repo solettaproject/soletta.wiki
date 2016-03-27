@@ -62,10 +62,21 @@ To keep SML always updated with users needs, Fuzzy engine assigns higher weights
 In Fuzzy Logic Engine, fuzzy terms are created using mathematical functions. The membership of a fuzzy value to a term is defined by the function applied to that value.
 Fuzzy Logic Engine supports 5 different terms:
 * Ramp
-* Triangle
+
+ A ramp term uses a mathematical function defined by its start and end points. Start parameters is the coordinate in X axis where the ramp is in its minimum value (zero). End parameter is the coordinate in Y axis where the ramp is in its maximum value (1.0). If start < end we will have a positive ramp. If end < start we will have a negative ramp. 
+* Triangle 
+
+  A triangle term uses a mathematical function defined by 3 vertex (a, b c). For X coordinates between vertex        a and b, function value is obtained by the linear function connecting points (vertex_a; 0) to (vertex_b; 1). In vertex_b, function value will 1.0 and from vertex_b to vertex_c, function value is obtained by the linear function connecting opints (vertex_b; 1.0) to (vertex_c; 0). For all other X values, the function value will be zero.
 * Rectangle
+
+ A rectangle term uses a mathematical function defined by its start and end points. For any X value from start to end, the function value will be 1.0. For all other X values, the function value will be zero.
 * Cosine
+
+ Cosine term value is obtained by the function value from a cosine function centered in X coordinate center and with width defined by width parameter. The maximum value (1.0) of the cosine function is in X coordinate center.
+
 * Gaussian
+
+ Gaussian term value is obtained by the function value from a gaussian function defined by the parameters mean, standard_deviation. The maximum value in Y axis of the gaussian function is 1.0.
 
 More information about each term in the [online API](http://solettaproject.github.io/docs/sml/)
 
