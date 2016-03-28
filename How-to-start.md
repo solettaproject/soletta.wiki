@@ -67,6 +67,7 @@ Other resources are available in the wiki:
 * [[HTTP-on-Soletta-flows]] - Describes the available node types to deal with HTTP
 * [[JSON-on-Soletta-flows]] - How to use JSON on flows
 * [[Strings-on-Soletta-flows]] - Information about the general usage of strings over flows
+* [Tutorial - Developing an application using Soletta](https://github.com/solettaproject/soletta/blob/master/doc/tutorials/ostro-oic-tutorial/step0/tutorial.md) - A step by step guide to write an application using Soletta
 
 ### Contributing
 
