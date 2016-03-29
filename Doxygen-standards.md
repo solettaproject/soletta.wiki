@@ -2,9 +2,17 @@
 
 All public C API must be documented with Doxygen.
 
-List of commands:
+To use it some commands must be written on comment blocks. Most used commands on Soletta's documentation are:
+ * `@brief` to describe functions, structs, sections
+ * `@param` to talk about each function parameter
+ * `@return` to explain what user should expect when calling a function
+ * `@see` and `@ref` to reference related documentation
+ * `@li` for list items
+ * `@code` and `@endcode` to include snippets
+ * `@c` to use typewriter font - to refer word of code
+ * `@note` to add extra notes users should learn about
 
-https://www.stack.nl/~dimitri/doxygen/manual/commands.html
+For a complete list of all commands available please refer to the [official documentation](https://www.stack.nl/~dimitri/doxygen/manual/commands.html)
 
 Doxygen supports many ways to write docs, so we'll try to follow some standards for our project, exemplified below
 
