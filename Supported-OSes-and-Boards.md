@@ -1,0 +1,33 @@
+# Operating Systems support
+
+Soletta supports many different OSes and features supported on each of them varies.
+ * [Linux](https://www.kernel.org/)
+ * [Zephyr](https://www.zephyrproject.org/)
+ * [RIOT](http://www.riot-os.org/)
+ * [Contiki](http://www.contiki-os.org/)
+
+Some OSes depends on boards configuration for specific features, there is no standard
+(case of Contiki)
+
+           |  Linux   |  Zephyr   |  RIOT  |  Contiki
+-----------|----------|-----------|--------|-----------
+GPIO       |   yes    |   yes     |  yes   |   yes
+I2C        |   yes    |   yes     |  yes   |   no
+AIO        |   yes    |   yes     |  yes   |   no
+SPI        |   yes    |   yes     |  yes   |   no
+UART       |   yes    |   yes     |  yes   |   no
+CoAP       |   yes    |   yes     |  yes   |   no
+OIC        |   yes    |   yes     |  yes   |   no
+LWM2M      |   yes    |   yes     |  yes   |   no
+
+# Boards support
+
+Since Soletta supports most relevant OSes for IoT market, it runs fine on many boards.
+Some issues that may rise up when running on different boards is the need for [pinmux](https://github.com/solettaproject/soletta/wiki/PinMux), memory and storage constraints. 
+
+Boards tested so far:
+ * Intel Edison (Linux)
+ * Intel Galileo Gen 2 (Linux)
+ * Intel Minnowboard Max (Linux)
+ * Quark SE Dev Board (Zephyr)
+ * Atmel X (RIOT)
