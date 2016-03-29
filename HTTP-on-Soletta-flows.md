@@ -7,7 +7,7 @@ there is node to deal with OAuth authentication process.
 Soletta has plenty of utility nodes dealing with HTTP in both sides,
 client and server:
 
-* [Client](http://solettaproject.github.io/docs/nodetypes/#category_9)
+* [Client](http://solettaproject.github.io/docs/nodetypes/#category_http-client)
   * [``http-client/int``](#http_client_int)
   * [``http-client/string``](#http_client_string)
   * [``http-client/boolean``](#http_client_boolean)
@@ -23,14 +23,14 @@ client and server:
   * [``http-client/get-headers``](#http_client_get_headers)
   * [``http-client/get-cookies``](#http_client_get_cookies)
 
-* [Server](http://solettaproject.github.io/docs/nodetypes/#category_52)
+* [Server](http://solettaproject.github.io/docs/nodetypes/#category_http-server)
   * [``http-server/int``](#http_server_int)
   * [``http-server/string``](#http_server_string)
   * [``http-server/boolean``](#http_server_boolean)
   * [``http-server/float``](#http_server_float)
   * [``http-server/static``](#http_server_static)
 
-* [OAuth](http://solettaproject.github.io/docs/nodetypes/#category_43)
+* [OAuth](http://solettaproject.github.io/docs/nodetypes/#category_oauth)
   * [``oauth/v1``](#oauth_v1)
 
 ## HTTP Client
