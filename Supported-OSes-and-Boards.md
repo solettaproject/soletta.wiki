@@ -1,12 +1,12 @@
 # Operating Systems support
 
-Soletta supports many different OSes and features supported on each of them varies.
+Soletta supports many different OSes and features available on each of them vary.
  * [Linux](https://www.kernel.org/)
  * [Zephyr](https://www.zephyrproject.org/)
  * [RIOT](http://www.riot-os.org/)
  * [Contiki](http://www.contiki-os.org/)
 
-Some OSes depends on boards configuration for specific features, there is no standard
+Some OSes depend on board configuration for specific features, there is no standard
 (case of Contiki)
 
            |  Linux   |  Zephyr   |  RIOT  |  Contiki
