@@ -8,7 +8,7 @@ May one need to do such translations, though, this document comes to illustrate 
 
 The first procedural construct one might want to emulate on flows is a for loop:
 
-```
+```C
 for (int i = MIN_VAL; i < MAX_VAL; i++) {
    do_something(i);
 }
@@ -18,7 +18,7 @@ The nodes that directly map to those constructs are the accumulator ones. They g
 
 The first limitation on flow logic we get is on emulating a repeating loop with an action that only takes the time of its own computation (the ``do_something()`` part). The "flow way" of writing that would be to chain a series of nodes doing the repeating steps in sequence. However, if that inner computation involves a timeout, we can mimic the original procedural behavior with the joint work of accumulator and timer nodes:
 
-```
+```C
 for (int i = MIN_VAL; i < MAX_VAL; i++) {
    do_something(i);
    sleep(TIMEOUT);
@@ -39,7 +39,7 @@ One important thing to notice is that in the original code we had a blocking wai
 
 To translate the end of the loop condition (``i < MAX_VAL``), one could use the int/equal node to get that comparison:
 
-```
+```prolog
 filter(boolean/filter)
 constant_max(constant/int:value=MAX_VAL)
 acc OUT -> IN0 comp_max(int/equal)
@@ -51,7 +51,7 @@ We also make use of a boolean filter, since we're only interested in the true pa
 
 We have to add that these constructs are useful when you got a bunch of repetitions to make. If you only new a couple of them, you could achieve that result by using fewer nodes. Consider the Soletta nodes that receive *ticks* as input. If in a test you only want to tick it, say, twice, a simple ``.fbp`` like follows would do:
 
-```
+```prolog
 tick_1(constant/empty)
 tick_2(constant/empty)
 temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
@@ -61,7 +61,7 @@ tick_2 OUT -> TICK temp
 
 As yet another way of achieving that, we have the *test generator* family of nodes, that produce pre-defined sequences of packages for you (for testing purposes mainly, thus the naming):
 
-```
+```prolog
 gen(test/boolean-generator:sequence="TT")
 gen OUT -> TICK temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
 ```
@@ -72,7 +72,7 @@ For more information on test nodes, refer to [[Testing with Soletta flows]].
 
 Say, now, we have more complicated loop schemes, as in:
 
-```
+```C
 while (true) {
    for (int i = MIN_VAL; i < MAX_VAL; i++) {
       do_somenthing(i);
@@ -89,7 +89,7 @@ while (true) {
 
 We can achieve that in a flow by using ``comp_max``'s output also start the ``TIMEOUT_MID`` timer, that in turn will start a timer to exercise ``acc``'s ``DEC`` port, decreasing the values instead of increasing. A minimum value comparison construct could then be used to wrap all things around. The translation starts to get a bit clumsy, though — four timers, two comparison node blocks, etc. We can do better with another type of node: the wave-generator:
 
-```
+```prolog
 timer(timer:interval=TIMEOUT_INNER)
 wave(wave-generator/trapezoidal:min=MIN_VAL,max=MAX_VAL,ticks_inc=MAX_VAL,ticks_dec=MAX_VAL,ticks_at_min=TIMEOUT_FINAL/TIMEOUT_INNER,ticks_at_max=TIMEOUT_MID/TIMEOUT_INNER,start_tick=TIMEOUT_FINAL)
 
@@ -103,7 +103,7 @@ Our syntax does not support the division operations we did in the node options (
 
 Say, now, that we got procedural code that goes like this:
 
-```
+```C
 int var = MIN_VAL;
 while (true) {
     if (var > MAX_VAL) {
@@ -118,7 +118,7 @@ while (true) {
 
 In loops that we wrap around a count to the initial value (from ``MAX_VAL`` to ``MIN_VAL`` again or vice-versa), we can capture that we reached the extreme values slightly better than using the int/equal idiom plus its helper nodes — we can use the accumulator's ``OVERFLOW`` and ``UNDERFLOW`` ports. If one keeps sending packets to the node's ``INC`` port, at the time its state is the maximum value and a next increment operation happens, it outputs the minimum value again, together with an empty packet on its ``OVERFLOW`` port (the underflow event is analogous). So we end up with the following translation:
 
-```
+```prolog
 timer(timer:interval=TIMEOUT)
 acc(int/accumulator:setup_value=val:MIN_VAL|min:MIN_VAL|max:MAX_VAL|step:1)
 acc OUT -> IN do_something(console:prefix=something)
@@ -130,7 +130,7 @@ Since ``do_something_else()`` and ``do_something()`` both happen when we pass th
 
 Consider now the following code:
 
-```
+```C
 int var = MIN_VAL;
 while (true) {
     if (var == (MAX_VAL + MIN_VAL)/2) {
@@ -146,7 +146,7 @@ while (true) {
 
 Here we do not act on the loop's extreme values, but on a middle one, so the int/equal nodes idiom has to be used. One would feel tempted to write something like what follows to translate it:
 
-```
+```prolog
 timer(timer:interval=TIMEOUT)
 do_something_else(console:prefix="do_something_else: ")
 do_something(console:prefix="do_something: ")
