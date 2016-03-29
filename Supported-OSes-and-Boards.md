@@ -11,6 +11,9 @@ Some OSes depend on board configuration for specific features, there is no stand
 
            |  Linux   |  Zephyr   |  RIOT  |  Contiki
 -----------|----------|-----------|--------|-----------
+MAINLOOP   |   yes    |   yes     |  yes   |   yes
+FLOW       |   yes    |   yes     |  yes   |   yes
+WORKER THREADS |   yes    |   no     |  yes   |   no
 GPIO       |   yes    |   yes     |  yes   |   yes
 I2C        |   yes    |   yes     |  yes   |   no
 AIO        |   yes    |   yes     |  yes   |   no
@@ -31,3 +34,4 @@ Boards tested so far:
  * Intel Minnowboard Max (Linux)
  * Quark SE Dev Board (Zephyr)
  * Atmel SAMR21 Xplained Pro (RIOT)
+ * Raspberry Pi (Linux)
