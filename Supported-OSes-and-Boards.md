@@ -30,4 +30,4 @@ Boards tested so far:
  * Intel Galileo Gen 2 (Linux)
  * Intel Minnowboard Max (Linux)
  * Quark SE Dev Board (Zephyr)
- * Atmel X (RIOT)
+ * Atmel SAMR21 Xplained Pro (RIOT)
