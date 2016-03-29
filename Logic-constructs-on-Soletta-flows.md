@@ -27,7 +27,7 @@ for (int i = MIN_VAL; i < MAX_VAL; i++) {
 
 Here, since we got a timed repetition of the steps, we can achieve the same functionality in a flow like that:
 
-```
+```prolog
 timer(timer:interval=TIMEOUT)
 acc(int/accumulator:setup_value=val:MIN_VAL|min:MIN_VAL|max:MAX_VAL|step:1)
 timer OUT -> INC acc OUT -> IN do_something(console)
