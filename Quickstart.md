@@ -1,7 +1,7 @@
 This guide contains information and steps to use and create applications
 using the Soletta framework.
 
-Before starting, see the [[Build-requirements]].
+Before starting, see the [[Build requirements]].
 
 It is necessary to keep in mind that some requirements are optional and
 it is possible to build Soletta without them, but some features will not be
@@ -61,10 +61,10 @@ applications for both cases. Please take a look at the `src/samples` folder.
 
 Other resources are available in the wiki:
 
-* [[Logic-constructs-on-Soletta-flows]] - Text to avoid pitfalls while doing flow base programming on Soletta
-* [[HTTP-on-Soletta-flows]] - Describes the available node types to deal with HTTP
-* [[JSON-on-Soletta-flows]] - How to use JSON on flows
-* [[Strings-on-Soletta-flows]] - Information about the general usage of strings over flows
+* [[Logic constructs on Soletta flows]] - Text to avoid pitfalls while doing flow base programming on Soletta
+* [[HTTP on Soletta flows]] - Describes the available node types to deal with HTTP
+* [[JSON on Soletta flows]] - How to use JSON on flows
+* [[Strings on Soletta flows]] - Information about the general usage of strings over flows
 * [Tutorial - Developing an application using Soletta](https://github.com/solettaproject/soletta/blob/master/doc/tutorials/ostro-oic-tutorial/step0/tutorial.md) - A step by step guide to write an application using Soletta
 
 ### Contributing
