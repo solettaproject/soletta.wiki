@@ -13,10 +13,10 @@ error packets as output.
 Soletta has plenty of utility nodes dealing with strings on your
 flows, namely:
 
-* [Constant](http://solettaproject.github.io/docs/nodetypes/#category_41)
+* [Constant](http://solettaproject.github.io/docs/nodetypes/#category_constant)
   * [``constant/string``](#constant_string)
 
-* [String](http://solettaproject.github.io/docs/nodetypes/#category_17)
+* [String](http://solettaproject.github.io/docs/nodetypes/#category_string)
   * [``string/compare``](#string_compare)
   * [``string/concatenate``](#string_concatenate)
   * [``string/starts-with``](#string_starts_with)
@@ -32,7 +32,7 @@ flows, namely:
   * [``string/split``](#string_split)
   * [``string/uuid``](#string_uuid)
 
-* [Converter](http://solettaproject.github.io/docs/nodetypes/#category_8)
+* [Converter](http://solettaproject.github.io/docs/nodetypes/#category_converter)
   * [``converter/string-to-blob``](#converter_string_to_blob)
   * [``converter/string-to-boolean``](#converter_string_to_boolean)
   * [``converter/string-to-byte``](#converter_string_to_byte)
@@ -48,20 +48,20 @@ flows, namely:
   * [``converter/timestamp-to-string``](#converter_timestamp_to_string)
   * [``converter/error``](#converter_error)
 
-* [Filter-repeated](http://solettaproject.github.io/docs/nodetypes/#category_11)
+* [Filter-repeated](http://solettaproject.github.io/docs/nodetypes/#category_filter-repeated)
   * [``filter-repeated/string``](#filter_repeated_string)
 
-* [HTTP](http://solettaproject.github.io/docs/nodetypes/#category_47)
+* [HTTP Server](http://solettaproject.github.io/docs/nodetypes/#category_http-server) and [HTTP Client](http://solettaproject.github.io/docs/nodetypes/#category_http-client)
   * [``http-server/string``](#http_server_string)
   * [``http-client/string``](#http_client_string)
 
-* [Persistence](http://solettaproject.github.io/docs/nodetypes/#category_26)
+* [Persistence](http://solettaproject.github.io/docs/nodetypes/#category_persistence)
   * [``persistence/string``](#persistence_string)
 
-* [Switcher](http://solettaproject.github.io/docs/nodetypes/#category_12)
+* [Switcher](http://solettaproject.github.io/docs/nodetypes/#category_swither)
   * [``switcher/string``](#switcher_string)
 
-* [Unix-socket](http://solettaproject.github.io/docs/nodetypes/#category_36)
+* [Unix-socket](http://solettaproject.github.io/docs/nodetypes/#category_unix-socket)
   * [``unix-socket/string-reader``](#unix_socket_string_reader)
   * [``unix-socket/string-writer``](#unix_socket_string_writer)
 
