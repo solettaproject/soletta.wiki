@@ -4,7 +4,7 @@ If you are a student and would like to make a proposal for Soletta Project Organ
 
 Please use the [proposal template](#idea-template-title) when submitting. We suggest to [talk to us](https://github.com/solettaproject/soletta/wiki#community) before your final submission so potential mentors could help you to improve them.
 
-Also you may be interested on take a look on [how to start](https://github.com/solettaproject/soletta/wiki/How-to-start) on Soletta and see more information about ideas on our [list archives](https://lists.solettaproject.org/pipermail/soletta-dev/2016-March/) before asking for more details.
+You may also be interested to take a look at Soletta's [[Quickstart]] page and see more information about ideas on our [list archives](https://lists.solettaproject.org/pipermail/soletta-dev/2016-March/) before asking for more details.
 
 If you're looking for simple tasks to understand a bit more about Soletta, there are some [easy tasks](https://github.com/solettaproject/soletta/issues?q=is%3Aissue+is%3Aopen+label%3A%22easy+task%22) and [documentation tasks](https://github.com/solettaproject/soletta/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation) in our tracker.
 
