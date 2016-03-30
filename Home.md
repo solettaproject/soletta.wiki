@@ -15,7 +15,7 @@ More details about it can be found on
 
 # Try it now!
 
-In order to get you started with Soletta, check the [[How to start]] section.
+In order to get you started with Soletta check the [[Quickstart]] page.
 
 If you happen to have a supported board supported by our Yocto [meta-soletta](https://github.com/solettaproject/meta-soletta) (Intel MinnowBoard MAX or Intel Edison, we need help to support more boards such as BeagleBone and Raspberry Pi), then check our pre-built images:
  * https://github.com/solettaproject/meta-soletta/releases
