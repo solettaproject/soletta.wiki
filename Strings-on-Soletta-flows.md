@@ -58,7 +58,7 @@ flows, namely:
 * [Persistence](http://solettaproject.github.io/docs/nodetypes/#category_persistence)
   * [``persistence/string``](#persistence_string)
 
-* [Switcher](http://solettaproject.github.io/docs/nodetypes/#category_swither)
+* [Switcher](http://solettaproject.github.io/docs/nodetypes/#category_switcher)
   * [``switcher/string``](#switcher_string)
 
 * [Unix-socket](http://solettaproject.github.io/docs/nodetypes/#category_unix-socket)
