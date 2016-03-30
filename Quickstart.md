@@ -1,5 +1,3 @@
-## Quick start
-
 This guide contains information and steps to use and create applications
 using the Soletta framework.
 
