@@ -24,8 +24,8 @@ They come with a web-based IDE that allows you to easily try Soletta, the [Solet
 
 
 # Community
- * IRC: #soletta (freenode) - [web client](https://webchat.freenode.net/)
- * [Mail lists](http://lists.solettaproject.org)
+ * IRC: #soletta (freenode) - [web client](https://webchat.freenode.net/) - [log](http://irclog.whitequark.org/soletta) - [log archive](http://irclog.whitequark.org/soletta/index/)
+ * [Mail lists](http://lists.solettaproject.org) - [Dev list archive](https://lists.solettaproject.org/pipermail/soletta-dev/)
  * [Twitter](https://twitter.com/solettaproject)
  * [Youtube Channel](https://www.youtube.com/channel/UCZHYr_2XdLzaEVUT1F5aMHw)
 
