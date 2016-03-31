@@ -133,7 +133,7 @@ We follow a style defined in a [uncrustify](http://uncrustify.sourceforge.net/) 
 
 ## License
 
-Files should contain a license header, specifying who owns the copyright. Since Soletta is to be used in small operating systems (besides Linux) and these often are compiled as a single statically linked binary we require the **BSD-3 clause** [license](https://github.com/solettaproject/soletta/blob/master/COPYING).
+Files should contain a license header, specifying who owns the copyright. Since Soletta is to be used in small operating systems (besides Linux) and these often are compiled as a single statically linked binary we require the **Apache 2.0** [license](https://github.com/solettaproject/soletta/blob/master/COPYING).
 
 Whenever adding new files, ensure the license is included at the top of the file. One can **check the licensing status of new files from commits** using our [tools/check-license.sh](https://github.com/solettaproject/soletta/blob/master/tools/check-license.sh). See [[Git Hooks|Contributing#git-hooks]] below.
 
