@@ -2,9 +2,12 @@ If you're going to contribute with code just keep reading this but if you're goi
 
 ## Before you contribute
 
-We don't ask for any kind of copyright assignment, you are owner o  the copyright of your changes. However we need to ensure you're the author of your changes so please do the following http://developercertificate.org/
+We don't ask for any kind of copyright assignment, you are owner of the copyright of your changes.
+However we need to ensure you're the author of your changes.
 
-To submit a code you must sign your commits, certifying that you are able to contribute with the code, using your real name.
+So please indicate that you certify you are able to contribute the code by adding a signed-off-by line at the end of your commit message, using your real name.
+
+This indicates that your contribution abides to the [following rules](http://developercertificate.org/).
 
 When commiting you can use the <code>-s</code> flag to automatically append the "sign-off-by" line in your commit message:
 
