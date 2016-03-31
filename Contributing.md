@@ -7,7 +7,7 @@ However we need to ensure you're the author of your changes.
 
 So please indicate that you certify you are able to contribute the code by adding a signed-off-by line at the end of your commit message, using your real name.
 
-This indicates that your contribution abides to the [following rules](http://developercertificate.org/).
+This indicates that your contribution abides to the [Developer Certificate of Origin](http://developercertificate.org/) rules.
 
 When commiting you can use the <code>-s</code> flag to automatically append the "sign-off-by" line in your commit message:
 
