@@ -11,7 +11,7 @@ available. For instance, it is possible to build Soletta without [libcurl]
 
 ### Building
 
-In order to have Soletta built and running:
+In order to have Soletta built and running, do:
 
 ```
 make thirdparty-update
@@ -27,6 +27,11 @@ If one wants to test the samples:
 ```
 make samples
 ```
+
+This is for compiling on your current host machine. If you want to
+cross-compile Soletta, please check:
+
+* [[Compiling Soletta for Zephyr]]
 
 #### Tips and tricks
 
