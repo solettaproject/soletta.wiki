@@ -105,19 +105,22 @@ And check if the output is displayed without errors.
 
 # Appendix
 ## Galileo's official SDK tricks
-Unfortunately, a few extra steps are needed in order to fulfil Soletta's build requirements.
-A detailed explanation about each change can be found in the sections bellow.
+Unfortunately, a extra steps is needed in order to fulfil Soletta's build requirements.
+
+Soletta use several tools written in Python 3 during a pre-build stage and
+Galileo official SDK setup the environment to use Python 2.7.3 that won't work with
+Soletta tools. To fix this, we will modify PYTHONHOME so the Python installed in the
+host computer is used instead of the one provided by the SDK. We have two options for this: unset the environment variable after the SDK setup or remove the line that set the variable in the SDK setup script.
+
+### Option 1 - Unset the variable (The preferred way)
+
 ```
 [host]$ unset PYTHONHOME
 ```
-It's recommended to create either a function or script to reproduce those steps instead of
-permanently apply the changes to `<SDK_INSTALL_PATH>/environment-setup-i586-poky-linux-uclibc`.
+It's recommended to create either a function or script to reproduce this step after the SDK environment setup.
 
-### Modify 'PYTHONHOME'
-Soletta use several tools written in Python 3 during a sort of pre-build stage and
-Galileo official SDK setup the environment to use Python 2.7.3 that won't work with
-Soletta tools. To fix this, we will modify PYTHONHOME so the Python installed in the
-host computer is used instead of the one provided by the SDK:
+### Option 2 - Modify 'PYTHONHOME' in the SDK setup script
+
 ```diff
 - export PYTHONHOME=<SDK_INSTALL_PATH>/sysroots/x86_64-pokysdk-linux/usr
 ```
