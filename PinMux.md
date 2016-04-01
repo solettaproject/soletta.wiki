@@ -4,7 +4,7 @@ Due to size and spec restrictions, is common to have a physical I/O pin shared b
 
 ## How it's done in Soletta
 
-Since the multiplexer implementation differs a lot between boards, it would be practically impossible to add support for all. Instead, entry points were added in Soletta's I/O APIs that allows the execution of board specific code to do the necessary setup. This code is provided through a special kind of module in Soletta called 'pinmux module'. This way, the multiplexer code needed for new boards can be fully developed and maintained in external repositories. All it is needed is to implement the 'pinmux' module API, install the module in the corrected path and provide Soletta with means to [detected the board](#Board Detection).
+Since the multiplexer implementation differs a lot between boards, it would be practically impossible to add support for all. Instead, entry points were added in Soletta's I/O APIs that allows the execution of board specific code to do the necessary setup. This code is provided through a special kind of module in Soletta called 'pinmux module'. This way, the multiplexer code needed for new boards can be fully developed and maintained in external repositories. All it is needed is to implement the 'pinmux' module API, install the module in the corrected path and provide Soletta with means to [detected the board](#board-detection).
 
 In Linux, this folder is usually `<DESTDIR>/lib/modules/pin-mux`.
 
