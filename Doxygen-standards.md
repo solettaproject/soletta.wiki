@@ -43,25 +43,26 @@ How you should write a function documentation:
  * Finally, add a @return command if function isn't void. If memory must be freed for the user, you must tell her here. If other specific functions must be used too.
 
 E.g.:
-
-    /**
-     * @brief Opens a given pin by its board label as general purpose input or output.
-     *
-     * This function only works when the board was successfully detected
-     * by Soletta and a corresponding
-     * pin multiplexer module was found.
-     *
-     * @note A pin defined by @a label should be opened just once, calling this function more than once
-     * for the same pin results in undefined behavior - per platform basis.
-     *
-     * @see sol_gpio_open_raw(), sol_gpio_close().
-     *
-     * @param label The pin to be opened.
-     * @param config Contains the pin configuration.
-     *
-     * @return A new @ref sol_gpio instance on success, @c NULL otherwise.
-     */
-     struct sol_gpio *sol_gpio_open_by_label(const char *label, const struct sol_gpio_config *config) SOL_ATTR_WARN_UNUSED_RESULT;
+```C
+/**
+ * @brief Opens a given pin by its board label as general purpose input or output.
+ *
+ * This function only works when the board was successfully detected
+ * by Soletta and a corresponding
+ * pin multiplexer module was found.
+ *
+ * @note A pin defined by @a label should be opened just once, calling this function more than once
+ * for the same pin results in undefined behavior - per platform basis.
+ *
+ * @see sol_gpio_open_raw(), sol_gpio_close().
+ *
+ * @param label The pin to be opened.
+ * @param config Contains the pin configuration.
+ *
+ * @return A new @ref sol_gpio instance on success, @c NULL otherwise.
+ */
+struct sol_gpio *sol_gpio_open_by_label(const char *label, const struct sol_gpio_config *config) SOL_ATTR_WARN_UNUSED_RESULT;
+```
 
 ### Structs and enums
 
@@ -74,44 +75,48 @@ Remember to keep a @brief with a very small description to be listed together wi
 It seems to not even list them.
 So if you want to make sure documentation will be displayed, it's required to add a @struct command with struct name:
 
-    /**
-     * @struct sol_coap_packet
-     *
-     * @brief Opaque handler for a CoAP packet.
-     *
-     * [...]
+```C
+/**
+ * @struct sol_coap_packet
+ *
+ * @brief Opaque handler for a CoAP packet.
+ *
+ * [...]
+ */
+```
 
 Inline:
 
-    /**
-     * @brief Enum for I2C bus speed.
-     *
-     * Must be choosen when opening a bus with sol_i2c_open() and
-     * sol_i2c_open_raw().
-     */
-    enum sol_i2c_speed {
-        SOL_I2C_SPEED_10KBIT = 0, /**< flag for low speed */
-        SOL_I2C_SPEED_100KBIT, /**< flag for normal speed */
-        SOL_I2C_SPEED_400KBIT, /**< flag for fast speed */
-        SOL_I2C_SPEED_1MBIT, /**< flag for fast plus speed */
-        SOL_I2C_SPEED_3MBIT_400KBIT /**< flag for high speed */
-    };
-
+```C
+/**
+ * @brief Enum for I2C bus speed.
+ *
+ * Must be choosen when opening a bus with sol_i2c_open() and
+ * sol_i2c_open_raw().
+ */
+enum sol_i2c_speed {
+    SOL_I2C_SPEED_10KBIT = 0, /**< flag for low speed */
+    SOL_I2C_SPEED_100KBIT, /**< flag for normal speed */
+    SOL_I2C_SPEED_400KBIT, /**< flag for fast speed */
+    SOL_I2C_SPEED_1MBIT, /**< flag for fast plus speed */
+    SOL_I2C_SPEED_3MBIT_400KBIT /**< flag for high speed */
+};
+```
 
 Above:
 
-
-    /**
-     * @brief Structure to hold the configuration of a GPIO device.
-     *
-     * When opening a GPIO with sol_gpio_open_by_label(), sol_gpio_open() or
-     * sol_gpio_open_raw(), the parameters with which the GPIO is configured are
-     * those defined in this structure.
-     *
-     * If there's a need to change any of these parameters, the GPIO must be closed
-     * and opened again with a new configuration.
-     */
-    struct sol_gpio_config {
+```C
+/**
+ * @brief Structure to hold the configuration of a GPIO device.
+ *
+ * When opening a GPIO with sol_gpio_open_by_label(), sol_gpio_open() or
+ * sol_gpio_open_raw(), the parameters with which the GPIO is configured are
+ * those defined in this structure.
+ *
+ * If there's a need to change any of these parameters, the GPIO must be closed
+ * and opened again with a new configuration.
+ */
+struct sol_gpio_config {
     #ifndef SOL_NO_API_VERSION
     #define SOL_GPIO_CONFIG_API_VERSION (1)
         uint16_t api_version;
@@ -173,54 +178,63 @@ Above:
                  *              is called.
                  */
                 void (*cb)(void *data, struct sol_gpio *gpio, bool value);
-     * [...]
-
+```
 
 ### Groups
 
-    /**
-     * @defgroup GPIO GPIO
-     * @ingroup IO
-     *
-     * GPIO (General Purpose Input/Output) API for Soletta.
-     *
-     * @{
-     */
+```C
+/**
+ * @defgroup GPIO GPIO
+ * @ingroup IO
+ *
+ * GPIO (General Purpose Input/Output) API for Soletta.
+ *
+ * @{
+ */
+```
 
 Root groups must be added to our mainpage list at
     src/lib/common/include/sol-mainloop.h
 
 E.g.:
 
-    /**
-     * @mainpage Soletta Project Documentation
-     *
-     * [...]
-     * For a better reference, check the following groups:
-     * @li @ref Comms
-     * @li @ref Datatypes
-     * @li @ref Flow
-     * @li @ref IO
-     * [...]
-     */
+```C
+/**
+ * @mainpage Soletta Project Documentation
+ *
+ * [...]
+ * For a better reference, check the following groups:
+ * @li @ref Comms
+ * @li @ref Datatypes
+ * @li @ref Flow
+ * @li @ref IO
+ * [...]
+ */
+```
 
 ### Files
 
-    /**
-     * @file
-     * @brief These routines are used for GPIO access under Soletta.
-     */
+```C
+/**
+ * @file
+ * @brief These routines are used for GPIO access under Soletta.
+ */
+```
 
 ### Lists and references
 
-    * SML is divided in the following groups:
-    *
-    * @li @ref Engine
-    * @li @ref Fuzzy_Engine
-    * @li @ref Log
-    * @li @ref Mainloop
-    * @li @ref Ann_Engine
-    * @li @ref Variables
+```C
+/**
+ * SML is divided in the following groups:
+ *
+ * @li @ref Engine
+ * @li @ref Fuzzy_Engine
+ * @li @ref Log
+ * @li @ref Mainloop
+ * @li @ref Ann_Engine
+ * @li @ref Variables
+ */
+```
 
 ### Code snippets
 
@@ -228,28 +242,36 @@ May be done by two different ways: referencing samples or writing code:
 
 Reference:
 
-    * Choosing engines and creating variables is straight-forward after
-    * [...]
-    *
-    * @dontinclude example_doc.c
-    * @skip main
-    * @until sml_set_output_state_changed_callback
-    *
-    * Terms are a way to split the values in the range in meaningful parts.
-    * [...]
-    *
-    * @until }
+```C
+/**
+ * Choosing engines and creating variables is straight-forward after
+ * [...]
+ *
+ * @dontinclude example_doc.c
+ * @skip main
+ * @until sml_set_output_state_changed_callback
+ *
+ * Terms are a way to split the values in the range in meaningful parts.
+ * [...]
+ *
+ * @until }
+ */
+```C
 
 Writing code:
 
-    * Example to identify a request:
-    * @code
-    * struct sol_coap_packet *req = X;
-    * if (sol_coap_header_get_code(req) & SOL_COAP_REQUEST_MASK)
-    *     {
-    *         // do something
-    *     }
-    *@endcode
+```C
+/**
+ * Example to identify a request:
+ * @code
+ * struct sol_coap_packet *req = X;
+ * if (sol_coap_header_get_code(req) & SOL_COAP_REQUEST_MASK)
+ *     {
+ *         // do something
+ *     }
+ * @endcode
+ */
+```
 
 ### Known issues
 
@@ -257,16 +279,20 @@ Apparently doxygen gets confused by our macros to set required use of result or 
 
 For instance:
 
-    struct sol_http_client_connection *sol_http_client_request_with_interface(enum sol_http_method method,
-        const char *url, const struct sol_http_params *params,
-        const struct sol_http_request_interface *interface,
-        const void *data) SOL_ATTR_NONNULL(2, 4) SOL_ATTR_WARN_UNUSED_RESULT;
+```C
+struct sol_http_client_connection *sol_http_client_request_with_interface(enum sol_http_method method,
+    const char *url, const struct sol_http_params *params,
+    const struct sol_http_request_interface *interface,
+    const void *data) SOL_ATTR_NONNULL(2, 4) SOL_ATTR_WARN_UNUSED_RESULT;
+```
 
 will produce in documentation a variable struct sol_http_client_connection SOL_ATTR_WARN_UNUSED_RESULT
 
 Changing macros order seems to avoid this issue:
 
-    struct sol_http_client_connection *sol_http_client_request_with_interface(enum sol_http_method method,
-        const char *url, const struct sol_http_params *params,
-        const struct sol_http_request_interface *interface,
-        const void *data) SOL_ATTR_WARN_UNUSED_RESULT SOL_ATTR_NONNULL(2, 4);
+```C
+struct sol_http_client_connection *sol_http_client_request_with_interface(enum sol_http_method method,
+    const char *url, const struct sol_http_params *params,
+    const struct sol_http_request_interface *interface,
+    const void *data) SOL_ATTR_WARN_UNUSED_RESULT SOL_ATTR_NONNULL(2, 4);
+```
