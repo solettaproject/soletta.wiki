@@ -121,6 +121,8 @@ It's recommended to create either a function or script to reproduce this step af
 
 ### Option 2 - Modify 'PYTHONHOME' in the SDK setup script
 
+Apply the following change to `<SDK_INSTALL_PATH>/environment-setup-i586-poky-linux-uclibc`
+
 ```diff
 - export PYTHONHOME=<SDK_INSTALL_PATH>/sysroots/x86_64-pokysdk-linux/usr
 ```
