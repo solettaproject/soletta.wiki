@@ -18,7 +18,7 @@ Board detection files are JSON files that are in compliance with [this json sche
 
 ### Board Definition
 
-A 'board definition' is composed by the board 'name' and a 'validation array'. A successfully validation occurs when each 'rule' in the 'validation array' succeed. Then, 'name' is used by Soletta as the current board name.
+A 'board definition' is composed by the board 'name' and a 'validation' array. A successfully validation occurs when each 'rule' in the 'validation array' succeed. Then, 'name' is used by Soletta as the current board name.
 
 The following snippet is the 'board entry' to detect a Intel Galileo Gen1:
 
@@ -39,3 +39,19 @@ The following snippet is the 'board entry' to detect a Intel Galileo Gen1:
 A 'validation rule' or just 'rule' has three parts: file_path, match array, dont_match array. Only 'file_path' is required and in this case a rule succeed if the file exists.
 
 'match' is an array of regular expressions that should have at least one match in the file pointed by 'file_path'. While 'dont_match' is the same except that the expressions cannot match the content of the file.
+
+```json
+{
+   "name": "intel-minnow-max-linux_gt_3_17",
+   "validation": [
+      {
+         "file_path": "/sys/devices/virtual/dmi/id/board_name",
+         "match": [ "MinnowBoard MAX" ]
+      },
+      {
+         "file_path": "/proc/sys/kernel/osrelease",
+         "dont_match": [ "^[0-2][.]", "^3[.][0-9][.]", "^3[.][0-1][0-7]" ]
+      }
+   ]
+}
+```
