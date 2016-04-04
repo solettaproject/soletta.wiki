@@ -72,9 +72,9 @@ It has two rules in the **validation** array:
 },
 ```
 
-That is used to detect if the OS as identified by the OS matches the expected name for a Minnowborad. If this rule fails, the validation fails and the system skips to the next _board entry_.
+This one is used to detect if the board as identified by the OS matches the expected name of a MinnowBoard Max. If this rule fails, the validation fails and the system skips to the next _board entry_.
 
-If it succeeds, validation procceds to the next rule:
+If it succeeds, the validation proceeds to the next rule:
 
 ```json
 {
