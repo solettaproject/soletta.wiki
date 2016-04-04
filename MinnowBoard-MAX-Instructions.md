@@ -11,7 +11,7 @@
     git clone git://git.yoctoproject.org/poky
     cd poky && git checkout 3a5e46b6ed483e43251da7e328b9299189997722
 
-####Intel layer: 
+#### [Intel layer](https://www.yoctoproject.org/downloads/bsps/jethro20/intel-core2-32): 
     
     cd ~/yocto
     git clone git://git.yoctoproject.org/meta-intel
