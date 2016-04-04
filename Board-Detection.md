@@ -18,7 +18,19 @@ Board detection files are JSON files that are in compliance with [this json sche
 
 ## Board Definition
 
-A 'board definition' is composed by the board 'name' and a 'validation array'. A successfully validation occurs when each 'rule' in the 'validation array' succeed. Than, 'name' string is used by Soletta as the current board name.
+A 'board definition' is composed by the board 'name' and a 'validation array'. A successfully validation occurs when each 'rule' in the 'validation array' succeed. Than, 'name' string is used by Soletta as the current board name. The following snippet is the 'board entry' to detect a Intel Galileo Gen1:
+
+```json
+{
+   "name": "intel-galileo-rev-d",
+   "validation": [
+      {
+         "file_path": "/sys/devices/virtual/dmi/id/board_name",
+         "match": [ "Galileo$" ]
+      }
+   ]
+}
+```
 
 ## Validation Rule
 
