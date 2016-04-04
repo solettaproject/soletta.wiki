@@ -1,51 +1,55 @@
-###### Downloading
-1- Access and select the image for Intel® Edison: https://github.com/solettaproject/meta-soletta/releases/latest
+On this document you'll learn how to install a pre-build image on your Intel® Edison
+and access it via SSH.
 
-###### Image installation
-0- Uncrompress image
+## Download Image
+Access and select the image for Intel® Edison:  
+    https://github.com/solettaproject/meta-soletta/releases/latest
 
-1- You have now two options using Intel® Flash Utility Tool or using the Script
+## Install on your board
+After decompressing the downloaded image you have now two options using Intel® Flash Utility Tool or using the flash script.
 
-##### Intel® Flash Utility Tool
-1- Follow the instruction for the Utility tool in the site:
-        https://software.intel.com/en-us/articles/flash-tool-lite-user-manual
+### Intel® Flash Utility Tool
+To install using the Utility tool follow the instructions from its site:
+    https://software.intel.com/en-us/articles/flash-tool-lite-user-manual
 
-##### Flash with script
-1- Connect micro-usb cable in Intel® Edison
+### Flash with script
+First you'll need to connect to your Intel® Edison via micro-USB.
+After that just run the following script as root and follow its instructions:
 
-2- Run the following script as root and follow its instructions:
+For Linux:
 
-Linux:
+    [host]$ sudo ./flashall.sh
 
-        sudo ./flashall.sh
+For Windows:  
 
-Windows:
-
-Follow the instructions of the following site:
+Follow the instructions of the following site:  
 http://www.intel.com/support/edison/sb/CS-035286.htm
 
-More information can be found :
+More information can be found:  
 https://github.com/solettaproject/soletta/wiki/Edison-Instructions#yocto
 
-###### Booting Image
-1- To access Intel® Edison via SERIAL
+### Booting Image
+To verify that you successfully booted you'll need to access Intel® Edison via serial or USB.
 
-1.1- On Linux: https://software.intel.com/en-us/setting-up-serial-terminal-on-system-with-linux
+### Accessing via serial on Linux:  
+https://software.intel.com/en-us/setting-up-serial-terminal-on-system-with-linux
 
-1.2 - On Windows: https://software.intel.com/en-us/setting-up-serial-terminal-on-system-with-windows
+### Accessing via serial on Windows:  
+https://software.intel.com/en-us/setting-up-serial-terminal-on-system-with-windows
 
-2- To access Intel® Edison via SSH (Easier if you are going to use Soletta Dev-App)
+Then you'll be ready access Intel® Edison via SSH. (easier if you are going to use Soletta Dev-App)
 
-2.1 - For Linux and Windows can be found here: https://software.intel.com/en-us/connecting-to-intel-edison-board-using-ethernet-over-usb
+### Accessing via USB for both Linux and Windows:  
+https://software.intel.com/en-us/connecting-to-intel-edison-board-using-ethernet-over-usb
 
-###### Accessing Soletta Dev-App
-1- Connect your Intel® Edison into a network
+### Accessing Soletta Dev-App
+First you you'll need to connect your Intel® Edison into a network.  
+With the connection in place, get your board's IP address by running the command:
 
-2- Get galileo IP address running the command
+    [host]$ ifconfig -a
 
-        ifconfig -a
+Then in a web browser navigate to: <code>http://\<BOARD_IP_ADDRESS\>:8080</code>
 
-3- In a web browser type: http://EDISON_IP_ADDRESS:8080
-
-###### About Soletta Dev-App project
+### About Soletta Dev-App project
+More information about the Soletta Dev-App project can be found on its official wiki:  
 https://github.com/solettaproject/soletta-dev-app/wiki
