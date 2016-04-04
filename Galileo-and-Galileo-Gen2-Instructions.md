@@ -20,15 +20,15 @@ This page is intended to provide instructions about how to build and run Soletta
 
 As the first step, you need to fetch Soletta's source code. It can be done by either cloning the git repository or downloading a tar.gz from a specific tag:
 
-    git clone git://github.com/solettaproject/soletta
+    [host]$ git clone git://github.com/solettaproject/soletta
 
 or for example v1_beta10:
 
-    wget https://github.com/solettaproject/soletta/archive/v1_beta10.tar.gz
+    [host]$ wget https://github.com/solettaproject/soletta/archive/v1_beta10.tar.gz
 
 Then, inside the Soletta's directory, be sure to run the following commands:
 
-    git submodule init && git submodule update
+    [host]$ git submodule init && git submodule update
 
 This will make git fetch the source code of the submodules. It is needed to enable some features, like the JavaScript nodetype.
 
