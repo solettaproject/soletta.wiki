@@ -4,10 +4,10 @@ To keep instructions about a variety of boards in Soletta itself would be imposs
 
 In order to discover the underlying board, Soletta searches for the board name in the following places in the listed order:
 
-* SOL_BOARD_NAME environment variable (Linux)
-* BOARD_NAME value configured during the build
-* Detect the board by processing the rules of files found in PKGSYSCONFDIR/boards and
-  SOL_DATADIR/boards (Linux)
+* **SOL_BOARD_NAME** environment variable (Linux)
+* **BOARD_NAME** value configured during the build
+* Detect the board by processing the rules of files found in **PKGSYSCONFDIR/boards** and
+  **SOL_DATADIR/boards** (Linux)
   * Default folders: '/etc/soletta/boards' and '/usr/share/soletta/boards'
   * '99_board_detect.json' that is shipped with Soletta has rules for some boards like Intel Edison,
     Intel Galileo, Intel Minnowboard Max and Raspberry Pi
