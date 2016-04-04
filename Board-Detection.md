@@ -36,9 +36,14 @@ The following snippet is the 'board entry' to detect a Intel Galileo Gen1:
 
 ### Validation Rule
 
-A 'validation rule' or just 'rule' has three parts: file_path, match array, dont_match array. Only 'file_path' is required and in this case a rule succeed if the file exists.
+A 'validation rule' (or just 'rule') is a set of checks that need to succeed in order to the board be detected as being the one named by the 'board definition'.
 
-'match' is an array of regular expressions that should have at least one match in the file pointed by 'file_path'. While 'dont_match' is the same except that the expressions cannot match the content of the file.
+A 'rule' has three parts:
+* 'file_path' - on which the checks are applied
+* 'match' array' - an array of regular expressions that should have at least one match in the file pointed by 'file_path'
+* 'dont_match' array - similar to the 'match_array' except that the expressions cannot match the content of the file
+
+Only 'file_path' is required and in this case a rule succeed if the file exists.
 
 ```json
 {
