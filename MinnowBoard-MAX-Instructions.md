@@ -6,7 +6,7 @@
  * Create a directory to place yocto subdirs, e.g.:
     `mkdir ~/yocto && cd ~/yocto`
 
-####poky (Yocto's reference distro):
+#### [Poky](https://www.yoctoproject.org/downloads) (Yocto's reference distro):
 
     git clone git://git.yoctoproject.org/poky
     cd poky && git checkout 3a5e46b6ed483e43251da7e328b9299189997722
