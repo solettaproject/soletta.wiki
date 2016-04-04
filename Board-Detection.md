@@ -40,7 +40,7 @@ A _validation rule_ (or just _rule_) is a set of checks that need to succeed in 
 
 A _rule_ has three parts:
 * **file_path** - on which the checks are applied
-* **match** array' - an array of regular expressions that should have at least one match in the file pointed by **file_path**
+* **match** array - an array of regular expressions that should have at least one match in the file pointed by **file_path**
 * **dont_match** array - similar to the **match** array except that the expressions cannot match the contents of the file
 
 Only **file_path** is required and in this case a rule succeed if the file exists.
@@ -63,3 +63,24 @@ The following snippet is the _board entry_ to detect a Intel Minnowboard Max run
 }
 ```
 
+It has two rules in the **validation** array:
+
+```json
+{
+   "file_path": "/sys/devices/virtual/dmi/id/board_name",
+   "match": [ "MinnowBoard MAX" ]
+},
+```
+
+That is used to detect if the OS as identified by the OS matches the expected name for a Minnowborad. If this rule fails, the validation fails and the system skips to the next _board entry_.
+
+If it succeeds, validation procceds to the next rule:
+
+```json
+{
+   "file_path": "/proc/sys/kernel/osrelease",
+   "dont_match": [ "^[0-2][.]", "^3[.][0-9][.]", "^3[.][0-1][0-7]" ]
+}
+```
+
+This rule is used to check if the kernel version is greater than 3.17. If it is, all validations have passed and Soletta will assume that the board is a MinnowBoard Max running a linux newer than 3.17 and "intel-minnow-max-linux_gt_3_17" will be used as the board name.
