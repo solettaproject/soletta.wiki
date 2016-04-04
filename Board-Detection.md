@@ -14,13 +14,13 @@ In order to discover the underlying board, Soletta searches for the board name i
 
 ## Board Detection File
 
-Board detection files are JSON files that are in compliance with [this json schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/board-detect.schema) and allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of 'boards', on which each element is a 'board definition' (or 'board entry'). Soletta traverses the list until a successful validation occurs and the order of the boards listed matters so pay close attention to use this fact in your favor. [Here](https://github.com/solettaproject/soletta/blob/master/data/jsons/50-default.json) is possible to see an usage example.
+Board detection files are JSON files that are in compliance with [this json schema](https://github.com/solettaproject/soletta/blob/master/data/schemas/board-detect.schema) and allows one to describe a set of rules that are used to identify a given board. In general, the file is an array of **boards**, on which each element is a _board definition_ (or _board entry_). Soletta traverses the list until a successful validation occurs and the order of the boards listed matters so pay close attention to use this fact in your favor. [Here](https://github.com/solettaproject/soletta/blob/master/data/jsons/50-default.json) is possible to see an usage example.
 
 ### Board Definition
 
-A 'board definition' is composed by the board 'name' and a 'validation' array. A successfully validation occurs when each 'rule' in the 'validation array' succeed. Then, 'name' is used by Soletta as the current board name.
+A _board definition_ is composed by the board **name**' and a **validation** array. A successfully validation occurs when each _rule_ in the **validation array** succeed. Then, **name** is used by Soletta as the current board name.
 
-The following snippet is the 'board entry' to detect a Intel Galileo Gen1:
+The following snippet is the _board entry_ to detect a Intel Galileo Gen1:
 
 ```json
 {
@@ -36,14 +36,16 @@ The following snippet is the 'board entry' to detect a Intel Galileo Gen1:
 
 ### Validation Rule
 
-A 'validation rule' (or just 'rule') is a set of checks that need to succeed in order to the board be detected as being the one named by the 'board definition'.
+A _validation rule_ (or just _rule_) is a set of checks that need to succeed in order to the board be detected as being the one named by the _board definition_.
 
-A 'rule' has three parts:
-* 'file_path' - on which the checks are applied
-* 'match' array' - an array of regular expressions that should have at least one match in the file pointed by 'file_path'
-* 'dont_match' array - similar to the 'match_array' except that the expressions cannot match the content of the file
+A _rule_ has three parts:
+* **file_path** - on which the checks are applied
+* **match** array' - an array of regular expressions that should have at least one match in the file pointed by **file_path**
+* **dont_match** array - similar to the **match** array except that the expressions cannot match the contents of the file
 
-Only 'file_path' is required and in this case a rule succeed if the file exists.
+Only **file_path** is required and in this case a rule succeed if the file exists.
+
+The following snippet is the _board entry_ to detect a Intel Minnowboard Max running a linux kernel newer than 3.17:
 
 ```json
 {
@@ -60,3 +62,4 @@ Only 'file_path' is required and in this case a rule succeed if the file exists.
    ]
 }
 ```
+
