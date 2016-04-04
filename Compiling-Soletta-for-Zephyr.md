@@ -4,7 +4,7 @@ choice<sup>[1](#footnote_01)</sup>. We tested this with Zephyr's [latest SDK](ht
 
 #### ``Makefile``
 
-```
+```make
 check_vars := $(and $(SOLETTA_BASE_DIR),$(ZEPHYR_BASE),$(ZEPHYR_GCC_VARIANT),$(ZEPHYR_SDK_INSTALL_DIR))
 vars_missing := $(if $(check_vars),"","yes")
 
@@ -55,7 +55,7 @@ Now for Zephyr's expected ``Makefile.app``.
 
 #### ``Makefile.app``
 
-```
+```make
 SOLETTA_INST_PATH := $(SOLETTA_BASE_DIR)/build/soletta_sysroot
 SOLETTA_INCLUDE_PATH := $(SOLETTA_INST_PATH)/usr/include/soletta
 SOLETTA_LIB_PATH := $(SOLETTA_INST_PATH)/usr/lib/libsoletta.a
@@ -93,7 +93,7 @@ needed*, just place it under your build dir.
 
 #### ``Makefile.soletta``
 
-```
+```make
 export TARGETCC = $(strip $(CC))
 export TARGETLD = $(strip $(LD))
 export TARGETAR = $(strip $(AR))
@@ -145,7 +145,7 @@ where you should place all the Soletta application source files, a
 makefile with Zephyr's expected syntax for building each of them and
 eventually their required ``CFLAGS`` and such, e.g.:
 
-```
+```make
 obj-y := main.o
 
 ```
