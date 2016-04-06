@@ -44,7 +44,7 @@ you going.
 
 # Starting
 
-See [[How-to-start]]
+See [[Quickstart]]
 
 # Contributing
 
