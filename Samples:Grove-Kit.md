@@ -34,16 +34,32 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 ![Grove Buzzer](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-buzzer.jpg)
 
 ## Grove LED Accumalator and Wave Generator (LED PWM)
-See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-led-accumulator.fbp).
 
+These samples are about using PWM to control the intensity of a LED. A translations of Grove_LED/Grove_LED.ino, from https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_for_Arduino.git.
+
+The same setup serves both:
 ![Grove LED PWM](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-led-pwm.jpg)
 
+### LED - Accumulator
+
+It exemplify the usage of the accumulator node type in order to do the original file's looping.
+
+See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-led-accumulator.fbp).
+
+### LED - Wave Generator
+
+This sample is a more direct, less verbose way of doing the original file's looping, though the Wave Generator node.
+
+See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-led-wave-generator.fbp).
+
 ## Grove Light Sensor
+
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-light-sensor.fbp).
 
 ![Grove Light](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-light-sensor.jpg)
 
 ## Grove Sound Sensor
+
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-sound-sensor.fbp).
 
 ![Grove Sound](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-sound-sensor.jpg)
