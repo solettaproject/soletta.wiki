@@ -80,6 +80,9 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 ![Grove Temperature Sensor](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-temperature-sensor.jpg)
 
 ## Grove LCD Samples
+
+This set of samples exemplifies the usage of a variety of features of nodes wrote specifically to make LCD usage in flow a little easier. It also highlight how to do string format using flow based programming. All samples are meant to be used with the assembly illustrated bellow (a LCD connect via I2C).
+
 See the [code](https://github.com/solettaproject/soletta/tree/master/src/samples/flow/grove-kit/lcd).
 
 ![Grove LCD](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-lcd.jpg)
