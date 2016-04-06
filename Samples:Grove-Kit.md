@@ -52,17 +52,25 @@ This sample is a more direct, less verbose way of doing the original file's loop
 
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-led-wave-generator.fbp).
 
-## Grove Light Sensor
-
-See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-light-sensor.fbp).
-
-![Grove Light](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-light-sensor.jpg)
-
 ## Grove Sound Sensor
+
+This is a translation of Grove_Sound_Sensor/Grove_Sound_Sensor.ino, from https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_for_Arduino.git.
+
+It convert the analog input readings from a sound sensor and compares with a threshold value to decide if a LED connected to a gpio pin should be turned on/off. Note that the ambient noise can impact the output of this sample, so it may be necessary to change the threshold to a value more appropriated to your room.
 
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-sound-sensor.fbp).
 
 ![Grove Sound](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-sound-sensor.jpg)
+
+## Grove Light Sensor
+
+This is a translation of Grove_Light_Sensor/Grove_Light_Sensor.ino, from https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_for_Arduino.git.
+
+Similar to 'Grove Sound Sensor' sample, but uses a light sensor connect to a analog input pin and, instead of the raw output from the sensor, uses a custom node to convert the sensor signal into a luminance value.
+
+See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-light-sensor.fbp).
+
+![Grove Light](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-light-sensor.jpg)
 
 ## Grove Rotary Angle Sensor
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-rotary-angle-sensor.fbp).
