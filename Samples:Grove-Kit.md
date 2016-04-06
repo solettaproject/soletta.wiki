@@ -26,6 +26,9 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 ![Grove Relay](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-relay.jpg)
 
 ## Grove Buzzer
+
+This is a translation of Grove_Buzzer/Grove_Buzzer.ino, from https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_for_Arduino.git, but using a special node that allows the user to input music notes that will play in the buzzer (using PWM).
+
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-buzzer.fbp).
 
 ![Grove Buzzer](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-buzzer.jpg)
