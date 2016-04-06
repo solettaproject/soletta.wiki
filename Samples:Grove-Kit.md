@@ -72,6 +72,9 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 ![Grove Rotary Angle](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-rotary-angle-sensor.jpg)
 
 ## Grove Temperature Sensor
+
+Similar to 'Grove Rotary Angle Sensor' sample, but uses a special node that converts the input from the temperature sensor in an appropriate unit (K, C or F) to display in the LCD.
+
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-temperature-sensor.fbp).
 
 ![Grove Temperature Sensor](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-temperature-sensor.jpg)
