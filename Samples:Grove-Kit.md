@@ -19,7 +19,7 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 
 This is a translation of Grove_Relay/Grove_Relay.ino, from https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_for_Arduino.git.
 
-Is very similar to 'Grove Button' sample, but triggers a relay instead of a LED.
+Similar to 'Grove Button' sample, but triggers a relay instead of a LED.
 
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-relay.fbp).
 
