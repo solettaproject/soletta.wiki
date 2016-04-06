@@ -15,6 +15,16 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 
 ![Grove Button](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-button.jpg)
 
+## Grove Relay
+
+This is a translation of Grove_Relay/Grove_Relay.ino, from https://github.com/Seeed-Studio/Sketchbook_Starter_Kit_for_Arduino.git.
+
+Is very similar to 'Grove Button' sample, but triggers a relay instead of a LED.
+
+See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-relay.fbp).
+
+![Grove Relay](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-relay.jpg)
+
 ## Grove Buzzer
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-buzzer.fbp).
 
@@ -24,11 +34,6 @@ See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-led-accumulator.fbp).
 
 ![Grove LED PWM](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-led-pwm.jpg)
-
-## Grove Relay
-See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-relay.fbp).
-
-![Grove Relay](https://raw.githubusercontent.com/wiki/solettaproject/soletta/images/samples/grove-kit/grove-relay.jpg)
 
 ## Grove Light Sensor
 See the [code](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/grove-kit/grove-light-sensor.fbp).
