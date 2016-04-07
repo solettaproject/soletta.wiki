@@ -1,6 +1,5 @@
-# Yocto
-   To build it first it is needed to be installed the following on host linux distro:
-      - dfu-util -> tested on version 0.8 and driver 1.0
+To build the system image it is needed to have installed the following on host Linux distro:
+- <code>dfu-util</code>: tested on version 0.8 and driver 1.0
 
 ## Setup and Build a custom Edison Image
 
