@@ -1,5 +1,3 @@
-##meta-soletta
-
 The meta-soletta project is a meta-layer for [Yocto](https://www.yoctoproject.org/) that contains the needed recipes to cross-compile [Soletta](https://solettaproject.org/) and generate images for a target board.
 
 The generated images are a snapshot of the operating system ready to be booted. It contains the necessary softwares for an easier IoT development.
