@@ -16,3 +16,8 @@ The project current supports the following boards:
 It's recommended to used [Ostro OS Project](https://ostroproject.org). Ostro OS is a Yocto based Operating System tailored for IoT  smart devices.
 
 Follow this Ostro documentation to be able to it: [Ostro Project - Building Images] (https://ostroproject.org/documentation/howtos/building-images.html)
+
+#### Installing the images
+
+To install the generated image follow this tutorial from Ostro: [Booting and Installation](https://ostroproject.org/documentation/howtos/booting-and-installation.html)
+
