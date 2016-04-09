@@ -1,3 +1,15 @@
+At these page you may find upcoming presentations related to Soletta Project and slides and other material related to past presentations.
+
+If you're going to talk about Soletta in any event please feel free to add information about it here.
+
+### Upcoming Presentations
+
+| Presentation | Description | Event | Date |
+|--------------|-------------|-------|------|
+| - | - | - | - |
+
+### Past Presentations
+
 | Presentation | Description | Event | Date |
 |--------------|-------------|-------|------|
 | [Soletta 3 slides](presentations/Soletta 3 slides.pdf) | Soletta overview in 3 minutes | - | - |
