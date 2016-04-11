@@ -14,18 +14,18 @@ available. For instance, it is possible to build Soletta without [libcurl]
 In order to have Soletta built and running, do:
 
 ```
-make thirdparty-update
-make alldefconfig
-make -j
+$ make thirdparty-update
+$ make alldefconfig
+$ make -j
 ```
 
-All the build options are available through the menuconfig rule (`make menuconfig`).
-To see other options and targets, issue `make help`.
+All the build options are available through the menuconfig rule (`$ make menuconfig`).
+To see other options and targets, issue `$ make help`.
 
 If one wants to test the samples:
 
 ```
-make samples
+$ make samples
 ```
 
 This is for compiling on your current host machine. If you want to
@@ -37,15 +37,15 @@ cross-compile Soletta, please check:
 
 The default install prefix is `/usr/` so one must have write permission to
 that directory to be able to run `make install`. There are two different ways to
-change the install directory: setting the `DESTDIR` environment variable (`make install
+change the install directory: setting the `DESTDIR` environment variable (`$ make install
 DESTDIR=/path/to/`) or through the ``menuconfig`` rule.
 
 If the install directory is not the default one, it will probably be necessary to
 set some environment variables properly:
 
 ```
-export LD_LIBRARY_PATH=/path/to/lib/:$LD_LIBRARY_PATH
-export PKG_CONFIG_PATH=/path/to/lib/pkgconfig:$PKG_CONFIG_PATH
+$ export LD_LIBRARY_PATH=/path/to/lib/:$LD_LIBRARY_PATH
+$ export PKG_CONFIG_PATH=/path/to/lib/pkgconfig:$PKG_CONFIG_PATH
 ```
 
 In case of build failure, please check if the support to *DTLS* is disabled.
@@ -54,7 +54,7 @@ is the reason why it is disabled by default. If one accidentally has enabled
 it, please turn this feature off.
 
 ```
-make menuconfig
+$ make menuconfig
 Network -> Enable DTLS (Datagram Transport Layer Security) support
 ```
 
