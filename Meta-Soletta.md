@@ -1,12 +1,12 @@
 The meta-soletta project is a meta-layer for [Yocto](https://www.yoctoproject.org/) that contains the needed recipes to cross-compile [Soletta](https://solettaproject.org/) and generate images for a target board.
 
-The meta-soletta is being supported by Ostro Os an open source developed, Yocto-based operating system for IoT devices and, it is highly recommended to be used with the meta-soletta. The Ostro OS contains all the optimizations required for IoT development.
+The meta-soletta is being supported by Ostro OS an open source developed, Yocto-based operating system for IoT devices and, it is highly recommended to be used with the meta-soletta. The Ostro OS contains all the optimizations required for IoT development.
  
-The generated images are a snapshot of the operating system ready to be booted. It contains the necessaries softwares for an easier IoT development and was made with [Ostro Os](https://ostroproject.org/).
+The generated images are a snapshot of the operating system ready to be booted. It contains the necessaries softwares for an easier IoT development and was made with [Ostro OS](https://ostroproject.org/).
 
 It is included here two tutorials one is how to build with Ostro (recommended) and other is how to build with pure Yocto.
 
-#### Generating the images with Ostro Os
+#### Generating the images with Ostro OS
 
 Ostro supports the following boards:
   - Intel Edison
