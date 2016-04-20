@@ -4,18 +4,17 @@
  * Familiarity with [Yocto](http://www.yoctoproject.org/docs/2.0.1/yocto-project-qs/yocto-project-qs.html) and [BitBake](http://www.yoctoproject.org/docs/2.0.1/bitbake-user-manual/bitbake-user-manual.html)
  * This guide uses **~/yocto** as the path to poky and other layers. If you put them anywhere else, adjust the instructions accordingly
  * Create a directory to place yocto subdirs, e.g.:
-    `mkdir ~/yocto && cd ~/yocto`
+    `mkdir ~/yocto`
 
 #### [Poky](https://www.yoctoproject.org/downloads) (Yocto's reference distro):
 
+    cd ~/yocto
     git clone git://git.yoctoproject.org/poky
-    cd poky
 
 #### [Intel layer](https://www.yoctoproject.org/downloads/bsps/jethro20/intel-core2-32): 
     
     cd ~/yocto
     git clone git://git.yoctoproject.org/meta-intel
-    cd meta-intel
 
 #### [Intel IoT Middleware layer](http://git.yoctoproject.org/cgit/cgit.cgi/meta-intel-iot-middleware):
 
@@ -26,7 +25,6 @@
 
     cd ~/yocto
     git clone git://github.com/solettaproject/meta-soletta.git
-    cd meta-soletta
 
 ##Image generation
  
