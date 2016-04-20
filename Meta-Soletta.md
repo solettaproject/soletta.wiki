@@ -4,7 +4,7 @@ The meta-soletta is being supported by Ostro Os an open source developed, Yocto-
  
 The generated images are a snapshot of the operating system ready to be booted. It contains the necessaries softwares for an easier IoT development and was made with [Ostro Os](https://ostroproject.org/).
 
-It is included here two tutorials one is how to build with Ostro (recommended) and other is how to build with pure Yocto. With Yocto only we just supported
+It is included here two tutorials one is how to build with Ostro (recommended) and other is how to build with pure Yocto.
 
 #### Generating the images with Ostro Os
 
@@ -22,6 +22,10 @@ To generate the image follow this Ostro documentation: [Ostro Project - Building
 To install the generated image follow this tutorial from Ostro: [Booting and Installation] (https://ostroproject.org/documentation/howtos/booting-and-installation.html)
 
 #### Generating the images with Yocto
+
+With Yocto only, we support the following boards:
+  - Intel Edison
+  - Minnowboard Max
 
 Generating image with Yocto for Minnowboard Max:
 To know how to generate with Yocto only for MinnowBoard [click here] (https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
