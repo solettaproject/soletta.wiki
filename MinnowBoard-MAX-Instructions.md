@@ -9,19 +9,24 @@
 #### [Poky](https://www.yoctoproject.org/downloads) (Yocto's reference distro):
 
     git clone git://git.yoctoproject.org/poky
-    cd poky && git checkout 3a5e46b6ed483e43251da7e328b9299189997722
+    cd poky
 
 #### [Intel layer](https://www.yoctoproject.org/downloads/bsps/jethro20/intel-core2-32): 
     
     cd ~/yocto
     git clone git://git.yoctoproject.org/meta-intel
-    cd meta-intel && git checkout adc8064908409d29b9f6a7f0710be400769807af
+    cd meta-intel
+
+#### [Intel IoT Middleware layer](http://git.yoctoproject.org/cgit/cgit.cgi/meta-intel-iot-middleware):
+
+    cd ~/yocto
+    git clone git://git.yoctoproject.org/meta-intel-iot-middleware
 
 #### [Soletta layer](http://github.com/solettaproject/meta-soletta):
 
     cd ~/yocto
     git clone git://github.com/solettaproject/meta-soletta.git
-    cd meta-soletta && git checkout v4
+    cd meta-soletta
 
 ##Image generation
  
@@ -35,6 +40,7 @@
     cd ~/yocto/poky/build
     echo 'BBLAYERS += "~/yocto/meta-intel"' >> conf/bblayers.conf
     echo 'BBLAYERS += "~/yocto/meta-soletta"' >> conf/bblayers.conf
+    echo 'BBLAYERS += "~/yocto/meta-intel-iot-middleware"' >> conf/bblayers.conf
 
 ####Set the specific machine:
 
