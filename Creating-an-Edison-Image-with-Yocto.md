@@ -31,9 +31,9 @@ make setup
 5- Prepare soletta layer to build it with
 
 ```
-git clone https://github.com/brunobottazzini/meta-soletta -b edison
+git clone https://github.com/brunobottazzini/meta-soletta
 echo 'IMAGE_INSTALL_append = " soletta"' >> out/current/build/conf/local.conf
-echo 'FULL_PATH_TO_META_SOLETTA' >> out/current/build/conf/bblayers.conf
+echo 'BBLAYERS += "FULL_PATH_TO_META_SOLETTA"' >> out/current/build/conf/bblayers.conf
 ```
 
 Replace FULL_PATH_TO_META_SOLETTA to actual path where meta-soletta was cloned.
