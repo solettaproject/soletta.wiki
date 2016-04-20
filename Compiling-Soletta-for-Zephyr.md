@@ -140,6 +140,13 @@ is naturally true for Zephyr's build options too with regard to the
 expected ``prj.conf`` file as well: place it in your build directories
 if you want it to happen.
 
+For Zephyr, you might want to have the final image as small as possible.
+Consider, then, using ``CFLAGS=-Os``, thus removing any unused functions
+of the output and optimizing for size. You may also want to consider
+tweaking Soletta's ``LOG_FILES`` and ``LOG_FUNCTIONS`` build options:
+they control weather file/function names of log lines get in the image
+or not, when logging is enabled.
+
 Finally, this build infrastructure will expect a ``src`` directory,
 where you should place all the Soletta application source files, a
 makefile with Zephyr's expected syntax for building each of them and
