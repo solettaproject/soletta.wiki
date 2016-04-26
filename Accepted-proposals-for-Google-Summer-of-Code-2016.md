@@ -32,13 +32,13 @@ These suggestions are based on FBP syntax and what nodetypes the user would like
   -       Autocomplete FBP syntax.
 
 ## Timeline:
-          - April 22 - May 22, 2016 ( Community bonding) - I will study the code of the editor and several nodetypes, also discussing with mentors.
-          - June 21, 2016 - FBP syntax based suggestions will be completed by mid-term evaluation.
+- April 22 - May 22, 2016 ( Community bonding) - I will study the code of the editor and several nodetypes, also discussing with mentors.
+- June 21, 2016 - FBP syntax based suggestions will be completed by mid-term evaluation.
 August 16, 2016 - Autocomplete suggestions based on nodetypes will be done by the final evaluation.
-	  - I can work 8 hours a day, 5 days a week during the community bonding period. During the coding period, I can assure you 48 hours a week up until 28th July after which I can give 36 hours a week until the final submission deadline. 
+- I can work 8 hours a day, 5 days a week during the community bonding period. During the coding period, I can assure you 48 hours a week up until 28th July after which I can give 36 hours a week until the final submission deadline. 
 
 ## Implementation:
-         Soletta Dev-App uses Ace, which is an open source web based code editor written in Javascript. 
+Soletta Dev-App uses Ace, which is an open source web based code editor written in Javascript. 
 Ace already has autocomplete API which uses snippets written in Javascript to generate suggestions. Ace pre-built version comes with snippets for languages ranging from c++ to verilog. Currently, this API is not used by Soletta-Dev-App. 
 We need to enable this by embedding “ext-language_tools.js” (built in extension for ace but loaded into it by default) script into the editor page and also set editor’s options such as “enableBasicAutocompletion”, “enableSnippets” as well as “enableLiveAutocompletion” to true using Javascript in the editor’s page. Soletta-Dev-App uses “fbp_editor” as the div id for the editor in contrast to just “editor” in the default Ace build.
 Firstly, the idea is to write snippets for common FBP keywords which would load by default in all scenarios. I have seen that if we use a “mode-x.js” file for syntax then ace automatically looks for “snippets/x.js” file for the corresponding snippets file. We can load FBP based snippets in “fbp.js”.
