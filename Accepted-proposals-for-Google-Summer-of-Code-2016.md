@@ -3,6 +3,7 @@ On this section you will find a list of the accepted proposals for Google Summer
 * [Template Name](#template-name)
 * [Implement Auto-complete for Soletta Dev-App](#auto-complete)
 * [Implement Go bindings for Soletta](#go-bindings)
+* [sol-lwm2m: Implement missing features](#sol-lwm2m)
 
 # Template Name
 
@@ -17,7 +18,7 @@ On this section you will find a list of the accepted proposals for Google Summer
 
 ## Implementation:
 
-# Auto-complete
+#Auto-complete
 * **Student**: Kamidi Preetham[kamidipreetham@gmail.com]
 * **Mentors**: Bruno Bottazzini,Bruno Dilly
 
@@ -265,3 +266,122 @@ Please note that writing tests and documentation is an ongoing process. Usually,
 [20] https://github.com/trustmaster/goflow
 
 [21] https://github.com/go-qml/qml
+
+#sol-lwm2m
+
+* **Student**: Bruno Melo [bsilva.melo at gmail dot com]
+* **Mentors**: Bruno Dilly, Guilherme Iscaro
+
+## Description:
+Soletta has its own implementation of the lightweight machine to machine (LWM2M) protocol. The LWM2M protocol is used to remotely control IoT devices, these include: Firmware updates, status reporting and etc. Although Soletta already implements the LMWM2M Server and the LWM2M Client, Soletta's implementation is lacking some main features, namely: an LWM2M Bootstrap Server, Message Encryption and Data Access Control.
+
+The idea is to:
+
+- Add support to LWM2M Bootstrap Server on Soletta, as specified by OMA, enhancing IoT developers' choices on how to bootstrap their machine-to-machine devices.
+- Add support to CoAP Message Encryption inside Soletta's implementation of LWM2M, giving IoT developers' an increase sense of security when using LWM2M through Soletta.
+- Add support to Data Access Control, allowing a LWM2M Client to support one or more LWM2M Servers, by determining which server is authorized to perform which operation. The LWM2M specification specifies Access Control Objects to handle authorization, and they will be implemented from scratch.
+
+## Deliverables:
+Deliverables include API Code, Internal Code Changes, Unit Tests, Doxygen Documentation and Sample Applications.
+
+#### LWM2M Bootstrap Interface
+The following operations will be implemented:
+- Bootstrap Request
+- Write
+- Delete
+- Bootstrap Finish
+
+#### CoAP Message Encryption
+I will integrate tinyDTLS (already used by Soletta's OIC implementation) for Soletta's LWM2M implementation, supporting the following modes:
+- Pre-Shared Keys (with `TLS_PSK_WITH_AES_128_CCM_8` Cipher Suite)
+- Raw Public Key Certificate (with `TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8` Cipher Suite)
+
+#### Data Access Control
+Support will be added from scratch, and I will implement the following:
+- Access Control Object
+- Access Control Object Management
+    - Instantiation
+    - Update
+- Authorization mechanisms on the following operations:
+    - Create
+    - Read
+    - Observe
+    - Write
+    - Delete
+    - Execute
+    - Notify
+
+#### Testing
+Every feature will be unit-tested. Soletta already has a place for tests related to its LWM2M implementation: ​
+`test­-lwm2m`. As new features are developed, they will be added to that file as well.
+
+#### Documentation
+Doxygen documentation will be created during the whole development process.
+
+#### Samples Applications
+Current sample applications `lwm2m-­server` and ​`lwm2m-­client` will be enhanced to cover the new features, as well as a new one for `lwm2m­-bs-­server` will be created.
+
+#### Stretch Goals (in case there is enough time)
+- X.509v3 Certificates with `TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8` Cipher Suite
+
+## Timeline:
+During the implementation period, I intend to use around 40 hours per week for the GSoC project. Until there, during the community bonding period, besides getting to know the community itself and the tools used throughout the development process, I will be exploring more of the codebase (mainly focused on lwm2m-related parts), and also studying more about DTLS (and tinyDTLS), in order to better design the steps for CoAP Message Encryption.
+
+Below is a proposed schedule for accomplishing some important milestones:
+- 27/05: Bootstrap Interface Pt.1
+    - `sol_lwm2m_bootstrap_request`
+    - `sol_lwm2m_bootstrap_finish­`
+    - `sol_lwm2m_bootstrap_write`
+- 03/06: Bootstrap Interface Pt.2 (Final)
+    - ­ `sol_lwm2m_bootstrap_delete`
+    - ­ `lwm2m-­bs-­server`
+    - ­ `lwm2m­-client` [supporting Bootstrap]
+- 10/06: Data Access Control Pt.1
+    - `access_control_object`
+    - Access Control Instantiation during Bootstrap (for each Object) and during Server Creation (for each Object Instance)
+    - Authorization mechanisms for Create
+- 17/06: Data Access Control Pt.2 (Final)
+    - Authorization mechanisms for Read, Observe, Write, Delete, Execute and Notify
+    - Access Control Updating for Write and Delete
+- 24/06: Testing, Sample Applications and Documentation (Review Week Pt.1)
+    - Thorough assurance of working unit-tests, samples and comprehensive documentation, including conformance checking with the specification.
+- 08/07: CoAP Message Encryption Pt.1
+    - Definition of changes for `​sol-­lwm2m` ​and draft implementation
+- 15/07: CoAP Message Encryption Pt.2
+    - Pre-Shared Key security mode with Cipher Suite `TLS_PSK_WITH_AES_128_CCM_8` [Work-in-Progress branch]
+- 22/07: CoAP Message Encryption Pt.3
+    - Pre-Shared Key security mode with Cipher Suite `TLS_PSK_WITH_AES_128_CCM_8` [Full]
+- 29/07: CoAP Message Encryption Pt.4
+    - Raw Public Key security mode with Cipher Suite `TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8` [Full]
+- 05/08: CoAP Message Encryption Pt.5 (Final)
+    - Full `sol-­lwm2m` ​changes implementation
+- 12/08: Bootstrap Server + CoAP Message Encryption + Data Access Control (Wrap-up)
+    - Sample applications in a scenario with a `lwm2m-­bs-­server`, a `lwm2m­-client` and at least two `lwm2m-server`s, working with encryption and data access control
+- 15/08: Testing, Sample Applications and Documentation (Review Week Final)
+    - Thorough assurance of working unit-tests, samples and comprehensive documentation, including conformance checking with the specification.
+
+## Implementation:
+An API for the Bootstrap Interface will be implemented, to exchange Bootstrap Information. An example draft of the API would be:
+- `sol_lwm2m_bootstrap_request`
+- `sol_lwm2m_bootstrap_write`
+- `sol_lwm2m_bootstrap_delete`
+- `sol_lwm2m_bootstrap_finish`
+
+And existing functions, such as `​read_security_server_obj`, will be modified to include calls to the Bootstrap Interface in the ​`sol_lwm2m_client_start` flow.
+
+A complete implementation of the LWM2M Security Object will be added, including the currently missing fields (Resources' values) needed by LWM2M to setup CoAP encryption through DTLS before communication take place. Internal changes in sol-lwm2m will be responsible for including the key-exchange steps in the flow, using the newly added fields as configuration parameters.
+
+An Access Control Object will be implemented. One [incomplete] draft snippet for that implementation would be:
+```
+static const struct sol_lwm2m_object access_control_object = { 
+    SOL_SET_API_VERSION(.api_version = SOL_LWM2M_OBJECT_API_VERSION, ) 
+    .id = ACCESS_CONTROL_OBJ_ID, 
+    .resources_count = 3, 
+    .read = read_access_control_obj, 
+    .write = write_access_control_obj, 
+    .delete = delete_access_control_obj, 
+    .create = create_access_control_obj 
+};
+```
+
+The Access Control Object will be instantiated as part of the Bootstrap flow and the Create flow. It will be updated as part of the Write and Delete flows (the ​`handle_resource()` API function will be enhanced to support this update mechanism, making use of `SOL_COAP_RSPCODE_UNAUTHORIZED` when needed). And it will be checked for minimum access rights as part of the Read, Observe, Write, Delete and Execute flows.
