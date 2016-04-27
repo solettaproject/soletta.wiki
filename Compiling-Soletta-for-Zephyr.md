@@ -53,7 +53,7 @@ This will make sure all routinely required Zephyr environment
 variables are defined, plus a new one: ``SOLETTA_BASE_DIR``. Point it
 to your Soletta repository, naturally. The scripts we assembled here
 are very simple in terms of dependency tracking so, for each build,
-*make sure to have Soletta's repository clean again* (in case you add
+**make sure to have Soletta's repository clean again** (in case you add
 changes there).
 
 The only things you may edit on this file are Zephyr's
