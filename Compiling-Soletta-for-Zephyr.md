@@ -42,6 +42,12 @@ include $(ZEPHYR_BASE)/Makefile.inc
 ```
 
 There's no need to set ``MDEF_FILE`` when the kernel type is ``nano``.
+Soletta application's ``prj.conf`` file *must* have an entry like
+``CONFIG_NEWLIB_LIBC=y``, as it relies on a more complete libc. Don't
+forget to set stack size (``CONFIG_MAIN_STACK_SIZE=xxx``) and declare
+nano timeouts (``CONFIG_NANO_TIMEOUTS=y``) if you're under nanokernel,
+not micro. For having Soletta's log on the output, don't forget to
+declare ``CONFIG_STDOUT_CONSOLE=y`` there as well.
 
 This will make sure all routinely required Zephyr environment
 variables are defined, plus a new one: ``SOLETTA_BASE_DIR``. Point it
