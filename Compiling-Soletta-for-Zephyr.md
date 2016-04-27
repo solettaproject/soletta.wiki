@@ -33,7 +33,10 @@ SOLETTA_CONF = $(realpath $(PWD)/sol_$(BOARD).conf)
 ifeq (,$(SOLETTA_CONF))
 SOLETTA_CONF = $(realpath $(PWD)/sol.conf)
 endif
-export SOLETTA_CONF
+
+ifneq (,$(wildcard $(SOLETTA_CONF)))
+	export SOLETTA_CONF
+endif
 
 include $(ZEPHYR_BASE)/Makefile.inc
 ```
@@ -110,7 +113,7 @@ override MAKEFLAGS=""
 
 all:
 	$(MAKE) -C $(SOLETTA_BASE_DIR) CFLAGS="$(SOLETTA_CFLAGS)" LDFLAGS="$(SOLETTA_LDFLAGS)" alldefconfig
-	(cd $(SOLETTA_BASE_DIR); tools/kconfig/merge_config.sh .config $(SOLETTA_CONF))
+	$(if $(SOLETTA_CONF), (cd $(SOLETTA_BASE_DIR); tools/kconfig/merge_config.sh .config $(SOLETTA_CONF)))
 	$(MAKE) -C $(SOLETTA_BASE_DIR) CFLAGS="$(SOLETTA_CFLAGS)" LDFLAGS="$(SOLETTA_LDFLAGS)"
 ```
 
