@@ -38,6 +38,8 @@ export SOLETTA_CONF
 include $(ZEPHYR_BASE)/Makefile.inc
 ```
 
+There's no need to set ``MDEF_FILE`` when the kernel type is ``nano``.
+
 This will make sure all routinely required Zephyr environment
 variables are defined, plus a new one: ``SOLETTA_BASE_DIR``. Point it
 to your Soletta repository, naturally. The scripts we assembled here
