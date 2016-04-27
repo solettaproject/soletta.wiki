@@ -110,7 +110,7 @@ override MAKEFLAGS=""
 
 all:
 	$(MAKE) -C $(SOLETTA_BASE_DIR) CFLAGS="$(SOLETTA_CFLAGS)" LDFLAGS="$(SOLETTA_LDFLAGS)" alldefconfig
-	(cd $(SOLETTA_BASE_DIR); tools/kconfig/merge_config.sh -m .config $(SOLETTA_CONF))
+	(cd $(SOLETTA_BASE_DIR); tools/kconfig/merge_config.sh .config $(SOLETTA_CONF))
 	$(MAKE) -C $(SOLETTA_BASE_DIR) CFLAGS="$(SOLETTA_CFLAGS)" LDFLAGS="$(SOLETTA_LDFLAGS)"
 ```
 
