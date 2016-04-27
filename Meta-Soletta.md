@@ -23,12 +23,12 @@ To install the generated image follow this tutorial from Ostro: [Booting and Ins
 
 #### Generating the images with Yocto
 
+Only use these options, if you are an advanced user of Yocto. We discourage the use of pure Yocto and Ostro is highly recommended.
+
 With Yocto only, we support the following boards:
   - Intel Edison
   - Minnowboard Max
 
-Generating image with Yocto for Minnowboard Max:
-To know how to generate with Yocto only for MinnowBoard [click here] (https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
+To generate image with Yocto for Minnowboard Max: [Yocto Project - Building for MinnowBoard Max] (https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
 
-Generating image with Yocto for Intel Edison:
-To know how to generate with Yocto only for Edison [click here] (https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
+To generate image with Yocto for Intel Edison: [Yocto Project - Building for Intel Edison] (https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
