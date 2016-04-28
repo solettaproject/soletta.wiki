@@ -4,9 +4,9 @@ The meta-soletta is being supported by [Ostro OS](https://ostroproject.org/), an
  
 The generated images are snapshots of the operating system ready to be booted. Being Ostro-based they contain all the needed software for an easier IoT development.
 
-In this page we include two ways of generating system images: one covers how to build them with Ostro (highly recommended) and the other one covers how to build them with pure Yocto.
+In this page we include two ways of generating system images: one covers [how to build them with Ostro](#Generating-the-images-with-Ostro-OS) (highly recommended) and the other one covers [how to build them with pure Yocto](#Generating-the-images-with-Yocto).
 
-#### Generating the images with Ostro OS
+# Generating the images with Ostro OS
 
 Ostro supports the following boards:
   - Intel Edison
@@ -17,13 +17,13 @@ Ostro supports the following boards:
 
 To generate the image follow this Ostro documentation: [Ostro Project - Building Images] (https://ostroproject.org/documentation/howtos/building-images.html)
 
-###### Installing the images
+## Installing the images
 
 To install the generated image follow this tutorial from Ostro: [Ostro Project - Booting and Installation] (https://ostroproject.org/documentation/howtos/booting-and-installation.html)
 
-#### Generating the images with Yocto
+# Generating the images with Yocto
 
-Only use this option if you are an advanced user of Yocto and you're sure of what you're looking for. Otherwise, Ostro is highly recommended.
+Only use this option if you are an advanced user of Yocto and you're sure of what you're looking for. Otherwise the [Ostro method](#Generating-the-images-with-Ostro-OS) is highly recommended.
 
 With pure Yocto we support the following boards:
   - Intel Edison
