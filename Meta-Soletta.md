@@ -23,7 +23,7 @@ To install the generated image follow this tutorial from Ostro: [Ostro Project -
 
 #### Generating the images with Yocto
 
-Only use this option if you are an advanced user of Yocto and you're sure of what you're looking for. Otherwise,  Ostro is highly recommended.
+Only use this option if you are an advanced user of Yocto and you're sure of what you're looking for. Otherwise, Ostro is highly recommended.
 
 With pure Yocto we support the following boards:
   - Intel Edison
