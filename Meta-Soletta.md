@@ -29,6 +29,6 @@ With pure Yocto we support the following boards:
   - Intel Edison
   - MinnowBoard MAX
 
-To generate image with pure Yocto for Minnowboard Max: [Building for MinnowBoard MAX](https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
+To generate image with Yocto for MinnowBoard MAX: [Building for MinnowBoard MAX](https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
 
 To generate image with Yocto for Intel Edison: [Building for Intel Edison] (https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
