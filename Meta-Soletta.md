@@ -1,16 +1,16 @@
-The meta-soletta project is a meta-layer for [Yocto](https://www.yoctoproject.org/) that contains the needed recipes to cross-compile [Soletta](https://solettaproject.org/) and generate images for a target board.
+The meta-soletta project is a meta-layer for [Yocto](https://www.yoctoproject.org/) that contains the needed recipes to cross-compile Soletta and generate images for a target board.
 
-The meta-soletta is being supported by [Ostro OS](https://ostroproject.org/), an open source Yocto-based operating system for IoT devices, and it is highly recommended to be used with the meta-soletta. The Ostro OS contains all the optimizations required for IoT development.
+The meta-soletta is being supported by [Ostro OS](https://ostroproject.org/), an open source Yocto-based operating system for IoT devices, and it is the recommended method of using the meta-layer.
  
-The generated images are a snapshot of the operating system ready to be booted. It contains the necessaries softwares for an easier IoT development and was made with [Ostro OS](https://ostroproject.org/).
+The generated images are snapshots of the operating system ready to be booted. Being Ostro-based they contain all the needed software for an easier IoT development.
 
-Here we've included two tutorials: one covers how to build with Ostro (highly recommended) and the other one covers how to build with pure Yocto.
+On this page we include two ways of generating system images: one covers how to build them with Ostro (highly recommended) and the other one covers how to build them with pure Yocto.
 
 #### Generating the images with Ostro OS
 
 Ostro supports the following boards:
   - Intel Edison
-  - Minnowboard Max
+  - MinnowBoard MAX
   - Intel Galileo Gen2
   - BeagleBone Black
   - GigaByte GB-BXBT-3825
@@ -19,16 +19,16 @@ To generate the image follow this Ostro documentation: [Ostro Project - Building
 
 ###### Installing the images
 
-To install the generated image follow this tutorial from Ostro: [Booting and Installation] (https://ostroproject.org/documentation/howtos/booting-and-installation.html)
+To install the generated image follow this tutorial from Ostro: [Ostro Project - Booting and Installation] (https://ostroproject.org/documentation/howtos/booting-and-installation.html)
 
 #### Generating the images with Yocto
 
-Only use these options, if you are an advanced user of Yocto. We discourage the use of pure Yocto and Ostro is highly recommended.
+Only use this option if you are an advanced user of Yocto and you're sure of what you're looking for. Otherwise  Ostro is highly recommended.
 
-With Yocto only, we support the following boards:
+With pure Yocto we support the following boards:
   - Intel Edison
-  - Minnowboard Max
+  - MinnowBoard MAX
 
-To generate image with Yocto for Minnowboard Max: [Yocto Project - Building for MinnowBoard Max] (https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
+To generate image with pure Yocto for Minnowboard Max: [Building for MinnowBoard MAX](https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions)
 
-To generate image with Yocto for Intel Edison: [Yocto Project - Building for Intel Edison] (https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
+To generate image with Yocto for Intel Edison: [Building for Intel Edison] (https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
