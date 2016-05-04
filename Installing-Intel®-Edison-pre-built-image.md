@@ -53,7 +53,7 @@ After the setup connect Edison via Serial and type the commands:
 ### Connecting via SSH:
 Ostro OS does not accept SSH connection from unknown source. 
 
-Copy the host's public key to Ostro so it will know what device allows to be connected via SSH.
+Copy the host's public key into Ostro so it will know what device allows to be connected via SSH.
 
 ### Accessing Soletta Dev-App
 First you you'll need to connect your Intel® Edison into a network or via USB network.  
