@@ -5,6 +5,8 @@
  - If pendrive use /dev/sdb
  - If sdcard use /dev/mmcblk0
 
+These path may be different depending Linux distro. Run lsblk to find out the rightful path.
+
 0- Extract the tar file
 
 1- Run: ```xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k```
