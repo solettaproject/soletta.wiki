@@ -29,7 +29,7 @@ This may take several minutes
 
         ifconfig -a
 
-3- In a web browser type: http://GALILEO_IP_ADDRESS:8080
+3- In a web browser type: http://GALILEO_IP_ADDRESS
 
 ###### About Soletta Dev-App project
 https://github.com/solettaproject/soletta-dev-app/wiki
