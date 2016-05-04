@@ -7,7 +7,7 @@
 
 0- Extract the tar file
 
-1- xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
+1- Run: ```xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k```
 
 This may take several minutes
 
