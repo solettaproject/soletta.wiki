@@ -42,6 +42,7 @@ Then you'll be ready access Intel® Edison via SSH. (easier if you are going to 
 ### Accessing via USB for both Linux and Windows:  
 
 Follow the setup tutorial for the Device and Host:
+
 1- https://software.intel.com/en-us/connecting-to-intel-edison-board-using-ethernet-over-usb
 
 After the setup connect Edison via Serial and type the commands:
