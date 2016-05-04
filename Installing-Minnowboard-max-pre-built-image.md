@@ -37,7 +37,7 @@ Soletta dev-app service starts automatically in the port 80 with the boot. Acces
 
 Minnowboard IP can be found using avahi or running locally ifconfig. To do this run the following:
 
-        avahi-discover
+      avahi-discover
 
 More information on how to generate images can be found: https://github.com/solettaproject/soletta/wiki/Meta-Soletta
 
