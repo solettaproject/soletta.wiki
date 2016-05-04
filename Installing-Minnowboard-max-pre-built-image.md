@@ -2,13 +2,17 @@
 1- Access and select the image for Minnowboard max: https://github.com/solettaproject/meta-soletta/releases/latest
 
 ###### Image installation
-0- Uncrompress image
+0- Put pendrive/sdcard in the computer.
 
-1- Put pendrive/sdcard in the computer.
+1- Run the following script as root and follow its instructions:
 
-2- Run the following script as root and follow its instructions:
+        xzcat soletta-image-for-minnow.tar.xz | sudo dd of=/dev/mmcblk0 bs=512k
 
-        ./mkefidisk.sh soletta-image-smallos-minnow-64.hddimg
+- For pendrive it may be /dev/sdb
+
+- For sdcard it may be /dev/mmcblk0
+
+These path may be different depending Linux distro. Run ```lsblk``` to find out the rightful path.
 
 ###### Booting Image
 1- Put flashed device in the Minnowboard
@@ -27,15 +31,15 @@ It is possible to change this behavior. Do the following:
   - Press Esc, select *Reset System* and press Enter
 
 ###### Accessing Soletta Development Application
-Soletta dev-app service starts automatically in the port 8080 with the boot. Access example:
+Soletta dev-app service starts automatically in the port 80 with the boot. Access example:
 
-      http://MINNOW_BOARD_IP:8080/
+      http://MINNOW_BOARD_IP/
 
 Minnowboard IP can be found using avahi or running locally ifconfig. To do this run the following:
 
         avahi-discover
 
-More information can be found: https://github.com/solettaproject/soletta/wiki/MinnowBoard-MAX-Instructions#poky-yoctos-reference-distro
+More information on how to generate images can be found: https://github.com/solettaproject/soletta/wiki/Meta-Soletta
 
 ###### About Soletta Dev-App project
 https://github.com/solettaproject/soletta-dev-app/wiki
