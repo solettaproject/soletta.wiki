@@ -1,5 +1,3 @@
-### [src/samples/flow/basics/](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/)
-
 ###[simple.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/simple.fbp)
 
 *Diagram*:
@@ -13,3 +11,5 @@
 
 ![cmdline-args.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/basics/cmdline-args.svg "cmdline-args")
 *Expected behavior/results*: Outputs the command line arguments received, including argv[0]. More details in the comments in the fbp file.
+
+### [More basic samples](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/)
