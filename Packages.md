@@ -1,4 +1,4 @@
-Packages of Soletta are being made available for Linux distributions, containing **libsoletta** and tools like sol-fbp-runner and sol-fbp-generator. If you have any issue related to these packages, please, [report it here] (https://github.com/solettaproject/soletta-packaging/issues/new). Those interested in contributing to the packaging, check [soletta-packaging](https://github.com/solettaproject/soletta-packaging) out.
+Packages of Soletta are being made available for Linux distributions, containing **libsoletta** and tools like **sol-fbp-runner** and **sol-fbp-generator**. If you have any issue related to these packages, please, [report it here] (https://github.com/solettaproject/soletta-packaging/issues/new). Those interested in contributing to the packaging, check [soletta-packaging](https://github.com/solettaproject/soletta-packaging) out.
 
 # Arch Linux
 
@@ -36,13 +36,13 @@ We're hosting the RPM spec (https://github.com/solettaproject/soletta-packaging/
 
 # ClearLinux
 
-[ClearLinux](https://clearlinux.org/) supports soletta, just use the `iot` bundle:
+[ClearLinux](https://clearlinux.org/) supports Soletta, just use the `iot` bundle:
 
     clr_bundle_add iot
 
 
 # Yocto
 
-We have a soletta layer with additional dependencies to allow running Soletta Development Application in it. See:
+We have a Soletta layer with additional dependencies to allow running Soletta Development Application in it. See:
  * layer: https://github.com/solettaproject/meta-soletta
  * ready-to-use images: https://github.com/solettaproject/meta-soletta/releases
