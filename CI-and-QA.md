@@ -35,11 +35,11 @@ For each of those builds many automated tests will be done:
     wasn't broken
 
 Some extra checks are done on submitted code:
-  * check-style - makes sure new code is following the project's coding style
-  * doxygen - checks if no error is raised when creating C API
+  * **check-style** - makes sure new code is following the project's coding style
+  * **doxygen** - checks if no error is raised when creating C API
     documentation with doxygen (that should follow
     [some standards](https://github.com/solettaproject/soletta/wiki/Doxygen-standards))
-  * doxy-coverage - checks if no exposed C API is lacking documentation
+  * **doxy-coverage** - checks if no exposed C API is lacking documentation
 
 Also every time a PR lands on master branch, it's built and all the previous steps are done (for 32 **and** 64 bits architectures).
 
