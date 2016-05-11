@@ -13,7 +13,7 @@ available. For instance, it is possible to build Soletta without [libcurl]
 
 In order to have Soletta built and running, do:
 
-```
+```sh
 $ make thirdparty-update
 $ make alldefconfig
 $ make -j
@@ -24,7 +24,7 @@ To see other options and targets, issue `$ make help`.
 
 If one wants to test the samples:
 
-```
+```sh
 $ make samples
 ```
 
@@ -43,7 +43,7 @@ DESTDIR=/path/to/`) or through the ``menuconfig`` rule.
 If the install directory is not the default one, it will probably be necessary to
 set some environment variables properly:
 
-```
+```sh
 $ export LD_LIBRARY_PATH=/path/to/lib/:$LD_LIBRARY_PATH
 $ export PKG_CONFIG_PATH=/path/to/lib/pkgconfig:$PKG_CONFIG_PATH
 ```
