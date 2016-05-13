@@ -13,8 +13,8 @@ If you're going to talk about Soletta in any event please feel free to add infor
 | Presentation | Description | Event | Date | Audio / Video |
 |--------------|-------------|-------|------|---------------|
 | [Soletta 3 slides](presentations/Soletta 3 slides.pdf) | Soletta overview in 3 minutes | - | - | - |
-| [Soletta Technical Introduction](presentations/Soletta Technical Introduction.pdf) | Soletta overview in 30 minutes focused on technical perspective | Open IoT Summit | 04/05/2016 | | https://www.youtube.com/watch?v=wPKaBueN0QE |
-| [Bringing Intelligence to IoT Devices using Soletta](presentations/Bringing Intelligence to IoT Devices using Soletta.pdf) | Presents Soletta Machine Learning component and challenges face during development | Open IoT Summit | 04/06/2016 | https://www.youtube.com/watch?v=1S48W582UmI |
+| [Soletta Technical Introduction](presentations/Soletta Technical Introduction.pdf) | Soletta overview in 30 minutes focused on technical perspective | Open IoT Summit | 04/05/2016 | [Link](https://www.youtube.com/watch?v=wPKaBueN0QE) |
+| [Bringing Intelligence to IoT Devices using Soletta](presentations/Bringing Intelligence to IoT Devices using Soletta.pdf) | Presents Soletta Machine Learning component and challenges face during development | Open IoT Summit | 04/06/2016 | [Link](https://www.youtube.com/watch?v=1S48W582UmI) |
 | [Soletta + Zephyr](presentations/Soletta + Zephyr.pdf) | Presents reasons to use Soletta when developing applications for Zephyr, architecture and examples | - | - | - |
 | [OIC on small devices using Soletta](presentations/OIC on small devices using Soletta.pdf) | 30 minutes presentation focused on OIC implementation on Soletta and why it's the best option for small devices | IoTivity Dev Day | 04/07/2016 | - |
 | [Flow Based Programming](presentations/Flow Based Programming.pdf) | Presentation about flow based programming: concepts, history, syntax and examples | Latinoware 2015 | 10/14/2015 | - |
