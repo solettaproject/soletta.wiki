@@ -1,3 +1,6 @@
+In this page you'll be able to find information about how to build Soletta Machine Learning
+for Intel Edison and Intel Galileo Gen 2 using standard SDKs.
+
 ## Building Soletta
 The first step is to build Soletta to the target platform.
 
