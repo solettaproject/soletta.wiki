@@ -1,5 +1,15 @@
-In this page you'll be able to find information about how to build Soletta Machine Learning
+In this page you'll be able to find information about how to build Soletta Machine Learning (SML)
 for Intel Edison and Intel Galileo Gen 2 using standard SDKs.
+
+SML depends on three other projects that need to be built prior to it:
+
+ * [Soletta](#building-soletta)
+ * [FANN](#building-fann) - optional
+ * [Fuzzylite](#building-fuzzy-lite) - optional
+
+FANN and Fuzzylite are required for two different machine learning backends but if you just
+need one of them, it's fine, SML will detect dependencies on build time and only compile
+the appropriated backend.
 
 ## Building Soletta
 The first step is to build Soletta to the target platform.
