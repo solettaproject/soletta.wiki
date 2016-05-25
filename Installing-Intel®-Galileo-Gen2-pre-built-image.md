@@ -12,14 +12,14 @@ It's required to decompress the image into a external storage (pendrive or sdcar
 For that you should run the following command:
 
 ```sh
-xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
+$ xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
 ```
 
 The destination device on **dd** command may vary:
  * If pendrive use /dev/sdb
  * If sdcard use /dev/mmcblk0
 
-These path may be different depending Linux distro. Run lsblk to find out the rightful path.
+These path may be different depending Linux distro. Run **lsblk** to find out the rightful path.
 
 This may take several minutes.
 
