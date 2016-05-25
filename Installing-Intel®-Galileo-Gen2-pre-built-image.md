@@ -40,8 +40,8 @@ This may take several minutes.
 
         ifconfig -a
 
-3- In a web browser type: http://GALILEO_IP_ADDRESS
+3- In a web browser type: <code>http://\<BOARD_IP_ADDRESS\></code>
 
 ### About Soletta Dev-App project
 
-https://github.com/solettaproject/soletta-dev-app/wiki
+More information about the Soletta Dev-App project can be found on [its own wiki](https://github.com/solettaproject/soletta-dev-app/wiki)
