@@ -152,7 +152,7 @@ Though small, the flow system can be a bit complex, so call stacks may run deep.
 
 Dynamic memory is also heavily used, so in order for the flow to work, the OS and libc used need to have fully functional `malloc()` and `free()` implementations. One that let's `malloc()` work but never frees the memory will run out of available RAM very quick.
 
-## FBP applications
+### FBP applications
 
 FBP applications are scripts written using FBP notation, that under Linux can be executed using `sol-fbp-runner`. For other cases, Soletta also has the `sol-fbp-generator`, that takes an FBP application and converts it into C code, that can then be compiled to run on other systems. Naturally, this means that either Soletta needs to be available on the host doing to cross compile, or at least it should have a static version of the generator built.
 The generator takes as input the FBP files that compose the application, plus the JSON descriptions of the node types that is generated during the build, and can be found under the build directory in `soletta_sysroot/usr/share/soletta/flow/descriptions`.
