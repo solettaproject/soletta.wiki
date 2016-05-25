@@ -1,20 +1,30 @@
-###### Downloading
-1- Access and select the image for Minnowboard max: https://github.com/solettaproject/meta-soletta/releases/latest
+On this document you'll learn how to install a pre-build image on your Minnowboard Max
+and access it via SSH or the Soletta Development Application interface.
 
-###### Image installation
-0- Put pendrive/sdcard in the computer.
+## Download Image
 
-1- Run the following script as root and follow its instructions:
+Download the [last image](https://github.com/solettaproject/meta-soletta/releases/latest) released for Minnowboard MAX
 
-        xzcat soletta-image-for-minnow.tar.xz | sudo dd of=/dev/mmcblk0 bs=512k
+## Install on your board
 
-- For pendrive it may be /dev/sdb
+It's required to decompress the image into a external storage (pendrive or sdcard).
 
-- For sdcard it may be /dev/mmcblk0
+For that you should run the following command:
 
-These path may be different depending Linux distro. Run ```lsblk``` to find out the rightful path.
+```sh
+$ xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
+```
 
-###### Booting Image
+The destination device on **dd** command may vary:
+ * If pendrive use /dev/sdb
+ * If sdcard use /dev/mmcblk0
+
+These path may be different depending Linux distro. Run lsblk to find out the rightful path.
+
+This may take several minutes.
+
+## Booting Image
+
 1- Put flashed device in the Minnowboard
 
 2- By default, MinnowBoard boots to an EFI shell. If this happens, run the following command:
@@ -30,16 +40,16 @@ It is possible to change this behavior. Do the following:
   - Press Enter and select *Commit Changes and Exit*
   - Press Esc, select *Reset System* and press Enter
 
-###### Accessing Soletta Development Application
-Soletta dev-app service starts automatically in the port 80 with the boot. Access example:
+## Accessing Soletta Development Application
 
-      http://MINNOW_BOARD_IP/
+Soletta dev-app service starts automatically in the port 80 with the boot. So in a web browser type: <code>http://\<BOARD_IP_ADDRESS\></code>
 
-Minnowboard IP can be found using avahi or running locally ifconfig. To do this run the following:
+Minnowboard IP can be found using avahi or running locally **ifconfig**. To do this run the following:
 
-      avahi-discover
+      $ avahi-discover
 
 More information on how to generate images can be found: https://github.com/solettaproject/soletta/wiki/Meta-Soletta
 
-###### About Soletta Dev-App project
-https://github.com/solettaproject/soletta-dev-app/wiki
+### About Soletta Dev-App project
+
+More information about the Soletta Dev-App project can be found on [its own wiki](https://github.com/solettaproject/soletta-dev-app/wiki)
