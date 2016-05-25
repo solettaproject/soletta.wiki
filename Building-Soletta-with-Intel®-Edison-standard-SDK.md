@@ -1,6 +1,11 @@
 # Introduction
 
-This page is intended to provide instructions about how to build and run Soletta on a **Intel Edison** board.
+This page is intended to provide instructions about how to build and run Soletta on a **Intel® Edison** board using the standard SDK.
+
+There are other options to have Soletta running on this board:
+ * [Installing Edison pre-built image](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Edison-pre-built-image)
+ * [Using Soletta's Yocto layer](https://github.com/solettaproject/soletta/wiki/Meta-Soletta)
+ * [Creating an Edison image with Yocto](https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
 
 # Pre-requisites
  * Yocto SDK for Edison installed in the host computer. Download [here](https://software.intel.com/en-us/iot/hardware/edison/downloads) in 'SDK - Cross Compile Tools'
