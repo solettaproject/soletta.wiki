@@ -2,6 +2,8 @@ Porting Soletta to a new OS requires a good level of knowledge of both the targe
 
 # TL;DR
 
+Let's start with a quick overview of all required steps to port Soletta to a new platform:
+
  * Set up proper toolchain, by setting the `TOOLCHAIN_PREFIX` variable accordinly (eg. `arm-none-eabi-`)
  * Set proper `CFLAGS` and `LDFLAGS`
  * In `data/jsons/dependencies.json`, add a way to uniquely identify the OS, as well as any other dependencies you might want to check
