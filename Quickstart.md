@@ -9,6 +9,12 @@ available. For instance, it is possible to build Soletta without [libcurl]
 (http://https://curl.haxx.se/) but HTTP client features will be disabled
 (both node types and C API).
 
+If you have one of the following development boards, you may just flash a
+pre-built image and start to code directly in the board:
+ * [Intel® Edison](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Edison-pre-built-image)
+ * [Intel® Galileo Gen2](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Galileo-Gen2-pre-built-image)
+ * [Minnowboard MAX](https://github.com/solettaproject/soletta/wiki/Installing-Minnowboard-max-pre-built-image)
+
 ### Building
 
 In order to have Soletta built and running, do:
