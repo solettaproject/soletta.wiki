@@ -12,6 +12,12 @@
 
 ### [calamari-7seg-value.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-7seg-value.fbp)
 
+There are two different ways to control 7-segment displays. Turning each
+segment on or off using a byte, or sending a value (and the node handles
+what segments should be on to represent it).
+
+This example shows how to use values. Below there is another example for segments manipulation.
+
 Uses a timer to loop an accumulator from 0 to 15 and display using
 MinnowBoard's Calamari Lure 7-segment display.
 It is an example of:
