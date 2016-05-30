@@ -1,5 +1,14 @@
-Calamari Lure samples
+# Calamari Lure samples
+
 ### [src/samples/flow/minnow-calamari/](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/)
+
+### [calamari-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-led.fbp)
+
+*Diagram*:
+
+![calamari-led.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-led.svg "calamari-led")
+
+*Expected behavior/results*: This sample uses the Calamari's lever to change the intensity of the light of LED1 and LED2. Their light intensity should change from 0 to maximum.
 
 ### [calamari-7seg-value.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-7seg-value.fbp)
 
@@ -17,8 +26,15 @@ It is an example of:
 
 ![calamari-7seg-value.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-7seg-value.svg "calamari-7seg-value")
 
- 
 *Expected behavior/results*: Upon the sample execution, the seven segments display must start to display hexadecimal numbers, from 0 to F, one per second.
+
+### [calamari-lever.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-lever.fbp)
+
+*Diagram*:
+
+![calamari-lever.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-lever.svg "calamari-lever")
+
+*Expected behavior/results*: In this sample, the 7 segments display shows a number (in hexadecimal) from 0 to 15, depending on the position of the lever. So, moving the lever should change the value displayed by the 7seg display.
 
 ### [calamari-7seg-segments.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-7seg-segments.fbp)
 
@@ -28,14 +44,6 @@ It is an example of:
 
 *Expected behavior/results*: Upon the sample execution, the seven segments display will show the letters of
 the word 'PLAY'.
-
-### [calamari-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-led.fbp)
-
-*Diagram*:
-
-![calamari-led.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-led.svg "calamari-led")
-
-*Expected behavior/results*: This sample uses the Calamari's lever to change the intensity of the light of LED1 and LED2. Their light intensity should change from 0 to maximum.
 
 ### [calamari-rgb-led.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-rgb-led.fbp)
 
@@ -52,11 +60,3 @@ the word 'PLAY'.
 ![calamari-buttons-rgb-led.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-buttons-rgb-led.svg "calamari-buttons-rgb-led")
 
 *Expected behavior/results*: This sample assigns each one of the buttons (S1, S2 and S3) to a color of the RGB led. Pressing S1 should make the LED red, S2 green and S3 blue. An output is generated in the console, identifying which button was pressed.
-
-### [calamari-lever.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/calamari-lever.fbp)
-
-*Diagram*:
-
-![calamari-lever.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/minnow-calamari/calamari-lever.svg "calamari-lever")
-
-*Expected behavior/results*: In this sample, the 7 segments display shows a number (in hexadecimal) from 0 to 15, depending on the position of the lever. So, moving the lever should change the value displayed by the 7seg display.
