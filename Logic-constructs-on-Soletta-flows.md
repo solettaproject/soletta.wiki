@@ -33,6 +33,8 @@ acc(int/accumulator:setup_value=val:MIN_VAL|min:MIN_VAL|max:MAX_VAL|step:1)
 timer OUT -> INC acc OUT -> IN do_something(console)
 ```
 
+![FBP snippet 1](images/logic_construct_fbp_1.png)
+
 The function in the original code was made a console node here, but in a real use case it's just a matter of exchanging it to the actual type/port. Since accumulator nodes emit their initial state packets as soon as they have their ``OUT`` port connected, that node after the accumulator would also get the first iteration before the first timeout, like in the original procedural code.
 
 One important thing to notice is that in the original code we had a blocking wait inside the loop. In Soletta, the use of timer nodes is not blocking in any way — no other possible part of the flow would be affected by the timer's timeout to generate its ticks.
@@ -47,6 +49,8 @@ constant_max OUT -> IN1 comp_max
 comp_max OUT -> IN filter TRUE -> IN _(boolean/not) OUT -> ENABLED timer
 ```
 
+![FBP snippet 2](images/logic_construct_fbp_2.png)
+
 We also make use of a boolean filter, since we're only interested in the true packets coming from ``comp_max``, and we repeat the ``MAX_VAL`` constant again to feed the int/equal node. The boolean/not node is there to negate that true value boolean packet and thus disable the timer. Note that its name is ``_``, meaning that we wont make any further reference to it — it’s an anonymous node. If the loop was decreasing instead, we'd have the constant ``MIN_VAL`` replicated, and could rename this schema exchanging "max" to "min".
 
 We have to add that these constructs are useful when you got a bunch of repetitions to make. If you only new a couple of them, you could achieve that result by using fewer nodes. Consider the Soletta nodes that receive *ticks* as input. If in a test you only want to tick it, say, twice, a simple ``.fbp`` like follows would do:
@@ -59,12 +63,16 @@ tick_1 OUT -> TICK temp
 tick_2 OUT -> TICK temp
 ```
 
+![FBP snippet 3](images/logic_construct_fbp_3.png)
+
 As yet another way of achieving that, we have the *test generator* family of nodes, that produce pre-defined sequences of packages for you (for testing purposes mainly, thus the naming):
 
 ```prolog
 gen(test/boolean-generator:sequence="TT")
 gen OUT -> TICK temp(am2315/temperature:i2c_bus=0,i2c_slave=1)
 ```
+
+![FBP snippet 4](images/logic_construct_fbp_4.png)
 
 **Note:** Some sensors may not properly answer two consecutive read requests. So, code samples above may **not** work properly on all sensors. For those sensors, add a waiting time between two requests, as it'll be detailed on next sections.
 
@@ -97,6 +105,8 @@ timer OUT -> TICK wave
 wave OUT -> IN _(converter/float-to-int) OUT -> IN do_something(console)
 ```
 
+![FBP snippet 5](images/logic_construct_fbp_5.png)
+
 As seen it its documentation, the wave-generator/trapezoidal node will generate discrete function outputs after each tick. If we consider the time we wait in that original procedural loop, what we get is a trapezoidal wave that goes from ``MIN_VAL`` to ``MAX_VAL``, holds there for a while, goes back from ``MAX_VAL`` to ``MIN_VAL`` and holds there too, just to start again. The node is so that it starts holding ``ticks_at_min`` ticks at the minimum value, so we must explicitly tell it to skip these initial ticks with the ``start_tick`` option. This option is also handy to have things composed by others, like RGB colors with their individual components, produced in parallel according to some given logic. By dephasing three identical wave-generators, just differing in the start tick option, one can achieve interesting results. Note that it outputs float packets, thus the converter to integer again.
 
 Our syntax does not support the division operations we did in the node options (like ``TIMEOUT_FINAL/TIMEOUT_INNER``) — they are there only to show how we can make use of only one timer now and have the very same behavior we had before with the accumulator and four timers.
@@ -125,6 +135,8 @@ acc OUT -> IN do_something(console:prefix=something)
 timer OUT -> INC acc
 acc OVERFLOW -> IN do_something_else(console:prefix=somethingelse)
 ```
+
+![FBP snippet 6](images/logic_construct_fbp_6.png)
 
 Since ``do_something_else()`` and ``do_something()`` both happen when we pass the ``MAX_VAL`` limit, we get exactly that by using the ``OVERFLOW`` output port. This construct can't be used on loops where we don't wrap values, though — you'll have to resort to the int/equal idiom.
 
