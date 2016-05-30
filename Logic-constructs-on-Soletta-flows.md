@@ -35,7 +35,7 @@ timer OUT -> INC acc OUT -> IN do_something(console)
 
 ![FBP snippet 1](images/logic_construct_fbp_1.png)
 
-The function in the original code was made a console node here, but in a real use case it's just a matter of exchanging it to the actual type/port. Since accumulator nodes emit their initial state packets as soon as they have their ``OUT`` port connected, that node after the accumulator would also get the first iteration before the first timeout, like in the original procedural code.
+The function in the original code (procedural language) was made a console node here, but in a real use case it's just a matter of exchanging it to the actual type/port. Since accumulator nodes emit their initial state packets as soon as they have their ``OUT`` port connected, that node after the accumulator would also get the first iteration before the first timeout, like in the original procedural code.
 
 One important thing to notice is that in the original code we had a blocking wait inside the loop. In Soletta, the use of timer nodes is not blocking in any way — no other possible part of the flow would be affected by the timer's timeout to generate its ticks.
 
