@@ -1,4 +1,11 @@
-Packages of Soletta are being made available for Linux distributions, containing **libsoletta** and tools like **sol-fbp-runner** and **sol-fbp-generator**. If you have any issue related to these packages, please, [report it here] (https://github.com/solettaproject/soletta-packaging/issues/new). Those interested in contributing to the packaging, check [soletta-packaging](https://github.com/solettaproject/soletta-packaging) out.
+Packages of Soletta are being made available for Linux distributions, containing **libsoletta** and tools like **sol-fbp-runner** and **sol-fbp-generator**.
+
+So if you just want to use Soletta to develop a project you may use them instead of building Soletta yourself.
+But some of these packages take some time to be updated, depending on maintainer availability. So even if you're
+not interested on modifying Soletta itself, but you need the newest features it may be required to clone and [build
+Soletta](https://github.com/solettaproject/soletta/wiki/Quickstart).
+
+If you have any issue related to these packages, please, [report it here] (https://github.com/solettaproject/soletta-packaging/issues/new). Those interested in contributing to the packaging, check [soletta-packaging](https://github.com/solettaproject/soletta-packaging) out.
 
 # Arch Linux
 
