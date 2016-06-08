@@ -31,7 +31,7 @@ Some issues that may rise up when running on different boards is the need for [p
 Boards tested so far:
  * Intel Edison (Linux)
  * Intel Galileo Gen 2 (Linux)
- * Intel Minnowboard Max (Linux)
+ * Minnowboard Max (Linux)
  * Quark SE Dev Board (Zephyr)
  * Atmel SAMR21 Xplained Pro (RIOT)
  * Raspberry Pi (Linux)
