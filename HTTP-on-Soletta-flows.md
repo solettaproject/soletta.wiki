@@ -4,7 +4,7 @@ custom headers, data, method and so on. Also, it's possible to serve
 the basic types such as booleans, strings, integers and floats. Also
 there is node to deal with OAuth authentication process.
 
-Soletta has plenty of utility nodes dealing with HTTP in both sides,
+Soletta™ Framework has plenty of utility nodes dealing with HTTP in both sides,
 client and server:
 
 * [Client](http://solettaproject.github.io/docs/nodetypes/#category_http-client)
