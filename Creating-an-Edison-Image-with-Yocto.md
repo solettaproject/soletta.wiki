@@ -28,7 +28,7 @@ ln -s meta-intel-edison/utils/Makefile.mk Makefile
 make setup
 ```
 
-5- Prepare soletta layer to build it with
+5- Prepare Soletta™ framework layer to build it with
 
 ```
 git clone https://github.com/solettaproject/meta-soletta
