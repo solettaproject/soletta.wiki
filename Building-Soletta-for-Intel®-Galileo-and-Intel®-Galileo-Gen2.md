@@ -1,6 +1,6 @@
 # Introduction
 
-This page is intended to provide instructions about how to build and run Soletta on the **Intel® Galileo** and **Intel® Galileo Gen2** boards.
+This page is intended to provide instructions about how to build and run Soletta™ Framework on the **Intel® Galileo** and **Intel® Galileo Gen2** boards.
 
 If instead you prefer to just use a pre-built image, please check [this page](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Galileo-Gen2-pre-built-image).
 
