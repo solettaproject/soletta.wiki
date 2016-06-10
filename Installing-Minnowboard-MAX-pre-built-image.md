@@ -12,7 +12,7 @@ It's required to decompress the image into a external storage (pendrive or sdcar
 For that you should run the following command:
 
 ```sh
-$ xzcat ostro-image-intel-quark.dsk.xz | sudo dd of=/dev/sdb bs=512k
+$ xzcat ostro-image-noswupd-intel-corei7-64_RC1.dsk | sudo dd of=/dev/sdb bs=512k
 ```
 
 The destination device on **dd** command may vary:
