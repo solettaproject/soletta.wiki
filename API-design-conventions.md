@@ -1,4 +1,4 @@
-# Soletta API design conventions
+# Soletta™ Framework API design conventions
 
 When adding new API to Soletta, we ask you to follow a few guidelines
 on how to design them (besides
