@@ -1,4 +1,4 @@
-This page is intended to provide instructions about how to build and run Soletta on the MinnowBoard MAX.
+This page is intended to provide instructions about how to build and run Soletta™ Framework on the MinnowBoard MAX.
 
 If instead you prefer to just use a pre-built image, please check [this page](https://github.com/solettaproject/soletta/wiki/Installing-Minnowboard-MAX-pre-built-image).
 
