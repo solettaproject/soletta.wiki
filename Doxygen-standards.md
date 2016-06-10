@@ -2,7 +2,7 @@
 
 All public C API must be documented with Doxygen.
 
-To use it some commands must be written on comment blocks. Most used commands on Soletta's documentation are:
+To use it some commands must be written on comment blocks. Most used commands on Soletta™ Framework's documentation are:
  * `@brief` to describe functions, structs, sections
  * `@param` to talk about each function parameter
  * `@return` to explain what user should expect when calling a function
