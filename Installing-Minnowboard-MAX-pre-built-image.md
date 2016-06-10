@@ -1,5 +1,5 @@
-On this document you'll learn how to install a pre-build image on your Minnowboard Max
-and access it via SSH or the Soletta Development Application interface.
+In this document you learn how to install a pre-build image for Minnowboard Max
+and access it via SSH and/or the Soletta Development Application interface.
 
 ## Download Image
 
