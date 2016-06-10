@@ -1,4 +1,4 @@
-One of the Soletta's goals is to provide means for users to take the most of the hardware capabilities of the board in which is running. And since each board is different, it is necessary to know the underlying board in order to provide some features like pin reference by label and the capabilities of a given pin.
+One of the Soletta™ Frameworks's goals is to provide means for users to take the most of the hardware capabilities of the board in which is running. And since each board is different, it is necessary to know the underlying board in order to provide some features like pin reference by label and the capabilities of a given pin.
 
 To keep instructions about a variety of boards in Soletta itself would be impossible and inefficient, so a board detection infrastructure was added instead. Making possible for Soletta to detect a new board without the need to recompile or update it.
 
