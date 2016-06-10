@@ -1,4 +1,4 @@
-When running a .fbp files, Soletta searches for Flow Configuration Files (conffiles) in the following directories:
+When running a .fbp files, Soletta™ Framework searches for Flow Configuration Files (conffiles) in the following directories:
 
 * Current directory
 * Application directory, that is the folder of the .fbp that is being executed
