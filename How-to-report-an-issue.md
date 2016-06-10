@@ -1,6 +1,6 @@
 # How to start
 
-One of the ways to contribute to Soletta is reporting issues.
+One of the ways to contribute to Soletta™ Framework is reporting issues.
 
 This process is really straight-forward, but providing the right information from the beginning is important to avoid many rounds of interaction between the reporter and the assignee. So before opening the issue, take a quick list about what can you provide to get us to a faster solution.
 
