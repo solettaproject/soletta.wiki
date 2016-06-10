@@ -1,5 +1,5 @@
 Continuous Integration and Quality Assurance are important development
-practices and we take them very seriously on Soletta's development.
+practices and we take them very seriously on Soletta™ Framework's development.
 
 To help us to keep code quality we're using a few processes, tools and
 web services.
