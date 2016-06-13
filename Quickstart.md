@@ -3,7 +3,7 @@ using the Soletta™ Framework.
 
 Before starting, see the [[Build requirements]].
 
-It is necessary to keep in mind that some requirements are optional and
+It is necessary to keep in mind that some of the requirements are optional and
 it is possible to build Soletta without them, but some features will not be
 available. For instance, it is possible to build Soletta without [libcurl]
 (http://https://curl.haxx.se/) but HTTP client features will be disabled
