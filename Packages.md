@@ -1,4 +1,4 @@
-Packages of Soletta are being made available for Linux distributions, containing **libsoletta** and tools like **sol-fbp-runner** and **sol-fbp-generator**.
+Packages of Soletta™ Framework are being made available for Linux distributions, containing **libsoletta** and tools like **sol-fbp-runner** and **sol-fbp-generator**.
 
 So if you just want to use Soletta to develop a project you may use them instead of building Soletta yourself.
 But some of these packages take some time to be updated, depending on maintainer availability. So even if you're

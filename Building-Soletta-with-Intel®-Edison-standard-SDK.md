@@ -1,6 +1,6 @@
 # Introduction
 
-This page is intended to provide instructions about how to build and run Soletta on a **Intel® Edison** board using the standard SDK.
+This page is intended to provide instructions about how to build and run Soletta™ Framework on a **Intel® Edison** board using the standard SDK.
 
 There are other options to have Soletta running on this board:
  * [Installing Edison pre-built image](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Edison-pre-built-image)

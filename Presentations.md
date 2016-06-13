@@ -1,4 +1,4 @@
-At these page you may find upcoming presentations related to Soletta Project and slides and other material related to past presentations.
+At these page you may find upcoming presentations related to Soletta™ Project and slides and other material related to past presentations.
 
 If you're going to talk about Soletta in any event please feel free to add information about it here. This way people interested on learning more regarding this project will know about talks they may attend.
 

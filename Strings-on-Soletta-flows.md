@@ -1,4 +1,4 @@
-By default, Soletta expects that all strings in a flow are
+By default, Soletta™ Framework expects that all strings in a flow are
 UTF-8-encoded. For that, the pristine build relies on (and links
 against) [ICU libraries](http://site.icu-project.org/). There's a
 possibility, though, of builds with no ICU. If that is the case, all

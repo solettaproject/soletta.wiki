@@ -1,6 +1,6 @@
 # GSoC Ideas
 
-If you are a student and would like to make a proposal for Soletta Project Organization on [GSoC](https://developers.google.com/open-source/gsoc) program please read this page carefully.
+If you are a student and would like to make a proposal for Soletta™ Project Organization on [GSoC](https://developers.google.com/open-source/gsoc) program please read this page carefully.
 
 Please use the [proposal template](#idea-template-title) when submitting. We suggest to [talk to us](https://github.com/solettaproject/soletta/wiki#community) before your final submission so potential mentors could help you to improve them.
 

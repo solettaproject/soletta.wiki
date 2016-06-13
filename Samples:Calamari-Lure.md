@@ -1,6 +1,6 @@
 # Calamari Lure samples
 
-Soletta supports fine Minnowboard Max and its Calamari Lure, providing
+Soletta™ Framework supports fine Minnowboard Max and its Calamari Lure, providing
 node types that make their usage really straight-forward.
 
 On this page there are a few samples with description and diagrams, but a complete

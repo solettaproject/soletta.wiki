@@ -1,4 +1,4 @@
-Soletta has, in its testing infrastructure, the part that tests its
+Soletta™ Framework has, in its testing infrastructure, the part that tests its
 nodes, tied up together in FBP syntax (you can find that in the
 ``src/test-fbp`` directory). Doing like that, one is able to test flow
 nodes either by issuing ``sol-fbp-runner`` or by executing a binary

@@ -2,7 +2,7 @@
 
 **The content of this page is slightly outdated since it's a study done by Ivan Briano <ivan.briano@intel.com> on May 2015.**
 
-Based on the difficulties we encountered when trying to write simple examples in Soletta and deciding what the behavior of the basic components should be, the need arose to see what other people working with this methodology are doing, both when writing applications and the different framework implementations.
+Based on the difficulties we encountered when trying to write simple examples in Soletta™ Framework and deciding what the behavior of the basic components should be, the need arose to see what other people working with this methodology are doing, both when writing applications and the different framework implementations.
 
 This document is based on some parts of the book [“Flow Based Programming, 2nd Edition”](http://www.amazon.com/Flow-Based-Programming-2nd-Edition-Application/dp/1451542321) by J. Paul Morrison, discussions from the [FBP mailing list](https://groups.google.com/forum/#!forum/flow-based-programming), and from the sources of other projects, like NoFlo, NodeRed and Micro-Flo.
 

@@ -1,6 +1,6 @@
 # Operating Systems support
 
-Soletta supports many different OSes and features available on each of them vary.
+Soletta™ Framework supports many different OSes and features available on each of them vary.
  * [Linux](https://www.kernel.org/)
  * [Zephyr](https://www.zephyrproject.org/)
  * [RIOT](http://www.riot-os.org/)

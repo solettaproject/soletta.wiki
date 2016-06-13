@@ -1,4 +1,4 @@
-In Soletta, there are two different packet types used exclusively to hold JSON elements: json-object and json-array. Soletta also provides utility nodes to parse, create and handle those packets.
+In Soletta™ Framework, there are two different packet types used exclusively to hold JSON elements: json-object and json-array. Soletta also provides utility nodes to parse, create and handle those packets.
 
 * [converter](http://solettaproject.github.io/docs/nodetypes/#category_10)
   * [``converter/string-to-json-object``](#converter_string_json_object)

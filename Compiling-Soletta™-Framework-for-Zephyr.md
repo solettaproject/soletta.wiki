@@ -1,4 +1,4 @@
-In order to help you quickly deploy a Soletta application as a final
+In order to help you quickly deploy a Soletta™ Framework application as a final
 Zephyr OS image, place the following scripts in a directory of your
 choice<sup>[1](#footnote_01)</sup>. We tested this with Zephyr's [latest SDK](https://www.zephyrproject.org/content/zephyr%E2%84%A2-project-software-development-kit-sdk-075).
 

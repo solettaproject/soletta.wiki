@@ -1,4 +1,4 @@
-When using Soletta, one is able to write their code in [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) form , i.e., by defining it in terms of independent "processes" (that we call nodes) that interchange data (in the form of packets) between them, in order to accomplish a broader task.
+When using Soletta™ Framework, one is able to write their code in [flow based programming](http://en.wikipedia.org/wiki/Flow-based_programming) form , i.e., by defining it in terms of independent "processes" (that we call nodes) that interchange data (in the form of packets) between them, in order to accomplish a broader task.
 
 Soletta contains various nodes doing input and output, but it also has a bunch of them doing only intermediate data/packets processing. Many of those nodes allow one to make *logic operations* with data. Although there is this support, *in any way* are they meant for one to translate code from a procedural language directly into an ``.fbp`` file.
 

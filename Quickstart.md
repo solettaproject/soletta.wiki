@@ -1,5 +1,5 @@
 This guide contains information and steps to use and create applications
-using the Soletta framework.
+using the Soletta™ Framework.
 
 Before starting, see the [[Build requirements]].
 
