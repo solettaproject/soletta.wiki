@@ -37,7 +37,7 @@ $ make samples
 This is for compiling on your current host machine. If you want to
 cross-compile Soletta, please check:
 
-* [[Compiling Soletta for Zephyr]]
+* [[Compiling Soletta™ framework for Zephyr]]
 
 #### Tips and tricks
 
