@@ -18,6 +18,6 @@ Soletta maintains the pin-mux implementation for some boards that can serve as e
 
 ### Board Detection
 
-See [[Board Detection]] for a detailed info about the detection process and how to make Soletta detect a new board.
+See [[Board Detection]] for a detailed info about the detection process and how to make Soletta framework detect a new board.
 
 Soletta framework uses the board name to search for the proper pin-mux module. First, in the built-in modules list (modules compiled within Soletta project) and then it tries `<DESTDIR>/lib/soletta/modules/pin-mux/<board_name>.so`.
