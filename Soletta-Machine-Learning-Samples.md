@@ -1,4 +1,4 @@
-On this page you will find the source code for the [[Soletta™ Machine Learning]] samples.  
+On this page you will find the source code for the [Soletta™ Machine Learning](https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning) samples.  
 To run them you must have SML installed -- if you don't please head to [[Soletta Machine Learning Quickstart]] to do so.  
 
 Currently we have the following samples:
