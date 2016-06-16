@@ -29,8 +29,8 @@ Since Soletta supports most relevant OSes for IoT market, it runs fine on many b
 Some issues that may rise up when running on different boards is the need for [pinmux](https://github.com/solettaproject/soletta/wiki/PinMux), memory and storage constraints. 
 
 Boards tested so far:
- * Intel Edison (Linux)
- * Intel Galileo Gen 2 (Linux)
+ * Intel® Edison (Linux)
+ * Intel® Galileo Gen 2 (Linux)
  * Minnowboard Max (Linux)
  * Quark SE Dev Board (Zephyr)
  * Atmel SAMR21 Xplained Pro (RIOT)
