@@ -6,7 +6,7 @@ Initially supporting neural networks and fuzzy logic learning, using well establ
 
 See [[Soletta Machine Learning: Light Sensor Tutorial]] for a complete tutorial.
 
-See [[Running SML in Galileo or Edison]] for more information about SML support in Galileo and Edison boards.
+See [[Running SML in Galileo or Edison]] for more information about SML support in Intel® Galileo and Intel® Edison boards.
 
 Its code is hosted at [solettaproject/soletta-machine-learning](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
 
