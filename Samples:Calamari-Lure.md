@@ -4,7 +4,7 @@ Soletta™ Framework supports fine Minnowboard Max and its Calamari Lure, provid
 node types that make their usage really straight-forward.
 
 On this page there are a few samples with description and diagrams, but a complete
-list may be found in [Soletta's code repository](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/).
+list may be found in [Soletta framework's code repository](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/minnow-calamari/).
 
 Each sample title is a link for the FBP code.
 

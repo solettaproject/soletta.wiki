@@ -147,7 +147,7 @@ HttpHead OUT -> IN _(http-client/get-cookies:key="A cookie") OUT -> IN SetCookie
 ## HTTP Server
 <a name="http_server"></a>
 
-The server node family allows one to serve Soletta's basic types to
+The server node family allows one to serve Soletta framework's basic types to
 the counterpart client nodes. The most common use of these simple,
 direct nodes would be serve the states of sensors via HTTP. Their
 values/states can naturally be changed by packets in the IN port or

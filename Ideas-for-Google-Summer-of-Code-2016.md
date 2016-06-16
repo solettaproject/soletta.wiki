@@ -4,24 +4,24 @@ If you are a student and would like to make a proposal for Soletta™ Project Or
 
 Please use the [proposal template](#idea-template-title) when submitting. We suggest to [talk to us](https://github.com/solettaproject/soletta/wiki#community) before your final submission so potential mentors could help you to improve them.
 
-You may also be interested to take a look at Soletta's [[Quickstart]] page and see more information about ideas on our [list archives](https://lists.solettaproject.org/pipermail/soletta-dev/2016-March/) before asking for more details.
+You may also be interested to take a look at Soletta project's [[Quickstart]] page and see more information about ideas on our [list archives](https://lists.solettaproject.org/pipermail/soletta-dev/2016-March/) before asking for more details.
 
-If you're looking for simple tasks to understand a bit more about Soletta, there are some [easy tasks](https://github.com/solettaproject/soletta/issues?q=is%3Aissue+is%3Aopen+label%3A%22easy+task%22) and [documentation tasks](https://github.com/solettaproject/soletta/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation) in our tracker.
+If you're looking for simple tasks to understand a bit more about Soletta project, there are some [easy tasks](https://github.com/solettaproject/soletta/issues?q=is%3Aissue+is%3Aopen+label%3A%22easy+task%22) and [documentation tasks](https://github.com/solettaproject/soletta/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation) in our tracker.
 
  * Templates
    * [For students proposals](#idea-template-title)
-   * [For organization ideas to be written by Soletta devs](#idea-devs-template-title)
+   * [For organization ideas to be written by Soletta project's devs](#idea-devs-template-title)
  * List of ideas
   * Communication protocols:
     * [sol-lwm2m: Implement missing features](#sol-lwm2m-implement-missing-features)
-    * [sol-joyn: Soletta API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
-    * [sol-gatt: Implement GATT profile in Soletta](#sol-gatt-implement-gatt-profile-in-soletta)
+    * [sol-joyn: Soletta framework API for AllJoyn](#sol-joyn-soletta-api-for-alljoyn)
+    * [sol-gatt: Implement GATT profile in Soletta framework](#sol-gatt-implement-gatt-profile-in-soletta)
     * [Firmata protocol node types](#firmata-protocol-node-types)
   * Porting
     * [Port to ESP8266](#port-to-esp8266)
     * [Soletta bare metal: Soletta port to QMSI](#soletta-bare-metal-soletta-port-to-qmsi)
     * [Implement missing features on Contiki's port](#implement-missing-features-on-contikis-port)
-    * [Port Soletta to Brillo](#port-soletta-to-brillo)
+    * [Port Soletta framework to Brillo](#port-soletta-to-brillo)
   * Editor
     * [Implement auto-complete in Soletta Dev-App](#implement-auto-complete-in-soletta-dev-app)
     * [Support the development of custom nodetypes] (#support-the-development-of-custom-nodetypes-in-soletta-development-application)
@@ -45,7 +45,7 @@ If you're looking for simple tasks to understand a bit more about Soletta, there
 
 Students, when submitting proposal, please try to provide the following items:
 
-  * Proposal Description - explain what do you want to do and reasons you believe it may beneficial for Soletta Project, for the open source community or even for IoT developers (Soletta users).
+  * Proposal Description - explain what do you want to do and reasons you believe it may beneficial for Soletta Project, for the open source community or even for IoT developers (Soletta project users).
   * Project deliverables - please be to the point. A list of items is enough. It should be accomplished on Google Summer of Code timeline (about 3 months). So be conservative, even experienced engineers often underestimate tasks. If you want to set stretch goals with extra deliverables that you're not promising to deliver, but eventually you'll do if you have time (and that won't be considered for approval purposes).
   * Implementation - on this section you may provide all technical details you have on mind. You should mention tools you intend to use (if any), development approaches. Make us feel confident you have a clear vision of how you are going to execute your proposal.
   * Timeline - very important sections. Set some milestones for your deliverables here. Despite there are only to mandatory milestone (the mid-term and final evaluations), it's much better for you and your mentor if you is able to break your task on smaller parts. So if you start to get behind the schedule we can't help you to get back to trails before it's too late.
@@ -60,8 +60,8 @@ Let's suppose you love to code in Python, you like to hack around with makers bo
 You could write something in the lines of (just ideas - we expect you to elaborate on that):
 
  * Deliverables - tangible stuff:
-   * List of Soletta subsystems that are provided by well established Python modules. Since they're provided already, there is no need to expose them. Some Soletta's core API won't be there for sure, like the flow and I/O systems - it could be also done as part of the proposal or community bonding period ;)
-   * Specification of Soletta's Python API - how should look like. [Node.js specification](https://github.com/solettaproject/soletta/blob/master/doc/js-spec/README.md) may be used as reference.
+   * List of Soletta subsystems that are provided by well established Python modules. Since they're provided already, there is no need to expose them. Some Soletta framework's core API won't be there for sure, like the flow and I/O systems - it could be also done as part of the proposal or community bonding period ;)
+   * Specification of Soletta framework's Python API - how should look like. [Node.js specification](https://github.com/solettaproject/soletta/blob/master/doc/js-spec/README.md) may be used as reference.
    * mainloop integration
    * I/O module work in progress branch with a sample using GPIO
    * full working I/O module
@@ -115,7 +115,7 @@ Idea here is to do the same on top of Brillo, making sure Soletta subsystems are
 
 The first step on this task would be to go through Soletta components and evaluate which requires specific implementations for Brillo and which can go with regular Linux implementations.
 
-Please get familiarized with Soletta's [porting guide](https://github.com/solettaproject/soletta/wiki/Porting) before writing a proposal for this idea.
+Please get familiarized with Soletta project's [porting guide](https://github.com/solettaproject/soletta/wiki/Porting) before writing a proposal for this idea.
 
 Requirements:
  * Knowing C is mandatory
@@ -133,7 +133,7 @@ It has API to deal with mainloops, I/O, network, crypto, some parsers, and sure,
 
 But many of these areas are covered by well established Python modules. So first thing to do is identify which Soletta modules should be provided. Maybe making it possible to deal with flows and I/O is enough.
 
-Some tools can be used to help on this task, like SWIG. But a common pitfall when writing language bindings is to end up with a C API written on other language. So Python types and idioms must be taken on consideration. Soletta's Python API need to properly feel like a Python API, so Python coders will feel comfortable writing code on it.
+Some tools can be used to help on this task, like SWIG. But a common pitfall when writing language bindings is to end up with a C API written on other language. So Python types and idioms must be taken on consideration. Soletta framework's Python API need to properly feel like a Python API, so Python coders will feel comfortable writing code on it.
 
 Requirements:
  * Previously knowledge about Python is highly recommended. Don't need to be an expert, but should be comfortable with Python programming idioms.
@@ -352,7 +352,7 @@ Requirements:
 **Difficulty: Easy**
 > Firmata is a protocol for communicating with microcontrollers from software on a computer (or smartphone/tablet, etc). The protocol can be implemented in firmware on any microcontroller architecture as well as software on any computer software package (see list of client libraries below).
 
-This task would make it possible to have Firmata node types available to Soletta's Flow Based Programming engine, both to allow Soletta to control other devices, and to be controlled by other devices. Full documentation and links to implementations are available [here](https://github.com/firmata/protocol).
+This task would make it possible to have Firmata node types available to Soletta project's Flow Based Programming engine, both to allow Soletta to control other devices, and to be controlled by other devices. Full documentation and links to implementations are available [here](https://github.com/firmata/protocol).
 
 Requirements:
 * Ability to program in C

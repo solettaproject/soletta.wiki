@@ -3,7 +3,7 @@ UTF-8-encoded. For that, the pristine build relies on (and links
 against) [ICU libraries](http://site.icu-project.org/). There's a
 possibility, though, of builds with no ICU. If that is the case, all
 nodes doing string operations will still work, *given the strings on
-the flows are all ASCII-encoded*. Soletta's string capabilities also
+the flows are all ASCII-encoded*. Soletta framework's string capabilities also
 involve regular expressions, that rely on the
 [PCRE library](http://www.pcre.org/). If that dependency is not
 present, Soletta will still build, but all regular expression nodes
@@ -218,7 +218,7 @@ value OUT -> IN replace OUT -> IN _(console)
 ```
 
 with ``☆`` as content. Note, also, that one must escape regular
-expression non-literals doubly, to bypass Soletta's ``fbp`` parser's
+expression non-literals doubly, to bypass Soletta framework's ``fbp`` parser's
 character unescaping.
 
 <a name="string_uuid"></a>

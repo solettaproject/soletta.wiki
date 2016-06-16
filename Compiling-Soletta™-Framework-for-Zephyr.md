@@ -46,14 +46,14 @@ Soletta application's ``prj.conf`` file *must* have an entry like
 ``CONFIG_NEWLIB_LIBC=y``, as it relies on a more complete libc. Don't
 forget to set stack size (``CONFIG_MAIN_STACK_SIZE=xxx``) and declare
 nano timeouts (``CONFIG_NANO_TIMEOUTS=y``) if you're under nanokernel,
-not micro. For having Soletta's log on the output, don't forget to
+not micro. For having Soletta framework's log on the output, don't forget to
 declare ``CONFIG_STDOUT_CONSOLE=y`` there as well.
 
 This will make sure all routinely required Zephyr environment
 variables are defined, plus a new one: ``SOLETTA_BASE_DIR``. Point it
 to your Soletta repository, naturally. The scripts we assembled here
 are very simple in terms of dependency tracking so, for each build,
-**make sure to have Soletta's repository clean again** (in case you add
+**make sure to have Soletta project's repository clean again** (in case you add
 changes there).
 
 The only things you may edit on this file are Zephyr's
@@ -98,7 +98,7 @@ $(SOLETTA_LIB_PATH):
 
 The trick (hack) here is to hook on Zephyr's ``scripts_basic`` rule,
 so that in the process Soletta is built *before* the application on
-top of it, and the latter is able to find Soletta's built headers and
+top of it, and the latter is able to find Soletta project's built headers and
 stuff already assembled and available. *No edition to this file is
 needed*, just place it under your build dir.
 
@@ -125,7 +125,7 @@ all:
 
 This one also does not need any edition, and is responsible for
 compiling Soletta itself under Zephyr's toolchain. Note that we zero
-out ``PKG_CONFIG_DIR``, so that Soletta's dependency tracking phase
+out ``PKG_CONFIG_DIR``, so that Soletta framework's dependency tracking phase
 will not dive into the host-provided dependencies and use just what it
 finds in Zephyr's environment.
 
@@ -154,7 +154,7 @@ if you want it to happen.
 For Zephyr, you might want to have the final image as small as possible.
 Consider, then, using ``CFLAGS=-Os``, thus removing any unused functions
 of the output and optimizing for size. You may also want to consider
-tweaking Soletta's ``LOG_FILES`` and ``LOG_FUNCTIONS`` build options:
+tweaking Soletta framework's ``LOG_FILES`` and ``LOG_FUNCTIONS`` build options:
 they control weather file/function names of log lines get in the image
 or not, when logging is enabled.
 

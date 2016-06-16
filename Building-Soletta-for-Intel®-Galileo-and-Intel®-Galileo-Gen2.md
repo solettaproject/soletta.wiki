@@ -18,9 +18,9 @@ If instead you prefer to just use a pre-built image, please check [this page](ht
  * Know how to send files to Galileo board
  * Know how to connect to [Galileo's linux terminal](https://communities.intel.com/thread/46335)
 
-# Fetch Soletta's source code
+# Fetch Soletta project's source code
 
-As the first step, you need to fetch Soletta's source code. It can be done by either cloning the git repository or downloading a tar.gz from a specific tag:
+As the first step, you need to fetch Soletta framework's source code. It can be done by either cloning the git repository or downloading a tar.gz from a specific tag:
 
     [host]$ git clone git://github.com/solettaproject/soletta
 
@@ -28,7 +28,7 @@ or for example v1_beta10:
 
     [host]$ wget https://github.com/solettaproject/soletta/archive/v1_beta10.tar.gz
 
-Then, inside the Soletta's directory, be sure to run the following commands:
+Then, inside the Soletta project's directory, be sure to run the following commands:
 
     [host]$ git submodule init && git submodule update
 
@@ -50,7 +50,7 @@ If the official SDK is being used, follow the steps found [here](#galileos-offic
 
 
 ## Galileo Configuration
-Now is necessary to change Soletta's options to match Galileo restrictions.
+Now is necessary to change Soletta project's options to match Galileo restrictions.
 To access the configuration menu:
 ```
 [host]$ make menuconfig
@@ -70,7 +70,7 @@ Now a simple `make` will build Soletta:
 You can use `-j` option to compile faster. Check make's manual for more info (`man make`).
 
 # Installing
-Inside Soletta's directory. First, install soletta in a temporary path:
+Inside Soletta project's directory. First, install soletta in a temporary path:
 ```
 [host]$ make install DESTDIR=<TMP_PATH>
 ```
@@ -107,7 +107,7 @@ And check if the output is displayed without errors.
 
 # Appendix
 ## Galileo's official SDK tricks
-Unfortunately, a extra steps is needed in order to fulfil Soletta's build requirements.
+Unfortunately, a extra steps is needed in order to fulfil Soletta project's build requirements.
 
 Soletta use several tools written in Python 3 during a pre-build stage and
 Galileo official SDK setup the environment to use Python 2.7.3 that won't work with

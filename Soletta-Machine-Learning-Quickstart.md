@@ -1,6 +1,6 @@
-In this document you'll be guided through all steps needed to have Soletta Machine Learning up and running.
+In this document you'll be guided through all steps needed to have Soletta Project's Machine Learning up and running.
 
-Start by cloning Soletta Machine Learning repository:
+Start by cloning Soletta Project Machine Learning repository:
 
     $ git clone git@github.com:solettaproject/soletta-machine-learning.git
 
@@ -16,7 +16,7 @@ FANN is a neural network library.
  * github: https://github.com/libfann/fann
  * some distros like Fedora, has Fann in its rpm repository.
 
-Soletta is a framework for making IoT devices. Some Soletta's data types are used by SML. Also SML provides a module for Soletta that depends on it.
+Soletta framework was designed for making IoT devices. Some Soletta project's data types are used by SML. Also SML provides a module for Soletta project that depends on it.
  * Web site: http://solettaproject.org/
  * github: https://github.com/solettaproject/soletta
 

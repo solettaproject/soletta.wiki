@@ -4,7 +4,7 @@ This page is intended to provide instructions about how to build and run Soletta
 
 There are other options to have Soletta running on this board:
  * [Installing Edison pre-built image](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Edison-pre-built-image)
- * [Using Soletta's Yocto layer](https://github.com/solettaproject/soletta/wiki/Meta-Soletta)
+ * [Using Soletta project's Yocto layer](https://github.com/solettaproject/soletta/wiki/Meta-Soletta)
  * [Creating an Edison image with Yocto](https://github.com/solettaproject/soletta/wiki/Creating-an-Edison-Image-with-Yocto)
 
 # Pre-requisites
@@ -26,7 +26,7 @@ tools and paths needed to cross-compile Soletta.
 ```
 
 ## Edison Configuration
-Now is necessary to change Soletta's options to match Edison restrictions.  
+Now is necessary to change Soletta framework's options to match Edison restrictions.  
 To access the configuration menu:
 ```
 [host]$ make menuconfig
@@ -43,7 +43,7 @@ Now a simple `make` will build Soletta:
 You can use `-j` option to compile faster. Check make's manual for more info (`man make`).
 
 # Installing
-Inside Soletta's directory. First, install soletta in a temporary path:
+Inside Soletta project's directory. First, install soletta in a temporary path:
 ```
 [host]$ make install DESTDIR=<TMP_PATH>
 ```

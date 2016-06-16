@@ -8,7 +8,7 @@ devices.
 
 Portable and scalable, it abstracts details of hardware and OS,
 enabling developers to reuse their code and knowledge on different
-targets.  
+targets.
 
 Currently it supports [Linux](https://www.kernel.org/), [Zephyr](https://www.zephyrproject.org/), [RIOT](http://www.riot-os.org/) and [Contiki](http://www.contiki-os.org/). For a comprehensive list of supported boards and features please check the [[Supported OSes and Boards]] page.
 
@@ -56,7 +56,7 @@ See [[Porting]]
 
 # Documentation
 
-* [[Documentation]] - This page has a more comprehensive list of Soletta's documentation (i.e C API, flows etc).
+* [[Documentation]] - This page has a more comprehensive list of Soletta project's documentation (i.e C API, flows etc).
 * [[Samples]]
 
 See also the [[Presentations]] page.

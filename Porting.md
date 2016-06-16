@@ -25,7 +25,7 @@ TOOLCHAIN_PREFIX=i586-none-linux- make alldefconfig
 
 The build system will also take any `CFLAGS` and `LDFLAGS` set, and these are used for the dependency checks as well, so if any flags are required for the build to work for the target, they must be passed. These flags, however, are not cached, so they must be passed every time `make` is ran to ensure the build will work as expected.
 
-With the toolchain correctly set, the build system will run the dependency checker. This is a python script that reads a set of rules from `data/jsons/dependencies.json` inside Soletta's source directory. This script serves several purposes.
+With the toolchain correctly set, the build system will run the dependency checker. This is a python script that reads a set of rules from `data/jsons/dependencies.json` inside Soletta project's source directory. This script serves several purposes.
 
  * It sets a few define values that are used internally in Soletta.
  * Checks if the compiler and linker support a set of desired flags, and if so, it adds them to the flags to be used for the build.
@@ -50,12 +50,12 @@ Supported keys:
  * `defines`: An array of definitions to define in the test program. For example, `"_GNU_SOURCE 1"` would put in the program `#define _GNU_SOURCE 1`
  * `headers`: An array of header files to include in the test program. For example, `<sys/socket.h>`
  * `fragment`: Fragment of C code that will be compiled. The wrapping `main()` function is provided by the script.
- * `cflags`: An object, with a single `value` key containing a string to be added to the `CFLAGS` to be used to build the test. These will be added to Soletta's if the dependency is used during the build.
+ * `cflags`: An object, with a single `value` key containing a string to be added to the `CFLAGS` to be used to build the test. These will be added to Soletta project's if the dependency is used during the build.
  * `ldflags`: Same as `cflags`, but for `LDFLAGS`.
 
 ### Pkg-config
 
-Type `pkg-config`, uses the pkg-config tool to check if a package is available. If the conditions are met, the `CFLAGS` and `LDFLAGS` the package needs to build against will be added to Soletta's, as well as the list of packages it needs to link against in the case of a static build.
+Type `pkg-config`, uses the pkg-config tool to check if a package is available. If the conditions are met, the `CFLAGS` and `LDFLAGS` the package needs to build against will be added to Soletta project's, as well as the list of packages it needs to link against in the case of a static build.
 
 Supported keys:
  * `pkgname`: Required. The name of the package to check for.
@@ -66,7 +66,7 @@ Supported keys:
 ### Filesystem
 
 Type `filesystem`, used to check the existence of specific files in a given list of directories. If they are found, the Kconfig entry is set to `y` and a variable made of the upper cased dependency, suffixed with `_PATH` is made available in the `Makefile`s. It can be used to see if optional dependencies are available, such as sub-modules in Soletta itself, or located somewhere outside its source directory.
-The paths in the list that will be looked in can contain `{VARIABLES}` that will be expanded from the environment variables used to run the script, with the special variable `{TOP_SRCDIR}` expanding to the absolute path of Soletta's source directory.
+The paths in the list that will be looked in can contain `{VARIABLES}` that will be expanded from the environment variables used to run the script, with the special variable `{TOP_SRCDIR}` expanding to the absolute path of Soletta framework's source directory.
 
 Supported keys:
  * `files`: An array of strings with the file names to look for.
@@ -108,7 +108,7 @@ For example, when building for Linux, `HAVE_LINUX` will be set to `y`, and so th
 
 The function of the OS specific Kconfig files is to select the features supported by Soletta under that OS. These features may be disabled if dependencies are not met.
 
-The convention followed by Soletta's build system is to have the dependency checker create variables of the form `HAVE_FOO`, that are then checked in Kconfig to enable other variables of the form `FEATURE_BAR`. These FEATURE entries are used by the rest of configuration system to make options available to the user without cluttering the Kconfig files with lists of dependencies. It also makes porting to Soletta to a new OS easier, since FEATUREs can be enabled as they are implemented, in a single Kconfig file, without worrying about changing every option to be aware of the new OS.
+The convention followed by Soletta project's build system is to have the dependency checker create variables of the form `HAVE_FOO`, that are then checked in Kconfig to enable other variables of the form `FEATURE_BAR`. These FEATURE entries are used by the rest of configuration system to make options available to the user without cluttering the Kconfig files with lists of dependencies. It also makes porting to Soletta to a new OS easier, since FEATUREs can be enabled as they are implemented, in a single Kconfig file, without worrying about changing every option to be aware of the new OS.
 
 # Main loop
 
