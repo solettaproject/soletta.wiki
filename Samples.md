@@ -10,15 +10,8 @@ The samples are divided in categories, as follows:
 
 * [[Samples:Basics]]
 * [[Samples:Intermediate]]
-* [[Samples:C API]]
 * [[Samples:Calamari Lure]] (MinnowBoard MAX)
 * [[Samples:Grove Kit]]
-* [[Samples:GTK gallery]]
-* [[Samples:I/O]]
-* [[Samples:Led strip]]
-* [[Samples:Misc]]
-* [[Samples:OIC]]
-* [[Samples:Unix Socket]]
 
 We have a
 [repository](https://github.com/solettaproject/soletta-small-oses-samples)
