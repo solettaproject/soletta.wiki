@@ -1,5 +1,5 @@
 On this document you'll learn how to install a pre-build image on your Intel® Edison
-and access it via SSH or the Soletta Development Application interface.
+and access it via SSH or the Soletta™ Development Application interface.
 
 ## Download Image
 Access and select the image for Intel® Edison:  

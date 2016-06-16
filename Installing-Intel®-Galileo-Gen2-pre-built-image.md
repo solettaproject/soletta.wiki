@@ -1,5 +1,5 @@
 On this document you'll learn how to install a pre-build image on your Intel® Galileo Gen2
-and access it via SSH or the Soletta Development Application interface.
+and access it via SSH or the Soletta™ Development Application interface.
 
 ## Download Image
 Access and select the image for Intel® Galileo Gen2:

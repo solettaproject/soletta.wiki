@@ -1,4 +1,4 @@
-Soletta framework's code is accompanied by samples that demonstrate the usage of
+Soletta™ framework's code is accompanied by samples that demonstrate the usage of
 node types in several scenarios. Some of these examples are meant to
 be executed on specific boards (e.g. MinnowBoard, Galileo), while
 other ones can be executed on desktop computers running Linux (e.g.

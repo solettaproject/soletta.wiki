@@ -1,4 +1,4 @@
-In this document you'll be guided through all steps needed to have Soletta Project's Machine Learning up and running.
+In this document you'll be guided through all steps needed to have Soletta™ Project's Machine Learning up and running.
 
 Start by cloning Soletta Project Machine Learning repository:
 

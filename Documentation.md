@@ -1,6 +1,6 @@
 # Flow Based Programming
 * [Node types API](http://solettaproject.github.io/docs/nodetypes/)
-* [[Logic constructs on Soletta flows]]
+* [[Logic constructs on Soletta™ flows]]
 * [[Strings on Soletta flows]]
 * [[HTTP on Soletta flows]]
 * [[Testing with Soletta flows]]

@@ -1,6 +1,6 @@
 # Overview
 
-If you're new to Soletta Machine Learning (SML), here are a few steps to create a simple software using its [C API](http://solettaproject.github.io/docs/sml-api/). 
+If you're new to Soletta™ Machine Learning (SML), here are a few steps to create a simple software using its [C API](http://solettaproject.github.io/docs/sml-api/). 
 
 See [[Soletta Machine Learning]] for a introduction to the project and learn a bit about machine learning and its concepts.  
 If need to install Soletta Machine Learning please head to [Soletta Machine Learning Quickstart](https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning-Quickstart).  

@@ -1,4 +1,4 @@
-# Soletta Machine Learning (SML)
+# Soletta™ Machine Learning (SML)
 
 SML is an open source machine learning library for development of IoT devices. It provides APIs to handle with client side AI and an easy to use flow-based Soletta module.
 

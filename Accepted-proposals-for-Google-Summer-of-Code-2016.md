@@ -1,7 +1,7 @@
 On this section you will find a list of the accepted proposals for Google Summer of Code 2016
 
 * [Template Name](#template-name)
-* [Implement Auto-complete for Soletta Dev-App](#auto-complete)
+* [Implement Auto-complete for Soletta™ Dev-App](#auto-complete)
 * [Implement Go bindings for Soletta](#go-bindings)
 * [sol-lwm2m: Implement missing features](#sol-lwm2m)
 
