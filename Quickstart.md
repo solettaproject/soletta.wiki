@@ -15,6 +15,12 @@ pre-built image and start to code directly in the board:
  * [Intel® Galileo Gen2](https://github.com/solettaproject/soletta/wiki/Installing-Intel%C2%AE-Galileo-Gen2-pre-built-image)
  * [Minnowboard MAX](https://github.com/solettaproject/soletta/wiki/Installing-Minnowboard-max-pre-built-image)
 
+### Download
+
+  - Click in the following link to download directly the lastest release:
+
+    https://github.com/solettaproject/soletta/releases/latest
+
 ### Building
 
 In order to have Soletta built and running, do:
