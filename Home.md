@@ -10,7 +10,7 @@ Portable and scalable, it abstracts details of hardware and OS,
 enabling developers to reuse their code and knowledge on different
 targets.
 
-Currently it supports [Linux](https://www.kernel.org/), [Zephyr](https://www.zephyrproject.org/), [RIOT](http://www.riot-os.org/) and [Contiki](http://www.contiki-os.org/). For a comprehensive list of supported boards and features please check the [[Supported OSes and Boards]] page.
+Currently it supports [Linux](https://www.kernel.org/) (specially the [Ostro™ Project](https://ostroproject.org/)), [Zephyr™ Project](https://www.zephyrproject.org/), [RIOT](http://www.riot-os.org/) and [Contiki](http://www.contiki-os.org/). For a comprehensive list of supported boards and features please check the [[Supported OSes and Boards]] page.
 
 More details about the project can be found on
 [README](https://github.com/solettaproject/soletta/blob/master/README.md)
