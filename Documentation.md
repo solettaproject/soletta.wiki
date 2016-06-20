@@ -11,7 +11,7 @@
 
 # Hardware
 * [[Board Detection]]
-* [[Edison Instructions]]
-* [[Galileo and Galileo Gen2 Instructions]]
-* [[MinnowBoard MAX Instructions]]
+* [[Building-Soletta-with-Intel®-Edison-standard-SDK]]
+* [[Building-Soletta-for-Intel®-Galileo-and-Intel®-Galileo-Gen2]]
+* [[Building Soletta™ Framework for MinnowBoard MAX]]
 * [[PinMux]]
