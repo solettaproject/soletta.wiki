@@ -14,7 +14,7 @@ the appropriated backend.
 ## Building Soletta
 The first step is to build Soletta to the target platform.
 
-Follow instructions in [[Galileo and Galileo Gen2 Instructions]]. For Edison board, follow the same instructions, but using the "Edison SDK - Cross Compile Tools", that can be found in the official [Edison download page](https://software.intel.com/en-us/iot/hardware/edison/downloads).
+Follow instructions in [[Building-Soletta-for-Intel®-Galileo-and-Intel®-Galileo-Gen2]]. For Edison board, follow the same instructions, but using the "Edison SDK - Cross Compile Tools", that can be found in the official [Edison download page](https://software.intel.com/en-us/iot/hardware/edison/downloads).
 
 Keep the tarball used to install Soletta in target board, because it is going to be used later.
 
