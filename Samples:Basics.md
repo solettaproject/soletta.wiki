@@ -24,4 +24,6 @@ This sample shows a Fibonacci implementation. The main idea of this file is show
 
 *Expected behavior/results*: First output is '1', then output each result of sum. More details in the comments in the fbp file.
 
+Found more information about node types [here](http://solettaproject.github.io/docs/nodetypes/)
+
 ### [More basic samples](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/)
