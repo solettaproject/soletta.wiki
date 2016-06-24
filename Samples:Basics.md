@@ -16,7 +16,7 @@ This sample will handle command line arguments (usually referred as argc (the co
 ![cmdline-args.svg](http://solettaproject.github.io/docs/svg/src/samples/flow/basics/cmdline-args.svg "cmdline-args")
 *Expected behavior/results*: Outputs the command line arguments received, including argv[0]. More details in the comments in the fbp file.
 
-### [fibonacci.fbp]((https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/fibonacci.fbp)
+### [fibonacci.fbp](https://github.com/solettaproject/soletta/blob/master/src/samples/flow/basics/fibonacci.fbp)
 This sample shows a Fibonacci implementation. The main idea of this file is show how to declare nodes without a connection, integer node types, toggle node type, switcher node types, console node type, anonymous nodes, quit the application. Another thing in this sample is how to work with closed loops, multiple connections per port and how handle with error. 
 
 *Diagram*:
