@@ -6,7 +6,7 @@ In order to keep Soletta™ project's coding style every pull request is checked
 We suggest to run it locally before submitting contributions, but output slightly varies depending
 on [uncrustify](https://github.com/uncrustify/uncrustify) version.
 
-Soletta project's **check-style** script requires **uncrustify-0.60**.
+Soletta project's **check-style** script requires **uncrustify-0.60** or later (we've done some checks with version 0.62 and it seems compatible).
 
 ## Source code
 
