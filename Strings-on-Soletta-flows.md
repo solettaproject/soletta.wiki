@@ -1,3 +1,12 @@
+In order to make it easy to deal with strings on flow based programs,
+a family of node types (components) covering the most frequent operations
+over strings are provided:
+
+ * comparisons
+ * conversions from / to other data types
+ * manipulation (concatenation, replacement, upper / lower case)
+ * regular expressions
+
 By default, Soletta™ Framework expects that all strings in a flow are
 UTF-8-encoded. For that, the pristine build relies on (and links
 against) [ICU libraries](http://site.icu-project.org/). There's a
