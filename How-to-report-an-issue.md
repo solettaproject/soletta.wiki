@@ -2,7 +2,9 @@
 
 One of the ways to contribute to Soletta™ Framework is reporting issues.
 
-This process is really straight-forward, but providing the right information from the beginning is important to avoid many rounds of interaction between the reporter and the assignee. So before opening the issue, take a quick list about what can you provide to get us to a faster solution.
+This process is really straight-forward, but providing the right information from the beginning is important to avoid many rounds of interaction between the reporter and the assignee. So before opening the issue, take a quick look about what can you provide to get us to a faster solution.
+
+We provide a list of information that should be provided for each type of issue you may find.
 
 To open an issue:
 
