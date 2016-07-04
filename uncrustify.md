@@ -16,6 +16,12 @@ https://github.com/bengardner/uncrustify/archive/uncrustify-0.60.tar.gz
 
 Version 0.60 is available in AUR: https://aur4.archlinux.org/packages/uncrustify0.60/
 
+## Fedora
+
+To install **uncrustify** on Fedora distribution just run:
+
+    dnf install uncrustify
+
 ## Ubuntu
 
 The Soletta™ Project's [PPA for dependencies](https://launchpad.net/~solettaproject/+archive/ubuntu/deps) has a package for uncrustify 0.60. This PPA can be added to your system's software source by using add-apt-repository:
