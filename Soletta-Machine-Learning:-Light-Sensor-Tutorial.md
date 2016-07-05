@@ -14,21 +14,15 @@ Let's consider a very simple scenario, a product composed by a presence sensor, 
 If he/she forgets lights on and leaves, machine learning should suggest to turn lights off.
 
 # Modeling the solution
-In Machine Learning, We try to learn patterns from data.
 
+In Machine Learning, we try to learn patterns from data.
 
-In this Problem we'll be focusing on a Sub-branch of Machine Learning Called Supervised Learning.
+The SML component focus on a sub-branch of this area named Supervised Learning.
+So we give inputs and outputs to a machine over time and the machine learns patterns from those inputs and outputs.
+A Machine Learning model is created from those patterns and the machine tries to predict output based on that model when some new input is entered by users.
 
-
-In Supervised Learning,
-We give inputs and outputs to a machine over time and the machine learns pattern from those inputs and outputs.
-Machine Learning model is created from those patterns and machine tries to predict output(based on that model) when some new input is entered by them user.
-
-
-
-
-Before start coding, it's a good idea to think about the problem and try to answer a few questions:
- * What is it trying to learn?
+Before start coding, it's a good idea to think about the problem and to try to answer a few questions (if you don't know about any of these concepts, don't worry. You'll be able to find more information about it further on this page):
+ * What is the program trying to learn?
  * What would be the input and output variables?
  * What engine is better to this specific problem? See [this section](https://github.com/solettaproject/soletta/wiki/Soletta-Machine-Learning#engines-comparison) to learn about their differences.
  * (For fuzzy only) How can these variables change? Take on consideration the type of variables, ranges, how should they be separated on terms.
