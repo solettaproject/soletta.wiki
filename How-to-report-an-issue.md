@@ -22,7 +22,7 @@ If you're running flows from test-fbp or samples, please make sure you're using 
 ## Information needed for any kind of issue
 
 If you are using one of our images, please inform the image name.
-If you built Soletta yourself, please inform the top commit hash and attach (as pastebin links), the following files:
+If you built Soletta yourself, please inform the top commit hash and attach (as [pastebin links](https://en.wikipedia.org/wiki/Pastebin) or [GitHub Gist](https://gist.github.com/)), the following files:
  * .config (it's created by kbuild and should be on root of build directory)
  * config.log
 
