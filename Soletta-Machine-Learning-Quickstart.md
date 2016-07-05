@@ -1,5 +1,7 @@
 In this document you'll be guided through all steps needed to have Soletta™ Project's Machine Learning up and running.
 
+If you're interested on run SML on Intel® Edison or Intel® Galileo Gen 2, please follow [these instructions](https://github.com/solettaproject/soletta/wiki/Running-SML-in-Galileo-or-Edison) instead, since they differ a bit.
+
 Start by cloning Soletta Project Machine Learning repository:
 
     $ git clone git@github.com:solettaproject/soletta-machine-learning.git
