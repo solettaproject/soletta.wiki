@@ -1,5 +1,5 @@
 In this page you'll be able to find information about how to build Soletta™ Machine Learning (SML)
-for Intel Edison and Intel Galileo Gen 2 using standard SDKs.
+for Intel® Edison and Intel® Galileo Gen 2 using standard SDKs.
 
 SML depends on three other projects that need to be built prior to it:
 
