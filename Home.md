@@ -29,7 +29,7 @@ the
 [Soletta Development Application](https://github.com/solettaproject/soletta-dev-app/)!
 No extra tools required, just boot that image in your board, plug it
 to a network with DHCP, find the board using Avahi/Zeroconf and reach
-its web-IDE. Then you can edit your FBP (Flow-Based Programs) and run
+its web-IDE. Then you can edit your FBP (Flow-Based Programs) using a web browser and run
 them right in that board! We even ship with a couple of samples to get
 you going.
 
