@@ -20,9 +20,8 @@ More details about the project can be found on
 In order to get you started with Soletta check the [[Quickstart]] page.
 
 If you happen to have a board supported by our Yocto
-[meta-soletta](https://github.com/solettaproject/meta-soletta) (Intel
-MinnowBoard MAX or Intel Edison, we need help to have more board
-images, such as BeagleBone and Raspberry Pi), then check our
+[meta-soletta](https://github.com/solettaproject/meta-soletta) (Intel® Galileo Gen2, Intel® Edison or
+MinnowBoard MAX), then check our
 [pre-built images](https://github.com/solettaproject/meta-soletta/releases).
 
 They come with a web-based IDE that allows you to easily try Soletta,
