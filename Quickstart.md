@@ -30,6 +30,7 @@ Or you may use a visual client
 In order to have Soletta built and running, do:
 
 ```sh
+$ cd soletta
 $ make thirdparty-update
 $ make alldefconfig
 $ make -j
