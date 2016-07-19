@@ -75,7 +75,7 @@ With root permissions, run:
 
 ###Boot
 
-By default, MinnowBoard boots to an EFI shell. If this happens, run the following command:
+By default, MinnowBoard boots to an [EFI shell](http://wiki.minnowboard.org/UEFI). If this happens, run the following command:
 
         bootx64
 
@@ -87,3 +87,5 @@ Luckily, it is possible to change this, so the board boots the sd-card / USB sti
   - Highlight *EFI Hard Drive* and use the `+` key to move it to the top of the list.
   - Press Enter and select *Commit Changes and Exit*
   - Press Esc, select *Reset System* and press Enter
+
+Check [this article about UEFI shell](https://software.intel.com/en-us/articles/uefi-shell) if you're looking for more information about it.
