@@ -17,9 +17,13 @@ pre-built image and start to code directly in the board:
 
 ### Download
 
-  - Click in the following link to download directly the lastest release:
+  - Since Soletta uses **git submodules** the best way to get started is to clone the repository. So get a **git** client and clone the repository:
 
-    https://github.com/solettaproject/soletta/releases/latest
+```sh
+    $ git clone git@github.com:solettaproject/soletta.git
+```
+
+Or you may use a visual client
 
 ### Building
 
