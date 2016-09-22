@@ -12,7 +12,7 @@ If you have any issue related to these packages, please, [report it here] (https
 Packages for Arch Linux are available in AUR:
    * [soletta](https://aur.archlinux.org/packages/soletta) for releases.
    * [soletta-git](https://aur.archlinux.org/packages/soletta-git) for bleeding edge versions (master branch).
- 
+
 # Ubuntu and Debian
 
 Ubuntu packages are published in the official [Soletta Project PPA](https://launchpad.net/~solettaproject/+archive/ubuntu/packages) (they should work with Debian as well). You can add this PPA to your system's software source by using add-apt-repository:
@@ -37,9 +37,46 @@ If you feel brave enough, install **libsoletta-dev** to get the development file
 
 # Fedora
 
-We're hosting the RPM spec (https://github.com/solettaproject/soletta-packaging/tree/master/rpm) and working to get it upstream to Fedora repositories. Meanwhile you can get it from Koji:
+Packages for soletta are up and running on Fedora:
 
- * http://koji.fedoraproject.org/koji/taskinfo?taskID=12055502
+* soletta
+* soletta-devel
+* soletta-flow-metatype-module-http-composed-client
+* soletta-flow-metatype-module-js
+* soletta-flow-module-am2315
+* soletta-flow-module-calamari
+* soletta-flow-module-compass
+* soletta-flow-module-evdev
+* soletta-flow-module-file
+* soletta-flow-module-flower-power
+* soletta-flow-module-form
+* soletta-flow-module-format
+* soletta-flow-module-grove
+* soletta-flow-module-gtk
+* soletta-flow-module-http-client
+* soletta-flow-module-iio
+* soletta-flow-module-jhd1313m1
+* soletta-flow-module-json
+* soletta-flow-module-keyboard
+* soletta-flow-module-led-strip
+* soletta-flow-module-location
+* soletta-flow-module-mqtt
+* soletta-flow-module-network
+* soletta-flow-module-oic
+* soletta-flow-module-persistence
+* soletta-flow-module-piezo-speaker
+* soletta-flow-module-power-supply
+* soletta-flow-module-process
+* soletta-flow-module-servo-motor
+* soletta-flow-module-test
+* soletta-flow-module-thingspeak
+* soletta-flow-module-udev
+* soletta-flow-module-unix-socket
+* soletta-flow-module-update
+* soletta-pin-mux-module-edison
+* soletta-pin-mux-module-galileo
+
+We host the RPM spec at https://github.com/solettaproject/soletta-packaging/tree/master/rpm and the package mantainer is Gustavo Lima <gustavo.lima.chaves@intel.com>.
 
 # ClearLinux
 
