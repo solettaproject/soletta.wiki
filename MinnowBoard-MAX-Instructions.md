@@ -1,0 +1,1 @@
+Content moved, check it out [here](https://github.com/solettaproject/soletta/wiki/Building-Soletta%E2%84%A2-Framework-for-MinnowBoard-MAX).
