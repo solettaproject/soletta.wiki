@@ -18,7 +18,7 @@ On this section you will find a list of the accepted proposals for Google Summer
 
 ## Implementation:
 
-#Auto-complete
+# Auto-complete
 * **Student**: Kamidi Preetham[kamidipreetham@gmail.com]
 * **Mentors**: Bruno Bottazzini,Bruno Dilly
 
