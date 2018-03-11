@@ -267,7 +267,7 @@ Please note that writing tests and documentation is an ongoing process. Usually,
 
 [21] https://github.com/go-qml/qml
 
-#sol-lwm2m
+# sol-lwm2m
 
 * **Student**: Bruno Melo [bsilva.melo at gmail dot com]
 * **Mentors**: Bruno Dilly, Guilherme Iscaro
